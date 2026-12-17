@@ -4,94 +4,6 @@
     <display-name lang="Malaysia">HOY 76</display-name>
     <icon src="https://cdn.jsdelivr.net/gh/SGolden58/svg@main/Logo/HOYTV.svg.png" />
   </channel>
-  <programme channel="76" start="20261202160000 +0000" stop="20261202170000 +0000">
-    <title lang="zh">Bloomberg 時段</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="76" start="20261202170000 +0000" stop="20261202173000 +0000">
-    <title lang="zh">Bloomberg 時段</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="76" start="20261202173000 +0000" stop="20261202180000 +0000">
-    <title lang="zh">Bloomberg 時段</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="76" start="20261202180000 +0000" stop="20261202190000 +0000">
-    <title lang="zh">Bloomberg 時段</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="76" start="20261202190000 +0000" stop="20261202200000 +0000">
-    <title lang="zh">Bloomberg 時段</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="76" start="20261202200000 +0000" stop="20261202210000 +0000">
-    <title lang="zh">Bloomberg 時段</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="76" start="20261202210000 +0000" stop="20261202220000 +0000">
-    <title lang="zh">Bloomberg 時段</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="76" start="20261202220000 +0000" stop="20261202230000 +0000">
-    <title lang="zh">亞洲勒芒系列賽</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="76" start="20261202230000 +0000" stop="20261203000000 +0000">
-    <title lang="zh">CGTN 時段</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="76" start="20261203000000 +0000" stop="20261203010000 +0000">
-    <title lang="zh">CGTN 時段</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="76" start="20261203010000 +0000" stop="20261203030000 +0000">
-    <title lang="zh">亞洲聯賽冠軍盃精英聯賽-柏雷素爾  對 大田市民</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="76" start="20261203030000 +0000" stop="20261203050000 +0000">
-    <title lang="zh">阿聯酋職業足球聯賽-艾華斯爾 對 哈塔會</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="76" start="20261203050000 +0000" stop="20261203070000 +0000">
-    <title lang="zh">澳洲女子職業足球聯賽-FC悉尼  對 坎培拉聯</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="76" start="20261203070000 +0000" stop="20261203083000 +0000">
-    <title lang="zh">亞運排球男將</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="76" start="20261203083000 +0000" stop="20261203095500 +0000">
-    <title lang="zh">亞運排球女將</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="76" start="20261203095500 +0000" stop="20261203120000 +0000">
-    <title lang="zh">亞洲聯賽冠軍盃二級聯賽-獅城水手  對  大埔</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="76" start="20261203120000 +0000" stop="20261203121000 +0000">
-    <title lang="zh">Green Touch</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="76" start="20261203121000 +0000" stop="20261203130000 +0000">
-    <title lang="zh">亞洲聯賽冠軍盃二級聯賽-傑志  對  古晉城</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="76" start="20261203130000 +0000" stop="20261203131500 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="76" start="20261203131500 +0000" stop="20261203141500 +0000">
-    <title lang="zh">亞洲聯賽冠軍盃二級聯賽-傑志  對  古晉城</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="76" start="20261203141500 +0000" stop="20261203143500 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="76" start="20261203143500 +0000" stop="20261203164000 +0000">
-    <title lang="zh">沙特職業足球聯賽- 艾沙比 對 伊蒂法克</title>
-    <date>2026-12-03</date>
-  </programme>
   <programme channel="76" start="20261203164000 +0000" stop="20261203170000 +0000">
     <title lang="zh">Bloomberg 時段</title>
     <date>2026-12-04</date>
@@ -1440,19 +1352,23 @@
     <title lang="zh">香港設計中心呈獻：設計營商周 2026 — 設計共話︰從連繫到蛻變</title>
     <date>2026-12-18</date>
   </programme>
-  <programme channel="76" start="20261218143000 +0000" stop="20261218150000 +0000">
+  <programme channel="76" start="20261218143000 +0000" stop="20261218144000 +0000">
     <title lang="zh">Bloomberg 時段</title>
     <date>2026-12-18</date>
   </programme>
-  <programme channel="76" start="20261218150000 +0000" stop="20261218151500 +0000">
+  <programme channel="76" start="20261218144000 +0000" stop="20261218153000 +0000">
+    <title lang="zh">沙特職業足球聯賽-艾塔亞文 對  費薩里</title>
+    <date>2026-12-18</date>
+  </programme>
+  <programme channel="76" start="20261218153000 +0000" stop="20261218154500 +0000">
     <title lang="zh">有線新聞</title>
     <date>2026-12-18</date>
   </programme>
-  <programme channel="76" start="20261218151500 +0000" stop="20261218160000 +0000">
-    <title lang="zh">Bloomberg 時段</title>
+  <programme channel="76" start="20261218154500 +0000" stop="20261218164500 +0000">
+    <title lang="zh">沙特職業足球聯賽-艾塔亞文 對  費薩里</title>
     <date>2026-12-18</date>
   </programme>
-  <programme channel="76" start="20261218160000 +0000" stop="20261218170000 +0000">
+  <programme channel="76" start="20261218164500 +0000" stop="20261218170000 +0000">
     <title lang="zh">Bloomberg 時段</title>
     <date>2026-12-19</date>
   </programme>
@@ -1516,12 +1432,12 @@
     <title lang="zh">澳洲女子職業足球聯賽-墨爾本城 對 墨爾本勝利</title>
     <date>2026-12-19</date>
   </programme>
-  <programme channel="76" start="20261219080000 +0000" stop="20261219085500 +0000">
+  <programme channel="76" start="20261219080000 +0000" stop="20261219090000 +0000">
     <title lang="zh">大眾參與 2026</title>
     <date>2026-12-19</date>
   </programme>
-  <programme channel="76" start="20261219085500 +0000" stop="20261219110000 +0000">
-    <title lang="zh">澳洲女子職業足球聯賽-珀斯光輝 對 西悉尼流浪者</title>
+  <programme channel="76" start="20261219090000 +0000" stop="20261219110000 +0000">
+    <title lang="zh">香港聯賽盃-大埔 對 傑志</title>
     <date>2026-12-19</date>
   </programme>
   <programme channel="76" start="20261219110000 +0000" stop="20261219110500 +0000">
@@ -1580,12 +1496,12 @@
     <title lang="zh">大眾參與 2026</title>
     <date>2026-12-20</date>
   </programme>
-  <programme channel="76" start="20261219222500 +0000" stop="20261220003000 +0000">
+  <programme channel="76" start="20261219222500 +0000" stop="20261220004500 +0000">
     <title lang="zh">阿根廷冠軍盃-河床 對 貝格拉諾</title>
     <date>2026-12-20</date>
   </programme>
-  <programme channel="76" start="20261220003000 +0000" stop="20261220010000 +0000">
-    <title lang="zh">第46屆黃金海岸馬拉松精華</title>
+  <programme channel="76" start="20261220004500 +0000" stop="20261220010000 +0000">
+    <title lang="zh">Sports Life</title>
     <date>2026-12-20</date>
   </programme>
   <programme channel="76" start="20261220010000 +0000" stop="20261220013000 +0000">
@@ -1908,12 +1824,12 @@
     <title lang="zh">有線新聞</title>
     <date>2026-12-23</date>
   </programme>
-  <programme channel="76" start="20261223114500 +0000" stop="20261223120000 +0000">
+  <programme channel="76" start="20261223114500 +0000" stop="20261223115500 +0000">
     <title lang="zh">Green Touch</title>
     <date>2026-12-23</date>
   </programme>
-  <programme channel="76" start="20261223120000 +0000" stop="20261223140000 +0000">
-    <title lang="zh">東亞超級籃球聯賽-香港東方 對 琉球黃金帝王</title>
+  <programme channel="76" start="20261223115500 +0000" stop="20261223140000 +0000">
+    <title lang="zh">2026-2027賽季全國男⼦籃球聯賽-香港金牛 對  合肥狂風</title>
     <date>2026-12-23</date>
   </programme>
   <programme channel="76" start="20261223140000 +0000" stop="20261223150000 +0000">
@@ -1933,7 +1849,7 @@
     <date>2026-12-23</date>
   </programme>
   <programme channel="76" start="20261223173500 +0000" stop="20261223190500 +0000">
-    <title lang="zh">2026-2027賽季全國男⼦籃球聯賽-香港金牛 對  合肥狂風</title>
+    <title lang="zh">東亞超級籃球聯賽-香港東方 對 琉球黃金帝王</title>
     <date>2026-12-24</date>
   </programme>
   <programme channel="76" start="20261223190500 +0000" stop="20261223200000 +0000">
@@ -2016,184 +1932,98 @@
     <title lang="zh">Bloomberg 時段</title>
     <date>2026-12-24</date>
   </programme>
+  <programme channel="76" start="20261224153000 +0000" stop="20261224173500 +0000">
+    <title lang="zh">阿聯酋職業足球聯賽-FC沙迦  對  艾阿恩</title>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="76" start="20261224173500 +0000" stop="20261224180000 +0000">
+    <title lang="zh">Bloomberg 時段</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="76" start="20261224180000 +0000" stop="20261224190000 +0000">
+    <title lang="zh">Bloomberg 時段</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="76" start="20261224190000 +0000" stop="20261224200000 +0000">
+    <title lang="zh">Bloomberg 時段</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="76" start="20261224200000 +0000" stop="20261224210000 +0000">
+    <title lang="zh">Bloomberg 時段</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="76" start="20261224210000 +0000" stop="20261224220000 +0000">
+    <title lang="zh">Bloomberg 時段</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="76" start="20261224220000 +0000" stop="20261224230000 +0000">
+    <title lang="zh">亞洲勒芒系列賽</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="76" start="20261224230000 +0000" stop="20261225000000 +0000">
+    <title lang="zh">CGTN 時段</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="76" start="20261225000000 +0000" stop="20261225010000 +0000">
+    <title lang="zh">CGTN 時段</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="76" start="20261225010000 +0000" stop="20261225030000 +0000">
+    <title lang="zh">瑞典超級足球聯賽-天狼星 對 佐加頓斯</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="76" start="20261225030000 +0000" stop="20261225050000 +0000">
+    <title lang="zh">亞洲聯賽冠軍盃二級聯賽- 阿卡達  對  艾查捷拉</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="76" start="20261225050000 +0000" stop="20261225064500 +0000">
+    <title lang="zh">WDSF 亞洲霹靂舞錦標賽 2026</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="76" start="20261225064500 +0000" stop="20261225070000 +0000">
+    <title lang="zh">FIBA 女籃定格 - 費比芝(德國)</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="76" start="20261225070000 +0000" stop="20261225090000 +0000">
+    <title lang="zh">阿根廷甲組足球聯賽次階段附加賽準決賽-羅沙里奧中央 對 小保加</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="76" start="20261225090000 +0000" stop="20261225110000 +0000">
+    <title lang="zh">FIBA世界盃男子籃球美洲區資格賽-巴西 對 美國</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="76" start="20261225110000 +0000" stop="20261225120000 +0000">
+    <title lang="zh">Bloomberg 時段</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="76" start="20261225120000 +0000" stop="20261225121500 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="76" start="20261225121500 +0000" stop="20261225124500 +0000">
+    <title lang="zh">Bloomberg 時段</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="76" start="20261225124500 +0000" stop="20261225145000 +0000">
+    <title lang="zh">阿聯酋職業足球聯賽-艾查捷拉 對 艾迪哈夫拉</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="76" start="20261225145000 +0000" stop="20261225150000 +0000">
+    <title lang="zh">Bloomberg 時段</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="76" start="20261225150000 +0000" stop="20261225151500 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="76" start="20261225151500 +0000" stop="20261225153000 +0000">
+    <title lang="zh">Bloomberg 時段</title>
+    <date>2026-12-25</date>
+  </programme>
   <channel id="77">
     <display-name lang="Malaysia">HOY 77</display-name>
     <icon src="https://cdn.jsdelivr.net/gh/SGolden58/svg@main/Logo/HOYTV.svg.png" />
   </channel>
-  <programme channel="77" start="20261202164500 +0000" stop="20261202181500 +0000">
-    <title lang="zh">HOY 枱啦</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261202181500 +0000" stop="20261202184500 +0000">
-    <title lang="zh">東呃西騙</title>
-    <desc lang="zh">今時今日相信大家都經常接到詐騙電話，當你以為自己早有防範絕不上當，騙徒就假扮各種身份，令你跌入陷阱圈套！短劇「女特務007」由經典電話騙案改編，當中牽涉假公安、女特務! 是否聽見已覺得匪夷所思，但是事主偏偏中伏！由七師傅飾演女特務、BEN SIR飾演</desc>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261202184500 +0000" stop="20261202190000 +0000">
-    <title lang="zh">HOY娛樂</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261202190000 +0000" stop="20261202220000 +0000">
-    <title lang="zh">魚樂無限</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261202220000 +0000" stop="20261202230000 +0000">
-    <title lang="zh">長相思 第一季</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261202230000 +0000" stop="20261202233000 +0000">
-    <title lang="zh">HOY始做運動</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261202233000 +0000" stop="20261203000000 +0000">
-    <title lang="zh">Cable早晨 及 周大福人壽特約：天氣全視覺</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203000000 +0000" stop="20261203003000 +0000">
-    <title lang="zh">Cable早晨</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203003000 +0000" stop="20261203010000 +0000">
-    <title lang="zh">Cable早晨</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203010000 +0000" stop="20261203013000 +0000">
-    <title lang="zh">小樹俠湯姆</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203013000 +0000" stop="20261203015500 +0000">
-    <title lang="zh">非一般婚禮</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203015500 +0000" stop="20261203020000 +0000">
-    <title lang="zh">港鐵公司呈獻 : 建鐵路 見未來</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203020000 +0000" stop="20261203023000 +0000">
-    <title lang="zh">HOY始做運動</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203023000 +0000" stop="20261203030000 +0000">
-    <title lang="zh">犯罪者們</title>
-    <desc lang="zh">今集我們談及的兩宗藏屍案，2013年荃威花園，一名港龍空姐被前男友勒死，屍體藏在死者家中的衣櫃，其家人4日後才發現屍體！而1975年牛頭角下邨，則發生轟動一時的灶底藏屍案，一名婦人因金錢糾紛被乾兒子殺害，兇手用水泥將屍體密封在灶底。這宗灶底藏屍案，是</desc>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203030000 +0000" stop="20261203040000 +0000">
-    <title lang="zh">亞洲劇場 : 鬼怪 - 孤單又燦爛的神</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203040000 +0000" stop="20261203043000 +0000">
-    <title lang="zh">午間新聞 及 周大福人壽特約：天氣全視覺</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203043000 +0000" stop="20261203050000 +0000">
-    <title lang="zh">X Wallet 呈獻 : 你的保安 李寶安</title>
-    <desc lang="zh">臨海峯保安隊落實池早香倡議的「斷捨離義賣會」，她以斷捨離大師自居，強勢清走同事們的珍藏。眾人為保珍藏各出奇謀，卻始終逃不過她的魔掌。義賣會現場卻更是光怪陸離……究竟池早香最後能否如願令大家「斷捨離」，還是會引發一場更大的鬧劇呢？</desc>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203050000 +0000" stop="20261203053000 +0000">
-    <title lang="zh">一線搜查</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203053000 +0000" stop="20261203055500 +0000">
-    <title lang="zh">銀聯國際呈獻 : 20．40 姊妹遊</title>
-    <desc lang="zh">韓國公眾假期究竟如何渡過方能兼具地道與趣味？本集帶領觀眾解鎖韓國人的假日國民休閒行程。首站入住距離仁川機場僅十五分鐘車程的五星級Resort，解鎖室內水上樂園與奢華房型導賞；午後在美妝店進行智能膚質檢測，夜幕低垂時更直擊首爾極具人氣的「猛男 Show</desc>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203055500 +0000" stop="20261203060000 +0000">
-    <title lang="zh">賽馬會智啟潛能學習計劃呈獻 : 「殊」不簡單</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203060000 +0000" stop="20261203062500 +0000">
-    <title lang="zh">日本命力呈獻 : 健康關注組</title>
-    <desc lang="zh">一到落雨天，關節就痛到死去活來？老人家稱它為「風濕」。但原來醫學上的「風濕病」與傳統稱為的「風濕」，是兩回事！風濕年輕化，連年輕人都開始有關節問題? 究竟天氣轉變或者濕氣重，何解會令關節特別痛？</desc>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203062500 +0000" stop="20261203063000 +0000">
-    <title lang="zh">香港保險業聯會呈獻 : Action! 人生保障全就位</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203063000 +0000" stop="20261203080000 +0000">
-    <title lang="zh">HOY 枱啦</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203080000 +0000" stop="20261203083000 +0000">
-    <title lang="zh">美斯的奧奇島</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203083000 +0000" stop="20261203090000 +0000">
-    <title lang="zh">神勇小白鼠</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203090000 +0000" stop="20261203093000 +0000">
-    <title lang="zh">友夫日記</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203093000 +0000" stop="20261203100000 +0000">
-    <title lang="zh">嵐美與阿寶</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203100000 +0000" stop="20261203110000 +0000">
-    <title lang="zh">六點1小時新聞 及 周大福人壽特約：天氣全視覺</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203110000 +0000" stop="20261203112000 +0000">
-    <title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203112000 +0000" stop="20261203113000 +0000">
-    <title lang="zh">28Hse 搵樓App 特約 : 每日樓市</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203113000 +0000" stop="20261203120000 +0000">
-    <title lang="zh">X Wallet 呈獻 : 你的保安 李寶安</title>
-    <desc lang="zh">臨海峯保安隊落實池早香倡議的「斷捨離義賣會」，她以斷捨離大師自居，強勢清走同事們的珍藏。眾人為保珍藏各出奇謀，卻始終逃不過她的魔掌。義賣會現場卻更是光怪陸離……究竟池早香最後能否如願令大家「斷捨離」，還是會引發一場更大的鬧劇呢？</desc>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203120000 +0000" stop="20261203122500 +0000">
-    <title lang="zh">X Wallet 呈獻 : 你的保安 李寶安</title>
-    <desc lang="zh">珍多寶集團千金Creamy與暴躁送貨勤因推車相撞結怨。Creamy為避龍錦威逼婚竟突吻送貨勤解圍，二人由冤家變成歡喜冤家。身份差距之下，這段感情最終能否開花結果？</desc>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203122500 +0000" stop="20261203123000 +0000">
-    <title lang="zh">拆解6號密碼</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203123000 +0000" stop="20261203130000 +0000">
-    <title lang="zh">一線搜查</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203130000 +0000" stop="20261203133000 +0000">
-    <title lang="zh">銀聯國際呈獻 : 20．40 姊妹遊</title>
-    <desc lang="zh">作為首爾首屈一指的潮流集散地，聖水洞的網紅店究竟是名副其實抑或名過於實？兩位主持親身落場進行嚴格的「試伏」任務。她們率先朝聖傳說中以帥氣店員見稱的網紅 Cafe、體驗韓式人生四格拍貼機，隨後直踩全韓國規模最大的美妝旗艦店瘋狂掃貨。最後品嚐人氣極高的意</desc>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203133000 +0000" stop="20261203135200 +0000">
-    <title lang="zh">日本命力呈獻 : 健康關注組</title>
-    <desc lang="zh">偏頭痛一發作，不單止頭痛欲裂、怕光怕聲，甚至會噁心作嘔！坊間傳說「可樂加薯條」可以舒緩偏頭痛喎，還有飲齋啡、敷冰，又是否有效呢？偏頭痛其實屬於一種神經系統疾病，需要精準預防性治療！究竟怎樣正確用藥同根治？</desc>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203135200 +0000" stop="20261203140000 +0000">
-    <title lang="zh">周大福人壽呈獻 : 健康每一步</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203140000 +0000" stop="20261203143000 +0000">
-    <title lang="zh">犯罪者們</title>
-    <desc lang="zh">今集花家姐與嘉年，會講述兩宗因為迷信、因為金錢、因為慾念而鬧出人命的兇殺案，分別是1998年德福花園五屍命案，以及2002年白沙村姦殺女童案！它們的共同點，都是包裝成「邪術迷信」的犯罪，一個兇手假扮「風水大師」，實質是殺人奪財；另一個兇手則聲稱利用「</desc>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203143000 +0000" stop="20261203153000 +0000">
-    <title lang="zh">亞洲劇場 : 鬼怪 - 孤單又燦爛的神</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203153000 +0000" stop="20261203154500 +0000">
-    <title lang="zh">HOY娛樂</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="77" start="20261203154500 +0000" stop="20261203163000 +0000">
-    <title lang="zh">Better Together</title>
-    <date>2026-12-03</date>
-  </programme>
   <programme channel="77" start="20261203163000 +0000" stop="20261203180000 +0000">
     <title lang="zh">HOY 枱啦</title>
     <date>2026-12-04</date>
@@ -5746,192 +5576,188 @@
     <title lang="zh">HOY娛樂</title>
     <date>2026-12-24</date>
   </programme>
+  <programme channel="77" start="20261224154500 +0000" stop="20261224163000 +0000">
+    <title lang="zh">Better Together</title>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="77" start="20261224163000 +0000" stop="20261224180000 +0000">
+    <title lang="zh">HOY 枱啦</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261224180000 +0000" stop="20261224183000 +0000">
+    <title lang="zh">東呃西騙</title>
+    <desc lang="zh">KK園區相信現時無人不知！詐騙集團主要透過社交網站的招聘群組，以高報酬、低要求的海外筍工做招徠。一心想搵工搵快錢的人，很易中招！短劇「恐怖KK園」，事主因為想搵暑期工賺錢，然後有旅費去旅行，結果中伏，被困KK園數個月！ 而據他說園區基本上就是所有騙案</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261224183000 +0000" stop="20261224190000 +0000">
+    <title lang="zh">邊走邊煮滋味行</title>
+    <desc lang="zh">今天要帶大家往新竹苗栗，尋找用當地好好水好風做出的好物啦！Arthur和林莎第一站學習手工純米米粉的製作方法，感受著每一根米粉背後的匠心獨運。而第二站在苗栗獅潭，他們探索有機黑木耳的種植環境，體驗其生長的奧秘，新鮮木耳真的就長得好像耳朵一樣，好可愛啊</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261224190000 +0000" stop="20261224220000 +0000">
+    <title lang="zh">魚樂無限</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261224220000 +0000" stop="20261224225500 +0000">
+    <title lang="zh">長相思 第一季</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261224225500 +0000" stop="20261224230000 +0000">
+    <title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261224230000 +0000" stop="20261224233000 +0000">
+    <title lang="zh">HOY始做運動</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261224233000 +0000" stop="20261225000000 +0000">
+    <title lang="zh">Cable早晨 及 周大福人壽特約：天氣全視覺</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225000000 +0000" stop="20261225003000 +0000">
+    <title lang="zh">Cable早晨 及 周大福人壽特約：天氣全視覺</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225003000 +0000" stop="20261225010000 +0000">
+    <title lang="zh">Cable早晨 及 周大福人壽特約：天氣全視覺</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225010000 +0000" stop="20261225013000 +0000">
+    <title lang="zh">開飯啦聖誕</title>
+    <desc lang="zh">今集是聖誕節正日，請來李偉強 (強哥)及譚詠儀（小儀）做嘉賓廚師來分享兩道聖誕派對菜式，強哥的《肩胛小牛柳泡菜格仔餅》以薯餅做格仔餅，疊上層層小牛柳、牛油果及鵪鶉蛋，適合聖誕派對與好友分享美食；小儀更教煮經典聖誕菜式《菌香富貴焗酥皮春雞》，以春雞取代</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225013000 +0000" stop="20261225015500 +0000">
+    <title lang="zh">我間屋有嘢睇</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225015500 +0000" stop="20261225020000 +0000">
+    <title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225020000 +0000" stop="20261225023000 +0000">
+    <title lang="zh">HOY始做運動</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225023000 +0000" stop="20261225030000 +0000">
+    <title lang="zh">犯罪者們</title>
+    <desc lang="zh">今集，兩位主持人會剖析兩宗令全港震驚嘅童黨殺人案，1985年寶馬山雙屍案，以及1997年秀茂坪燒屍案，殺人過程恐怖，破案始未曲折！而兩單案的共通點，第一：都是因為同儕壓力而集體犯罪、第二：案中都有未成年犯轉為污點証人，他們的作供成為破案關鍵！</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225030000 +0000" stop="20261225040000 +0000">
+    <title lang="zh">UA亞洲聯合財務呈獻: 亞洲劇場 : 殺手媽咪</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225040000 +0000" stop="20261225042500 +0000">
+    <title lang="zh">午間新聞 及 周大福人壽特約：天氣全視覺</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225042500 +0000" stop="20261225043000 +0000">
+    <title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225043000 +0000" stop="20261225050000 +0000">
+    <title lang="zh">X Wallet 呈獻 : 你的保安 李寶安</title>
+    <desc lang="zh">聖誕聯誼夜正式拉開帷幕，臨海峯眾人與「邱比特事務所」殺入 War Game 戰場與燭光晚餐。豈料女嘉賓連環放飛機，戰場配對亂成一團，餐桌上更暗潮湧動、狀況百出。究竟這場荒誕失控的聖誕奇遇會爆出怎樣的火花，眾人又能否在佳節迎來意想不到的緣分呢？</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225050000 +0000" stop="20261225053000 +0000">
+    <title lang="zh">一線搜查</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225053000 +0000" stop="20261225055500 +0000">
+    <title lang="zh">foodpanda 呈獻 : 煮題COOK之香港滋味</title>
+    <desc lang="zh">本集兩位主持帶觀眾走進廚魔名人坊，由米芝蓮大廚鄭錦富（富哥）親自揭開多道富豪私房菜的製作奧秘，包括薄片咕嚕肉、燕窩釀鳳翼及手工琵琶豆腐，重現經典老粵菜風華。此外，兩位大廚Jacky與Ricky更以「懷舊菜式新變奏」為題，分別以蓮藕創作素咕嚕肉，以及豪</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225055500 +0000" stop="20261225060000 +0000">
+    <title lang="zh">香港保險業聯會呈獻 : Action! 人生保障全就位</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225060000 +0000" stop="20261225062200 +0000">
+    <title lang="zh">健康關注組</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225062200 +0000" stop="20261225063000 +0000">
+    <title lang="zh">周大福人壽呈獻 : 健康每一步</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225063000 +0000" stop="20261225080000 +0000">
+    <title lang="zh">HOY 枱啦</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225080000 +0000" stop="20261225083000 +0000">
+    <title lang="zh">恐龍大牧場</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225083000 +0000" stop="20261225090000 +0000">
+    <title lang="zh">神勇小白鼠</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225090000 +0000" stop="20261225093000 +0000">
+    <title lang="zh">友夫日記</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225093000 +0000" stop="20261225100000 +0000">
+    <title lang="zh">嵐美與阿寶</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225100000 +0000" stop="20261225102500 +0000">
+    <title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225102500 +0000" stop="20261225103000 +0000">
+    <title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225103000 +0000" stop="20261225110000 +0000">
+    <title lang="zh">開飯啦聖誕</title>
+    <desc lang="zh">今集是聖誕節正日，請來李偉強 (強哥)及譚詠儀（小儀）做嘉賓廚師來分享兩道聖誕派對菜式，強哥的《肩胛小牛柳泡菜格仔餅》以薯餅做格仔餅，疊上層層小牛柳、牛油果及鵪鶉蛋，適合聖誕派對與好友分享美食；小儀更教煮經典聖誕菜式《菌香富貴焗酥皮春雞》，以春雞取代</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225110000 +0000" stop="20261225113000 +0000">
+    <title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225113000 +0000" stop="20261225120000 +0000">
+    <title lang="zh">X Wallet 呈獻 : 你的保安 李寶安</title>
+    <desc lang="zh">聖誕聯誼夜正式拉開帷幕，臨海峯眾人與「邱比特事務所」殺入 War Game 戰場與燭光晚餐。豈料女嘉賓連環放飛機，戰場配對亂成一團，餐桌上更暗潮湧動、狀況百出。究竟這場荒誕失控的聖誕奇遇會爆出怎樣的火花，眾人又能否在佳節迎來意想不到的緣分呢？</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225120000 +0000" stop="20261225123000 +0000">
+    <title lang="zh">X Wallet 呈獻 : 臨海峯答問大會</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225123000 +0000" stop="20261225130000 +0000">
+    <title lang="zh">一線搜查</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225130000 +0000" stop="20261225133000 +0000">
+    <title lang="zh">foodpanda 呈獻 : 煮題COOK之香港滋味</title>
+    <desc lang="zh">聖誕節想感受頂級滋味？今集名廚張錦祥與Jacky先帶大家走進米芝蓮星級食府萬豪金殿，試食總廚鄧家濠的匠心粵菜，包括崑崙鮑甫、綠柳垂絲、老菜脯燒鵝及薑蔥汁煎蟹鉗，偷師傳統與現代融合的秘訣！二人隨即回廠迎接時尚女神周汶錡Kathy，親手呈獻香氣四溢的「檸</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225133000 +0000" stop="20261225140000 +0000">
+    <title lang="zh">健康關注組</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225140000 +0000" stop="20261225143000 +0000">
+    <title lang="zh">犯罪者們</title>
+    <desc lang="zh">根據政府統計處的數據，2024年，全港就有946名10至15歲的少年因干犯刑事罪行被捕！到了2025年，這個數字更升至1,038人！今集，我們深入剖析兩宗轟動的童黨殺人案，分別是2004年藍田虐殺少女案，以及2007年觀塘玉蓮臺毆殺少年案。這兩宗案件</desc>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225143000 +0000" stop="20261225153000 +0000">
+    <title lang="zh">UA亞洲聯合財務呈獻: 亞洲劇場 : 殺手媽咪</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="77" start="20261225153000 +0000" stop="20261225154500 +0000">
+    <title lang="zh">HOY娛樂</title>
+    <date>2026-12-25</date>
+  </programme>
   <channel id="78">
     <display-name lang="Malaysia">HOY 78</display-name>
     <icon src="https://cdn.jsdelivr.net/gh/SGolden58/svg@main/Logo/HOYTV.svg.png" />
   </channel>
-  <programme channel="78" start="20261202160000 +0000" stop="20261202163000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261202163000 +0000" stop="20261202170000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261202170000 +0000" stop="20261202173000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261202173000 +0000" stop="20261202180000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261202180000 +0000" stop="20261202183000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261202183000 +0000" stop="20261202190000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261202190000 +0000" stop="20261202193000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261202193000 +0000" stop="20261202200000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261202200000 +0000" stop="20261202203000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261202203000 +0000" stop="20261202210000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261202210000 +0000" stop="20261202213000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261202213000 +0000" stop="20261202220000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261202220000 +0000" stop="20261202223000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261202223000 +0000" stop="20261202230000 +0000">
-    <title lang="zh">一線搜查</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261202230000 +0000" stop="20261202233000 +0000">
-    <title lang="zh">Cable早晨 及 周大福人壽特約：天氣全視覺</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261202233000 +0000" stop="20261203000000 +0000">
-    <title lang="zh">Cable早晨 及 周大福人壽特約：天氣全視覺</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203000000 +0000" stop="20261203003000 +0000">
-    <title lang="zh">Cable 早晨</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203003000 +0000" stop="20261203010000 +0000">
-    <title lang="zh">Cable 早晨</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203010000 +0000" stop="20261203020000 +0000">
-    <title lang="zh">股市直播室</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203020000 +0000" stop="20261203033000 +0000">
-    <title lang="zh">時事HOY角度</title>
-    <desc lang="zh">綜合時事資訊節目，以時事及焦點新聞為主軸，延伸至健康、週末消閒、本地故事及實用生活資訊。邀請專家、學者為觀眾帶來客觀、深度與廣度兼備的觀點，讓觀眾在短時間內掌握新聞重點，對複雜議題建立清晰、全面及理性的理解。</desc>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203033000 +0000" stop="20261203040000 +0000">
-    <title lang="zh">家國天下</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203040000 +0000" stop="20261203042500 +0000">
-    <title lang="zh">午間新聞 及 周大福人壽特約：天氣全視覺</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203042500 +0000" stop="20261203043000 +0000">
-    <title lang="zh">賽馬會智啟潛能學習計劃呈獻 : 「殊」不簡單</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203043000 +0000" stop="20261203050000 +0000">
-    <title lang="zh">智‧創未來</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203050000 +0000" stop="20261203052500 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203052500 +0000" stop="20261203053000 +0000">
-    <title lang="zh">香港保險業聯會呈獻 : Action! 人生保障全就位</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203053000 +0000" stop="20261203060000 +0000">
-    <title lang="zh">一線搜查</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203060000 +0000" stop="20261203075500 +0000">
-    <title lang="zh">財經HOY視野</title>
-    <desc lang="zh">結合「企業宏觀、科技微觀、個人理財、環球實戰」的現代財經節目。於港股交易時段，加強與觀眾互動，加插「多渠道即時問股價」環節，嘉賓主持即時分析回應，亦會總結亞洲市況、前瞻歐美股市重點，超前部署投資分析。</desc>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203075500 +0000" stop="20261203080000 +0000">
-    <title lang="zh">港鐵公司呈獻 : 建鐵路  見未來</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203080000 +0000" stop="20261203083000 +0000">
-    <title lang="zh">股市直播室</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203083000 +0000" stop="20261203090000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203090000 +0000" stop="20261203093000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203093000 +0000" stop="20261203100000 +0000">
-    <title lang="zh">股市直播室</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203100000 +0000" stop="20261203110000 +0000">
-    <title lang="zh">六點1小時新聞 及 周大福人壽特約：天氣全視覺</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203110000 +0000" stop="20261203112000 +0000">
-    <title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203112000 +0000" stop="20261203113000 +0000">
-    <title lang="zh">28Hse搵樓App特約 : 每日樓市</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203113000 +0000" stop="20261203115000 +0000">
-    <title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203115000 +0000" stop="20261203120000 +0000">
-    <title lang="zh">28Hse搵樓App特約 : 每日樓市</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203120000 +0000" stop="20261203123000 +0000">
-    <title lang="zh">一線搜查</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203123000 +0000" stop="20261203130000 +0000">
-    <title lang="zh">手語新聞報道</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203130000 +0000" stop="20261203140000 +0000">
-    <title lang="zh">九點1小時新聞</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203140000 +0000" stop="20261203143000 +0000">
-    <title lang="zh">國際最前線</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203143000 +0000" stop="20261203150000 +0000">
-    <title lang="zh">國際最前線</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203150000 +0000" stop="20261203153000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-03</date>
-  </programme>
-  <programme channel="78" start="20261203153000 +0000" stop="20261203160000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-03</date>
-  </programme>
   <programme channel="78" start="20261203160000 +0000" stop="20261203163000 +0000">
     <title lang="zh">有線新聞</title>
     <date>2026-12-04</date>
@@ -10197,1014 +10023,242 @@
     <title lang="zh">有線新聞</title>
     <date>2026-12-24</date>
   </programme>
+  <programme channel="78" start="20261224153000 +0000" stop="20261224160000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="78" start="20261224160000 +0000" stop="20261224163000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261224163000 +0000" stop="20261224170000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261224170000 +0000" stop="20261224173000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261224173000 +0000" stop="20261224180000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261224180000 +0000" stop="20261224183000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261224183000 +0000" stop="20261224190000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261224190000 +0000" stop="20261224193000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261224193000 +0000" stop="20261224200000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261224200000 +0000" stop="20261224203000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261224203000 +0000" stop="20261224210000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261224210000 +0000" stop="20261224213000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261224213000 +0000" stop="20261224220000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261224220000 +0000" stop="20261224223000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261224223000 +0000" stop="20261224230000 +0000">
+    <title lang="zh">一線搜查</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261224230000 +0000" stop="20261224233000 +0000">
+    <title lang="zh">Cable早晨 及 周大福人壽特約：天氣全視覺</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261224233000 +0000" stop="20261225000000 +0000">
+    <title lang="zh">Cable早晨 及 周大福人壽特約：天氣全視覺</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225000000 +0000" stop="20261225003000 +0000">
+    <title lang="zh">Cable早晨 及 周大福人壽特約：天氣全視覺</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225003000 +0000" stop="20261225010000 +0000">
+    <title lang="zh">Cable早晨 及 周大福人壽特約：天氣全視覺</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225010000 +0000" stop="20261225012500 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225012500 +0000" stop="20261225013000 +0000">
+    <title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225013000 +0000" stop="20261225015500 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225015500 +0000" stop="20261225020000 +0000">
+    <title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225020000 +0000" stop="20261225023000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225023000 +0000" stop="20261225030000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225030000 +0000" stop="20261225033000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225033000 +0000" stop="20261225040000 +0000">
+    <title lang="zh">智‧創未來</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225040000 +0000" stop="20261225042500 +0000">
+    <title lang="zh">午間新聞 及 周大福人壽特約：天氣全視覺</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225042500 +0000" stop="20261225043000 +0000">
+    <title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225043000 +0000" stop="20261225050000 +0000">
+    <title lang="zh">家國天下</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225050000 +0000" stop="20261225053000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225053000 +0000" stop="20261225060000 +0000">
+    <title lang="zh">一線搜查</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225060000 +0000" stop="20261225063000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225063000 +0000" stop="20261225070000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225070000 +0000" stop="20261225072500 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225072500 +0000" stop="20261225073000 +0000">
+    <title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225073000 +0000" stop="20261225075500 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225075500 +0000" stop="20261225080000 +0000">
+    <title lang="zh">香港保險業聯會呈獻 : Action! 人生保障全就位</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225080000 +0000" stop="20261225083000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225083000 +0000" stop="20261225090000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225090000 +0000" stop="20261225093000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225093000 +0000" stop="20261225100000 +0000">
+    <title lang="zh">智‧創未來</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225100000 +0000" stop="20261225102500 +0000">
+    <title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225102500 +0000" stop="20261225103000 +0000">
+    <title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225103000 +0000" stop="20261225105500 +0000">
+    <title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225105500 +0000" stop="20261225110000 +0000">
+    <title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225110000 +0000" stop="20261225113000 +0000">
+    <title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225113000 +0000" stop="20261225120000 +0000">
+    <title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225120000 +0000" stop="20261225123000 +0000">
+    <title lang="zh">一線搜查</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225123000 +0000" stop="20261225130000 +0000">
+    <title lang="zh">手語新聞報道</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225130000 +0000" stop="20261225133000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225133000 +0000" stop="20261225140000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225140000 +0000" stop="20261225143000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225143000 +0000" stop="20261225150000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
+  <programme channel="78" start="20261225150000 +0000" stop="20261225153000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-25</date>
+  </programme>
   <channel id="99">
     <display-name lang="Malaysia">ViuTV</display-name>
     <icon src="https://cdn.jsdelivr.net/gh/SGolden58/svg@main/Logo/ViuTV.png" />
   </channel>
-  <programme channel="99" start="20261216224913 +0000" stop="20261217044913 +0000">
+  <programme channel="99" start="20261217200634 +0000" stop="20261218020634 +0000">
     <title lang="zh">ViuTV Schedule</title>
     <desc lang="zh">Data Syncing...</desc>
-    <date>2026-12-17</date>
+    <date>2026-12-18</date>
   </programme>
   <channel id="96">
     <display-name lang="Malaysia">ViuTVsix</display-name>
     <icon src="https://cdn.jsdelivr.net/gh/SGolden58/svg@main/Logo//ViuTVsix.png" />
   </channel>
-  <programme channel="96" start="20261216224913 +0000" stop="20261217044913 +0000">
+  <programme channel="96" start="20261217200634 +0000" stop="20261218020634 +0000">
     <title lang="zh">ViuTV Schedule</title>
     <desc lang="zh">Data Syncing...</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <channel id="370136">
-    <display-name lang="Malaysia">TV1</display-name>
-    <icon src="https://epg.pw/media/images/epg/2024/06/12/20240612105904271177_79.png" />
-  </channel>
-  <programme channel="370136" start="20261216000000 +0000" stop="20261216020000 +0000">
-    <title lang="zh">SIARAN LANGSUNG: Selamat Pagi Malaysia</title>
-    <desc>Memaparkan perkembangan isu-isu semasa, sains, teknologi, perundangan, kerohanian, inisiatif kerajaan, kemasyarakatan, aktiviti seni, desa dan aktiviti jabatan, kementerian, negeri-negeri serta pertubuhan bukan kerajaan (NGO).</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216020000 +0000" stop="20261216040000 +0000">
-    <title lang="zh">Langsung Dari Parlimen</title>
-    <desc>Ikuti Mesyuarat Ketiga, Penggal Kelima, Parlimen Malaysia ke-15. Siaran Langsung Dewan Rakyat pada 5 Oktober 2026 hingga 8 Disember 2026 dan Dewan Negara pada 30 November 2026 hingga 22 Disember 2026.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216040000 +0000" stop="20261216050000 +0000">
-    <title lang="zh">WORLD WATCH: Deep Water Salvage</title>
-    <desc>Mengisahkan pasukan penyelamat marin antarabangsa yang berusaha mendapatkan semula kapal-kapal yang karam akibat ribut ganas. Siri dokumentari ini memaparkan operasi penyelamatan berisiko tinggi di Amerika Syarikat, Amerika Tengah dan United Kingdom serta cabaran yang dihadapi oleh kru penyelamat.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216050000 +0000" stop="20261216053000 +0000">
-    <title lang="zh">Berita Tengah Hari </title>
-    <desc>Memaparkan perkembangan berita dalam dan luar negara, berita sukan dan berita hiburan. (Azan Zohor : 13:12)</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216053000 +0000" stop="20261216063000 +0000">
-    <title lang="zh">BIDADARI: Cinta Maya</title>
-    <desc>Saksikan lakonan Yana Samsudin, Afiq Muiz, Beego, Nazeera Sardi, Zarina Zainuddin, Wan Nur Azlin, Ema Akma, Shakilla Khoriri, Riz Amin.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216063000 +0000" stop="20261216070000 +0000">
-    <title lang="zh">CUIT-CUIT: Kronologi Si Penjual Roti</title>
-    <desc>Saksikan drama lakonan Zahiril Adzim, Mior Hashim Manaf, Yassin Salleh, Eunos Madeonos, Yana Alyahya, Shera Aiyob, Azhan Rani dan Azizah Mahzan.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216070000 +0000" stop="20261216070500 +0000">
-    <title lang="zh">Berita Semasa</title>
-    <desc>Memaparkan perkembangan berita semasa dan terkini.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216070500 +0000" stop="20261216080000 +0000">
-    <title lang="zh">Cuit Sikit, Jangan Sentap</title>
-    <desc>Rancangan ini mengetengahkan isu golongan muda yang menyentuh nilai-nilai murni dan kerohanian.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216080000 +0000" stop="20261216080500 +0000">
-    <title lang="zh">Berita Semasa</title>
-    <desc>Memaparkan perkembangan berita semasa dan terkini.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216080500 +0000" stop="20261216083000 +0000">
-    <title lang="zh">Dapur Ribut PJRM</title>
-    <desc>Rancangan menarik untuk tontonan anda sekeluarga.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216083000 +0000" stop="20261216090000 +0000">
-    <title lang="zh">SIARAN LANGSUNG: Biz Malaysia</title>
-    <desc>Saksikan perkembangan terkini dunia ekonomi Malaysia dalam Biz Malaysia. (Azan Asar  : 16:34)</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216090000 +0000" stop="20261216100000 +0000">
-    <title lang="zh">Berita Wilayah </title>
-    <desc>Memaparkan perkembangan berita dari negeri-negeri di seluruh negara.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216100000 +0000" stop="20261216104500 +0000">
-    <title lang="zh">Fikrah</title>
-    <desc>Saksikan diskusi mengenai permasalahan dan isu-isu mengenai agama.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216104500 +0000" stop="20261216114400 +0000">
-    <title lang="zh">Citra: Buang Segala Tentang Dia</title>
-    <desc>Alisa yang terpaksa menghadapi penderitaan rumah tangga apabila suaminya, Zaid, berubah sikap dan bertindak kasar sehingga meninggalkan trauma mendalam. Kehadiran Via, bekas kekasih Zaid, serta Ibra yang kembali meluahkan perasaan menambahkan konflik dalam hidup Alisa. Namun, trauma masa lalu membuatkan Alisa sukar untuk membuka kembali pintu hatinya. (Azan Maghrib : 19:09)</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216114400 +0000" stop="20261216120000 +0000">
-    <title lang="zh">Kanta 744</title>
-    <desc>Berita ringkas dan padat merangkumi semua segmen termasuk nasional, semasa, ekonomi, dunia, sukan, hiburan dan lain-lain.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216120000 +0000" stop="20261216123000 +0000">
-    <title lang="zh">Berita Perdana</title>
-    <desc>Memaparkan perkembangan berita dalam dan luar negara, berita sukan serta berita hiburan. (Azan Isyak 20:23)</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216123000 +0000" stop="20261216130000 +0000">
-    <title lang="zh">Malaysia Tonight</title>
-    <desc>Bringing the latest updates from across the globe.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216130000 +0000" stop="20261216140000 +0000">
-    <title lang="zh">SIARAN LANGSUNG: Bicara Naratif</title>
-    <desc>Program bicarawara bertema naratif bersama tetamu undangan dan membincangkan isu semasa sebagai topik pilihan.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216140000 +0000" stop="20261216141500 +0000">
-    <title lang="zh">Dunia 10</title>
-    <desc>Memaparkan perkembangan berita luar negara.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216141500 +0000" stop="20261216143000 +0000">
-    <title lang="zh">Promo / PSA / Kapsul</title>
-    <desc>Paparan promo semasa, PSA, kapsul kenegaraan dan nilai-nilai murni.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216143000 +0000" stop="20261216153000 +0000">
-    <title lang="zh">SPEKTRA: Isteri Untuk Diiktiraf</title>
-    <desc>Sebuah drama bersiri berkisar kekeluargaan lakonan Elvina Mohamad, Redza Rosli, Dayana Roza, Janna Nick, Shiela Rusly dan Shah Jazle.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216153000 +0000" stop="20261216160000 +0000">
-    <title lang="zh">Special On 1: Innovation Nation 2025</title>
-    <desc>Rancangan majalah yang memaparkan pelbagai inovasi dan teknologi terkini dari serata dunia dalam penghasilan produk akhir bagi kegunaan profesional dan komersil.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216160000 +0000" stop="20261216163000 +0000">
-    <title lang="zh">Berita Tengah Malam</title>
-    <desc>Memaparkan perkembangan berita dalam dan luar negara.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216163000 +0000" stop="20261216173000 +0000">
-    <title lang="zh">Cinta Maya</title>
-    <desc>Hashimah kecewa! Tetapi kenapa Shamsul keluar dari rumah? Zainuddin adakan makan malam romantik untuk Wan Alina. Berbaikkah mereka semua? Saksikan lakonan Yana Samsudin, Afiq Muiz, Beego, Nazeera Sardi, Zarina Zainuddin, Wan Nur Azlin, Ema Akma, Shakilla Khoriri dan Riz Amin.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216173000 +0000" stop="20261216180000 +0000">
-    <title lang="zh">Diari Borneo</title>
-    <desc>Bersama Fakhri Shafiq yang akan berkongsi tentang keindahan di Borneo.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216180000 +0000" stop="20261216190000 +0000">
-    <title lang="zh">Isteri Untuk Diiktiraf</title>
-    <desc>Sebuah drama bersiri berkisar kekeluargaan lakonan Elvina Mohamad, Redza Rosli, Dayana Roza, Janna Nick, Shiela Rusly, Shah Jazle.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216190000 +0000" stop="20261216193000 +0000">
-    <title lang="zh">Pelik Pedia</title>
-    <desc>Sebuah majalah travelog yang memaparkan keunikan dan keistimewaan sesuatu tempat.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216193000 +0000" stop="20261216203000 +0000">
-    <title lang="zh">Buang Segala Tentang Dia</title>
-    <desc>Alisa yang berkahwin dengan Zaid atas pilihan keluarga namun Alisa ditinggalkan oleh Zaid kerana kembali pada kekasih lamanya Sue. Ibra, bekas majikannya memang suka pada Alisa sejak sekian lama cuba ingin mendapatkan Alisa kembali.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216203000 +0000" stop="20261216210000 +0000">
-    <title lang="zh">Kronologi Si Penjual Roti</title>
-    <desc>Saksikan drama lakonan Zahiril Adzim, Mior Hashim Manaf, Yassin Salleh, Eunos Madeonos, Yana Alyahya, Shera Aiyob, Azhan Rani dan Azizah Mahzan.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216210000 +0000" stop="20261216212500 +0000">
-    <title lang="zh">Solusi Alam</title>
-    <desc>Solusi Alam Siri 1 menyingkap sejauh mana herba yang dijadikan solusi mampu bertindak sebagai bahan alternatif kepada masyarakat moden kini.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216212500 +0000" stop="20261216213000 +0000">
-    <title lang="zh">Promo / PSA / Kapsul</title>
-    <desc>Paparan promo semasa, PSA, kapsul kenegaraan dan nilai-nilai murni.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216213000 +0000" stop="20261216220000 +0000">
-    <title lang="zh">Bacaan Ar Rahman/ Al Mulk/ Yassin/ Al Waqiah</title>
-    <desc>Bacaan Ar Rahman/ Al Mulk/ Yassin/ Al Waqiah. (Azan Subuh : 05:59)</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216220000 +0000" stop="20261216220200 +0000">
-    <title lang="zh">Lagu Negaraku</title>
-    <desc>Nyanyian lagu Negaraku</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216220200 +0000" stop="20261216230000 +0000">
-    <title lang="zh">Fikrah</title>
-    <desc>Saksikan diskusi mengenai permasalahan dan isu-isu mengenai agama.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216230000 +0000" stop="20261216234400 +0000">
-    <title lang="zh">Berita Pagi</title>
-    <desc>Memaparkan perkembangan berita dalam negara.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261216234400 +0000" stop="20261217000000 +0000">
-    <title lang="zh">Kanta 744</title>
-    <desc>Berita ringkas dan padat merangkumi semua segmen termasuk nasional, semasa, ekonomi, dunia, sukan, hiburan dan lain-lain.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370136" start="20261217000000 +0000" stop="20261217020000 +0000">
-    <title lang="zh">SIARAN LANGSUNG: Selamat Pagi Malaysia</title>
-    <desc>Memaparkan perkembangan isu-isu semasa, sains, teknologi, perundangan, kerohanian, inisiatif kerajaan, kemasyarakatan, aktiviti seni, desa dan aktiviti jabatan, kementerian, negeri-negeri serta pertubuhan bukan kerajaan (NGO).</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217020000 +0000" stop="20261217040000 +0000">
-    <title lang="zh">Langsung Dari Parlimen</title>
-    <desc>Ikuti Mesyuarat Ketiga, Penggal Kelima, Parlimen Malaysia ke-15. Siaran Langsung Dewan Rakyat pada 5 Oktober 2026 hingga 8 Disember 2026 dan Dewan Negara pada 30 November 2026 hingga 22 Disember 2026.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217040000 +0000" stop="20261217050000 +0000">
-    <title lang="zh">WORLD WATCH: Deep Water Salvage</title>
-    <desc>Mengisahkan pasukan penyelamat marin antarabangsa yang berusaha mendapatkan semula kapal-kapal yang karam akibat ribut ganas. Siri dokumentari ini memaparkan operasi penyelamatan berisiko tinggi di Amerika Syarikat, Amerika Tengah dan United Kingdom serta cabaran yang dihadapi oleh kru penyelamat.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217050000 +0000" stop="20261217053000 +0000">
-    <title lang="zh">Berita Tengah Hari </title>
-    <desc>Memaparkan perkembangan berita dalam dan luar negara, berita sukan dan berita hiburan. (Azan Zohor : 13:12)</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217053000 +0000" stop="20261217063000 +0000">
-    <title lang="zh">BIDADARI: Cinta Maya</title>
-    <desc>Saksikan lakonan Yana Samsudin, Afiq Muiz, Beego, Nazeera Sardi, Zarina Zainuddin, Wan Nur Azlin, Ema Akma, Shakilla Khoriri, Riz Amin.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217063000 +0000" stop="20261217070000 +0000">
-    <title lang="zh">CUIT-CUIT: Keringat Firdausi</title>
-    <desc>Saksikan drama lakonan bertajuk 'Keringat Firdausi' dalam slot CUIT-CUIT di tv1.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217070000 +0000" stop="20261217070500 +0000">
-    <title lang="zh">Berita Semasa</title>
-    <desc>Memaparkan perkembangan berita semasa dan terkini.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217070500 +0000" stop="20261217080000 +0000">
-    <title lang="zh">Diari Rawat</title>
-    <desc>Saksikan perbincangan bersama pakar kesihatan dan tetamu undangan dengan isu-isu kesihatan terkini di Diari Rawat.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217080000 +0000" stop="20261217080500 +0000">
-    <title lang="zh">Berita Semasa</title>
-    <desc>Memaparkan perkembangan berita semasa dan terkini.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217080500 +0000" stop="20261217083000 +0000">
-    <title lang="zh">Dapur Ribut PJRM</title>
-    <desc>Rancangan menarik untuk tontonan anda sekeluarga.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217083000 +0000" stop="20261217090000 +0000">
-    <title lang="zh">Biz Malaysia</title>
-    <desc>Memaparkan perkembangan berita ekonomi, korporat dan perniagaan serta laporan saham. (Azan Asar  : 16:35)</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217090000 +0000" stop="20261217100000 +0000">
-    <title lang="zh">Berita Wilayah </title>
-    <desc>Memaparkan perkembangan berita dari negeri-negeri di seluruh negara.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217100000 +0000" stop="20261217104500 +0000">
-    <title lang="zh">Dengarlah Dulu...</title>
-    <desc>Dengarlah Dulu... ialah program bual bicara yang mengupas pelbagai isu kehidupan, kekeluargaan dan kemasyarakatan dari perspektif Islam. Dengan pendekatan santai dan penuh hikmah, program ini mengajak penonton memahami sesuatu perkara sebelum membuat penilaian atau keputusan.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217104500 +0000" stop="20261217114400 +0000">
-    <title lang="zh">Citra: Buang Segala Tentang Dia</title>
-    <desc>Alisa yang terpaksa menghadapi penderitaan rumah tangga apabila suaminya, Zaid, berubah sikap dan bertindak kasar sehingga meninggalkan trauma mendalam. Kehadiran Via, bekas kekasih Zaid, serta Ibra yang kembali meluahkan perasaan menambahkan konflik dalam hidup Alisa. Namun, trauma masa lalu membuatkan Alisa sukar untuk membuka kembali pintu hatinya. (Azan Maghrib : 19:09)</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217114400 +0000" stop="20261217120000 +0000">
-    <title lang="zh">Kanta 744</title>
-    <desc>Berita ringkas dan padat merangkumi semua segmen termasuk nasional, semasa, ekonomi, dunia, sukan, hiburan dan lain-lain.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217120000 +0000" stop="20261217123000 +0000">
-    <title lang="zh">Berita Perdana</title>
-    <desc>Memaparkan perkembangan berita dalam dan luar negara, berita sukan serta berita hiburan. (Azan Isyak 20:24)</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217123000 +0000" stop="20261217130000 +0000">
-    <title lang="zh">Malaysia Tonight</title>
-    <desc>Bringing the latest updates from across the globe.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217130000 +0000" stop="20261217140000 +0000">
-    <title lang="zh">SIARAN LANGSUNG: Forum Perdana Ehwal Islam</title>
-    <desc>Ikuti perbincangan mengenai permasalahan berkaitan agama dan isu semasa.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217140000 +0000" stop="20261217141500 +0000">
-    <title lang="zh">Dunia 10</title>
-    <desc>Memaparkan perkembangan berita luar negara.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217141500 +0000" stop="20261217143000 +0000">
-    <title lang="zh">Promo / PSA / Kapsul</title>
-    <desc>Paparan promo semasa, PSA, kapsul kenegaraan dan nilai-nilai murni.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217143000 +0000" stop="20261217153000 +0000">
-    <title lang="zh">Skuad JPJ 2.0</title>
-    <desc>Saksikan lakonan Rashdan Baba, Saharul Ridzwan, Fify Azmi, Kodi Rasheed, Sefik Khair dan Fiza Thomas.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217153000 +0000" stop="20261217160000 +0000">
-    <title lang="zh">Special On 1: Innovation Nation 2025</title>
-    <desc>Rancangan majalah yang memaparkan pelbagai inovasi dan teknologi terkini dari serata dunia dalam penghasilan produk akhir bagi kegunaan profesional dan komersil.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217160000 +0000" stop="20261217163000 +0000">
-    <title lang="zh">Berita Tengah Malam</title>
-    <desc>Memaparkan perkembangan berita dalam dan luar negara.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217163000 +0000" stop="20261217173000 +0000">
-    <title lang="zh">Cinta Maya</title>
-    <desc>Hashimah kecewa! Tetapi kenapa Shamsul keluar dari rumah? Zainuddin adakan makan malam romantik untuk Wan Alina. Berbaikkah mereka semua? Saksikan lakonan Yana Samsudin, Afiq Muiz, Beego, Nazeera Sardi, Zarina Zainuddin, Wan Nur Azlin, Ema Akma, Shakilla Khoriri dan Riz Amin.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217173000 +0000" stop="20261217180000 +0000">
-    <title lang="zh">Diari Borneo</title>
-    <desc>Bersama Fakhri Shafiq yang akan berkongsi tentang keindahan di Borneo.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217180000 +0000" stop="20261217190000 +0000">
-    <title lang="zh">Skuad JPJ 2.0</title>
-    <desc>Saksikan lakonan Rashdan Baba, Saharul Ridzwan, Fify Azmi, Kodi Rasheed, Sefik Khair dan Fiza Thomas.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217190000 +0000" stop="20261217193000 +0000">
-    <title lang="zh">Pelik Pedia</title>
-    <desc>Sebuah majalah travelog yang memaparkan keunikan dan keistimewaan sesuatu tempat.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217193000 +0000" stop="20261217203000 +0000">
-    <title lang="zh">Buang Segala Tentang Dia</title>
-    <desc>Alisa yang berkahwin dengan Zaid atas pilihan keluarga namun Alisa ditinggalkan oleh Zaid kerana kembali pada kekasih lamanya Sue. Ibra, bekas majikannya memang suka pada Alisa sejak sekian lama cuba ingin mendapatkan Alisa kembali.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217203000 +0000" stop="20261217210000 +0000">
-    <title lang="zh">Keringat Firdausi</title>
-    <desc>Saksikan drama lakonan bertajuk 'Keringat Firdausi' dalam slot CUIT-CUIT di tv1.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217210000 +0000" stop="20261217212500 +0000">
-    <title lang="zh">Solusi Alam</title>
-    <desc>Solusi Alam Siri 1 menyingkap sejauh mana herba yang dijadikan solusi mampu bertindak sebagai bahan alternatif kepada masyarakat moden kini.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217212500 +0000" stop="20261217213000 +0000">
-    <title lang="zh">Promo / PSA / Kapsul</title>
-    <desc>Paparan promo semasa, PSA, kapsul kenegaraan dan nilai-nilai murni.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217213000 +0000" stop="20261217220000 +0000">
-    <title lang="zh">Bacaan Ar Rahman/ Al Mulk/ Yassin/ Al Waqiah</title>
-    <desc>Bacaan Ar Rahman/ Al Mulk/ Yassin/ Al Waqiah. (Azan Subuh : 05:59)</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217220000 +0000" stop="20261217220200 +0000">
-    <title lang="zh">Lagu Negaraku</title>
-    <desc>Nyanyian lagu Negaraku</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217220200 +0000" stop="20261217230000 +0000">
-    <title lang="zh">Dengarlah Dulu...</title>
-    <desc>Dengarlah Dulu... ialah program bual bicara yang mengupas pelbagai isu kehidupan, kekeluargaan dan kemasyarakatan dari perspektif Islam. Dengan pendekatan santai dan penuh hikmah, program ini mengajak penonton memahami sesuatu perkara sebelum membuat penilaian atau keputusan.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217230000 +0000" stop="20261217234400 +0000">
-    <title lang="zh">Berita Pagi</title>
-    <desc>Memaparkan perkembangan berita dalam negara.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261217234400 +0000" stop="20261218000000 +0000">
-    <title lang="zh">Kanta 744</title>
-    <desc>Berita ringkas dan padat merangkumi semua segmen termasuk nasional, semasa, ekonomi, dunia, sukan, hiburan dan lain-lain.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370136" start="20261218000000 +0000" stop="20261219000000 +0000">
-    <title lang="zh">SIARAN LANGSUNG: Selamat Pagi Malaysia</title>
-    <desc>Memaparkan perkembangan isu-isu semasa, sains, teknologi, perundangan, kerohanian, inisiatif kerajaan, kemasyarakatan, aktiviti seni, desa dan aktiviti jabatan, kementerian, negeri-negeri serta pertubuhan bukan kerajaan (NGO).</desc>
-    <date>2026-12-18</date>
-  </programme>
-  <channel id="370135">
-    <display-name lang="Malaysia">TV2</display-name>
-    <icon src="https://epg.pw/media/images/epg/2024/06/12/20240612105858041931_48.png" />
-  </channel>
-  <programme channel="370135" start="20261216000000 +0000" stop="20261216003000 +0000">
-    <title lang="zh">Kisah Pak Pandir Moden</title>
-    <desc>Pak Pandir, seorang lelaki lurus yang mengalami pelbagai masalah akibat sifat lurus bendulnya.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216003000 +0000" stop="20261216010000 +0000">
-    <title lang="zh">Satria 7 Pahlawan</title>
-    <desc>Pengembaraan 7 pahlawan iaitu Tuah, Lekiu, Teja, Jebat, Lekir, Putri dan Kasturi dalam misi mempertahankan Kota Melaka daripada ancaman musuh.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216010000 +0000" stop="20261216020000 +0000">
-    <title lang="zh">My Love In The Countryside</title>
-    <desc>Saisamorn Suaisamoe merupakan seorang artis atas dari keluarga kaya, namun dia tiada pengalaman dalam menjiwai watak yang beremosi cinta. Oleh itu, dia bercadang pergi ke desa Phetchaburi agar boleh mempunyai pengalaman tentang cinta. Di sana Saisamorn tinggal di rumah Marasri yang terkenal dengan mulut celuparnya. Dia berkenalan dengan Mana. Mana mengajar Saisamorn cara kehidupan di desa dimana p</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216020000 +0000" stop="20261216030000 +0000">
-    <title lang="zh">Nyiur Nan Setandan</title>
-    <desc>Kisah keluarga Haji Deris dan Hajah Sutinah penuh rencah kehidupan di kampung. Haji Deris yang keras hati akhirnya insaf mendapatkan rawatan mata selepas tersesat di kebun. Tiga anak mereka turut diuji, Aripin menghadapi kerenah isteri panas baran, Ita bergelut isu zuriat, manakala pertunangan Udin goyah dek gaya hidup mewah Ima.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216030000 +0000" stop="20261216035500 +0000">
-    <title lang="zh">Kerambit</title>
-    <desc>Kisah cabaran pasukan polis 'under cover' dalam menyelesaikan pelbagai kes-kes jenayah. Lakonan : Eman Manan, Zul Huzaimy, Fauzi Nawawi  dan Putri Najwa.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216035500 +0000" stop="20261216040000 +0000">
-    <title lang="zh">Shendu Fox Detective</title>
-    <desc>Di Luoyang, rentetan pembunuhan yang menyasarkan wanita muda menyebabkan bandar menjadi huru-hara. Pegawai Kuil Dali, Hu Zheng Yi ditugaskan untuk membongkar kebenaran, manakala seniman bela diri muda Li Jian Xing, yang ingin menyelesaikan pembunuhan beramai-ramai keluarganya, mendekati Hu Zheng Yi dengan motif tersembunyi. Lakonan : Yin Xiao Tian, Leo Yang, He Tian Tian, Wen Xi, Fan Meng, Sun Li </desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216040000 +0000" stop="20261216043000 +0000">
-    <title lang="zh">Berita Mandarin</title>
-    <desc>Ikuti Berita Mandarin yang memaparkan perkembangan politik, sosial, ekonomi, sukan hiburan dan isu-isu semasa.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216043000 +0000" stop="20261216050000 +0000">
-    <title lang="zh">World Today</title>
-    <desc>World Today, brings you the latest news of national interest and trending international issues.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216050000 +0000" stop="20261216060000 +0000">
-    <title lang="zh">The Long Night</title>
-    <desc>Kisah seorang peguam yang tertangkap apabila membawa sekujur mayat di dalam sebuah bagasi besar sewaktu mahu menaiki pengangkutan awam. Kes tersebut menggemparkan masyarakat apabila beliau mengaku tidak bersalah dan mengatakan ada kebenaran lain di sebalik kes. Lakonan : Liao Fan, Bai Yu, Tan Zhuo, Ning Li, Huang Yao dan ramai lagi.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216060000 +0000" stop="20261216070000 +0000">
-    <title lang="zh">You Are My Heartbeat</title>
-    <desc>Sira, seorang lelaki kaya yang dingin dan Keetika, wanita ceria yang berjaya mengubah hidupnya. Walaupun berdepan pelbagai cabaran dan salah faham, hubungan berkembang menjadi kisah cinta yang manis dan menyentuh hati. Lakonan : Puttichai Kasetsin, Davika Hoorne, Jackie Jackrin Kungwankiatichai dan ramai lagi.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216070000 +0000" stop="20261216090000 +0000">
-    <title lang="zh">Preeya</title>
-    <desc>Kisah perjuangan seorang wanita bernama Preeya dalam membantu insan-insan yang teraniaya dan terabai. Budak lelaki bernama Ram yang diselamatkan oleh Preeya dari ayah tiri yang kaki dera mencari kembali Preeya setelah 20 tahun berlalu. Ram yang kini telah dewasa kagum dengan kejayaan Preeya menguruskan café sendiri dan rumah anak yatim. Lakonan : Kavitha Chetty, Rajendran Kalaithasan, K. Nivagaran</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216090000 +0000" stop="20261216100000 +0000">
-    <title lang="zh">Gondola Cinta Di Venice</title>
-    <desc>Berkisah tentang perjalanan hidup seorang hartawan yang telah memperisterikan seorang janda beranak satu. Kerana tamak, isterinya mengupah seorang pembunuh upahan untuk membunuh anak perempuan suaminya yang sedang belajar di Venice untuk membolot semua kekayaan suaminya. Lakonan : Iskandar Zulkarnain, Nad Zainal, Azam Pitt, Azrel Ismail dan ramai lagi.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216100000 +0000" stop="20261216103000 +0000">
-    <title lang="zh">Cari Apa Tu?</title>
-    <desc>Majalah travelog yang membawa penonton menjelajah pelbagai tempat menarik serta mencari permata tersembunyi (hidden gems) di seluruh Malaysia.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216103000 +0000" stop="20261216110000 +0000">
-    <title lang="zh">Berita Mandarin</title>
-    <desc>Ikuti Berita Mandarin yang memaparkan perkembangan politik, sosial, ekonomi, sukan hiburan dan isu-isu semasa.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216110000 +0000" stop="20261216113000 +0000">
-    <title lang="zh">From Spain To Morocco</title>
-    <desc>Pengembaraan Kamal Adli ke dua buah negara, iaitu Spain dan Morocco. Beliau melawat beberapa tempat yang bersejarah dan tempat-tempat yang sangat terkenal dengan pelancong.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216113000 +0000" stop="20261216120000 +0000">
-    <title lang="zh">Berita Tamil </title>
-    <desc>Berita berbahasa Tamil yang memaparkan perkembangan politik, sosial, ekonomi, sukan, hiburan dan isu-isu semasa.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216120000 +0000" stop="20261216130000 +0000">
-    <title lang="zh">Angin Syurga</title>
-    <desc>Kisah 3 beradik yang terpaksa menghadapi dugaan dan cabaran setelah mereka pulang ke kampung apabila ibu mereka meninggal dunia.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216130000 +0000" stop="20261216150000 +0000">
-    <title lang="zh">Aku Nak FYP</title>
-    <desc>Jiang (Jiang Shi) dan Cik P (Pontianak), pasangan hantu yang terkenal merayakan kejayaan mereka sebagai KOL hantu pertama yang mencapai 10 juta pengikut. Dalam acara pelancaran, mereka mengumumkan filem seram pertama yang akan dilakonkan oleh hantu sebenar. Ramai pelakon manusia, termasuk yang cantik dan kacak, cuba nasib di uji bakat, namun Fatimah terpilih sebagai mangsa utama kerana dia anak Us</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216150000 +0000" stop="20261216160000 +0000">
-    <title lang="zh">Suits SR0809</title>
-    <desc>Samantha meminta Harvey menunaikan janji lama, menyebabkan ketegangan antara mereka. Louis cuba menasihati Alex agar lebih berani, tetapi keadaan menjadi rumit apabila kes firma mula memberi kesan peribadi. Lakonan : Gabriel Macht, Adams, Meghan Markle, Sarah Rafferty, Rick Hoffman dan Gina Torres.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216160000 +0000" stop="20261216163000 +0000">
-    <title lang="zh">Live It Up</title>
-    <desc>Majalah motivasi khusus bagi golongan remaja. Seorang personaliti atau ikon akan diperkenalkan dalam setiap episod untuk menjadi inspirasi para remaja.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216163000 +0000" stop="20261216173000 +0000">
-    <title lang="zh">Farah Syakira</title>
-    <desc>Drama kemasyarakatan yang memaparkan hubungan kekeluargaan, persahabatan dan percintaan.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216173000 +0000" stop="20261216180000 +0000">
-    <title lang="zh">Aku Cinta Aku Rindu</title>
-    <desc>Drama kemasyarakatan yang memaparkan tentang hubungan kekeluargaan, persahabatan dan percintaan.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216180000 +0000" stop="20261216183000 +0000">
-    <title lang="zh">Mr. Karthik</title>
-    <desc>Drama kemasyarakatan yang memaparkan hubungan kekeluargaan, persahabatan dan percintaan.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216183000 +0000" stop="20261216190000 +0000">
-    <title lang="zh">Aasaigal</title>
-    <desc>Drama kemasyarakatan yang memaparkan hubungan kekeluargaan, persahabatan dan percintaan.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216190000 +0000" stop="20261216200000 +0000">
-    <title lang="zh">Love Me Tender</title>
-    <desc>Drama kemasyarakatan yang memaparkan hubungan kekeluargaan, persahabatan dan percintaan.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216200000 +0000" stop="20261216220000 +0000">
-    <title lang="zh">Preeya</title>
-    <desc>Kisah perjuangan seorang wanita bernama Preeya dalam membantu insan-insan yang teraniaya dan terabai. Budak lelaki bernama Ram yang diselamatkan oleh Preeya dari ayah tiri yang kaki dera mencari kembali Preeya setelah 20 tahun berlalu. Ram yang kini telah dewasa kagum dengan kejayaan Preeya menguruskan café sendiri dan rumah anak yatim. Lakonan : Kavitha Chetty, Rajendran Kalaithasan, K. Nivagaran</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216220000 +0000" stop="20261216220200 +0000">
-    <title lang="zh">Pembukaan - Negaraku</title>
-    <desc>Lagu Negaraku</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216220200 +0000" stop="20261216230000 +0000">
-    <title lang="zh">Farah Syakira</title>
-    <desc>Drama kemasyarakatan yang memaparkan hubungan kekeluargaan, persahabatan dan percintaan.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216230000 +0000" stop="20261216233000 +0000">
-    <title lang="zh">Planet Saga</title>
-    <desc>Animasi yang mengisahkan kerenah pelbagai makhluk asing yang tinggal di sebuah planet bernama Planet Saga.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261216233000 +0000" stop="20261217000000 +0000">
-    <title lang="zh">Sumo Mouse</title>
-    <desc>Kisah seekor kucing bernama Yama yang mempunyai kuasa hebat yang mampu menukarkannya kepada Sumo Mouse.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="370135" start="20261217000000 +0000" stop="20261217003000 +0000">
-    <title lang="zh">Kisah Pak Pandir Moden</title>
-    <desc>Pak Pandir, seorang lelaki lurus yang mengalami pelbagai masalah akibat sifat lurus bendulnya.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217003000 +0000" stop="20261217010000 +0000">
-    <title lang="zh">Satria 7 Pahlawan</title>
-    <desc>Pengembaraan 7 pahlawan iaitu Tuah, Lekiu, Teja, Jebat, Lekir, Putri dan Kasturi dalam misi mempertahankan Kota Melaka daripada ancaman musuh.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217010000 +0000" stop="20261217020000 +0000">
-    <title lang="zh">My Love In The Countryside</title>
-    <desc>Saisamorn Suaisamoe merupakan seorang artis atas dari keluarga kaya, namun dia tiada pengalaman dalam menjiwai watak yang beremosi cinta. Oleh itu, dia bercadang pergi ke desa Phetchaburi agar boleh mempunyai pengalaman tentang cinta. Di sana Saisamorn tinggal di rumah Marasri yang terkenal dengan mulut celuparnya. Dia berkenalan dengan Mana. Mana mengajar Saisamorn cara kehidupan di desa dimana p</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217020000 +0000" stop="20261217030000 +0000">
-    <title lang="zh">Nyiur Nan Setandan</title>
-    <desc>Kisah keluarga Haji Deris dan Hajah Sutinah penuh rencah kehidupan di kampung. Haji Deris yang keras hati akhirnya insaf mendapatkan rawatan mata selepas tersesat di kebun. Tiga anak mereka turut diuji, Aripin menghadapi kerenah isteri panas baran, Ita bergelut isu zuriat, manakala pertunangan Udin goyah dek gaya hidup mewah Ima.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217030000 +0000" stop="20261217035500 +0000">
-    <title lang="zh">Kerambit</title>
-    <desc>Kisah cabaran pasukan polis 'under cover' dalam menyelesaikan pelbagai kes-kes jenayah. Lakonan : Eman Manan, Zul Huzaimy, Fauzi Nawawi  dan Putri Najwa.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217035500 +0000" stop="20261217040000 +0000">
-    <title lang="zh">Shendu Fox Detective</title>
-    <desc>Di Luoyang, rentetan pembunuhan yang menyasarkan wanita muda menyebabkan bandar menjadi huru-hara. Pegawai Kuil Dali, Hu Zheng Yi ditugaskan untuk membongkar kebenaran, manakala seniman bela diri muda Li Jian Xing, yang ingin menyelesaikan pembunuhan beramai-ramai keluarganya, mendekati Hu Zheng Yi dengan motif tersembunyi. Lakonan : Yin Xiao Tian, Leo Yang, He Tian Tian, Wen Xi, Fan Meng, Sun Li </desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217040000 +0000" stop="20261217043000 +0000">
-    <title lang="zh">Berita Mandarin</title>
-    <desc>Ikuti Berita Mandarin yang memaparkan perkembangan politik, sosial, ekonomi, sukan hiburan dan isu-isu semasa.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217043000 +0000" stop="20261217050000 +0000">
-    <title lang="zh">World Today</title>
-    <desc>World Today, brings you the latest news of national interest and trending international issues.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217050000 +0000" stop="20261217060000 +0000">
-    <title lang="zh">The Long Night</title>
-    <desc>Kisah seorang peguam yang tertangkap apabila membawa sekujur mayat di dalam sebuah bagasi besar sewaktu mahu menaiki pengangkutan awam. Kes tersebut menggemparkan masyarakat apabila beliau mengaku tidak bersalah dan mengatakan ada kebenaran lain di sebalik kes. Lakonan : Liao Fan, Bai Yu, Tan Zhuo, Ning Li, Huang Yao dan ramai lagi.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217060000 +0000" stop="20261217070000 +0000">
-    <title lang="zh">You Are My Heartbeat</title>
-    <desc>Sira, seorang lelaki kaya yang dingin dan Keetika, wanita ceria yang berjaya mengubah hidupnya. Walaupun berdepan pelbagai cabaran dan salah faham, hubungan berkembang menjadi kisah cinta yang manis dan menyentuh hati. Lakonan : Puttichai Kasetsin, Davika Hoorne, Jackie Jackrin Kungwankiatichai dan ramai lagi.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217070000 +0000" stop="20261217090000 +0000">
-    <title lang="zh">Rahsia Anjing Hitam</title>
-    <desc>Kisah seorang penulis yang menyewa sebuah rumah berhantu untuk mencari ilham selepas didesak oleh penerbitnya supaya menulis sebuah cerita seram.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217090000 +0000" stop="20261217100000 +0000">
-    <title lang="zh">Gondola Cinta Di Venice</title>
-    <desc>Berkisah tentang perjalanan hidup seorang hartawan yang telah memperisterikan seorang janda beranak satu. Kerana tamak, isterinya mengupah seorang pembunuh upahan untuk membunuh anak perempuan suaminya yang sedang belajar di Venice untuk membolot semua kekayaan suaminya. Lakonan : Iskandar Zulkarnain, Nad Zainal, Azam Pitt, Azrel Ismail dan ramai lagi.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217100000 +0000" stop="20261217103000 +0000">
-    <title lang="zh">Cari Apa Tu?</title>
-    <desc>Majalah travelog yang membawa penonton menjelajah pelbagai tempat menarik serta mencari permata tersembunyi (hidden gems) di seluruh Malaysia.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217103000 +0000" stop="20261217110000 +0000">
-    <title lang="zh">Berita Mandarin</title>
-    <desc>Ikuti Berita Mandarin yang memaparkan perkembangan politik, sosial, ekonomi, sukan hiburan dan isu-isu semasa.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217110000 +0000" stop="20261217113000 +0000">
-    <title lang="zh">From Spain To Morocco</title>
-    <desc>Pengembaraan Kamal Adli ke dua buah negara, iaitu Spain dan Morocco. Beliau melawat beberapa tempat yang bersejarah dan tempat-tempat yang sangat terkenal dengan pelancong.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217113000 +0000" stop="20261217120000 +0000">
-    <title lang="zh">Berita Tamil </title>
-    <desc>Berita berbahasa Tamil yang memaparkan perkembangan politik, sosial, ekonomi, sukan, hiburan dan isu-isu semasa.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217120000 +0000" stop="20261217130000 +0000">
-    <title lang="zh">Angin Syurga</title>
-    <desc>Kisah 3 beradik yang terpaksa menghadapi dugaan dan cabaran setelah mereka pulang ke kampung apabila ibu mereka meninggal dunia.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217130000 +0000" stop="20261217150000 +0000">
-    <title lang="zh">So Long For Love</title>
-    <desc>Li Yan telah kehilangan ayahnya dalam sebuah kemalangan sewaktu meluncur ski sewaktu tahun kedua sekolah menengah. Disebabkan hal itu, dia menaruh perasaan marah terhadap ibunya kerana telah memilih untuk tidak terus menyelamatkan ayahnya. Kemudiannya, dia telah membela seekor anjing bernama Ke Le yang mana ia lahir pada hari sama ayahnya pergi. Setelah dewasa, akhirnya Li Yan faham kenapa ibunya </desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217150000 +0000" stop="20261217160000 +0000">
-    <title lang="zh">Suits SR0809</title>
-    <desc>Harvey dan Louis berselisih pendapat tentang cara menguruskan pelanggan. Donna berdepan keputusan sukar apabila tindakan pentadbiran firmanya mencetuskan konflik dalaman. Lakonan : Gabriel Macht, Adams, Meghan Markle, Sarah Rafferty, Rick Hoffman dan Gina Torres.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217160000 +0000" stop="20261217163000 +0000">
-    <title lang="zh">Cari Apa Tu?</title>
-    <desc>Majalah travelog yang membawa penonton menjelajah pelbagai tempat menarik serta mencari permata tersembunyi (hidden gems) di seluruh Malaysia.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217163000 +0000" stop="20261217173000 +0000">
-    <title lang="zh">Farah Syakira</title>
-    <desc>Drama kemasyarakatan yang memaparkan hubungan kekeluargaan, persahabatan dan percintaan.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217173000 +0000" stop="20261217180000 +0000">
-    <title lang="zh">Aku Cinta Aku Rindu</title>
-    <desc>Drama kemasyarakatan yang memaparkan tentang hubungan kekeluargaan, persahabatan dan percintaan.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217180000 +0000" stop="20261217183000 +0000">
-    <title lang="zh">Mr. Karthik</title>
-    <desc>Drama kemasyarakatan yang memaparkan hubungan kekeluargaan, persahabatan dan percintaan.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217183000 +0000" stop="20261217190000 +0000">
-    <title lang="zh">Aasaigal</title>
-    <desc>Drama kemasyarakatan yang memaparkan hubungan kekeluargaan, persahabatan dan percintaan.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217190000 +0000" stop="20261217200000 +0000">
-    <title lang="zh">Love Me Tender</title>
-    <desc>Drama kemasyarakatan yang memaparkan hubungan kekeluargaan, persahabatan dan percintaan.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217200000 +0000" stop="20261217220000 +0000">
-    <title lang="zh">Rahsia Anjing Hitam</title>
-    <desc>Kisah seorang penulis yang menyewa sebuah rumah berhantu untuk mencari ilham selepas didesak oleh penerbitnya supaya menulis sebuah cerita seram.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217220000 +0000" stop="20261217220200 +0000">
-    <title lang="zh">Pembukaan - Negaraku</title>
-    <desc>Lagu Negaraku</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217220200 +0000" stop="20261217230000 +0000">
-    <title lang="zh">Melur Tetap Harum</title>
-    <desc>Drama kemasyarakatan yang memaparkan hubungan kekeluargaan, persahabatan dan percintaan.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217230000 +0000" stop="20261217233000 +0000">
-    <title lang="zh">Planet Saga</title>
-    <desc>Animasi yang mengisahkan kerenah pelbagai makhluk asing yang tinggal di sebuah planet bernama Planet Saga.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261217233000 +0000" stop="20261218000000 +0000">
-    <title lang="zh">Sumo Mouse</title>
-    <desc>Kisah seekor kucing bernama Yama yang mempunyai kuasa hebat yang mampu menukarkannya kepada Sumo Mouse.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="370135" start="20261218000000 +0000" stop="20261219000000 +0000">
-    <title lang="zh">Kisah Pak Pandir Moden</title>
-    <desc>Pak Pandir, seorang lelaki lurus yang mengalami pelbagai masalah akibat sifat lurus bendulnya.</desc>
-    <date>2026-12-18</date>
-  </programme>
-  <channel id="369690">
-    <display-name lang="Malaysia">TV3</display-name>
-    <icon src="" />
-  </channel>
-  <programme channel="369690" start="20261216000000 +0000" stop="20261216010000 +0000">
-    <title lang="zh">Bukan Puteri Lindungan Bulan</title>
-    <desc>Perbalahan antara Lara dan Zafir tak dapat dielakkan. Zafir jarang balik bila Farah masih berusaha mengawal pergerakan Zafir.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216010000 +0000" stop="20261216013000 +0000">
-    <title lang="zh">Wow Shop</title>
-    <desc>Rangkaian membeli-belah dari rumah yang inovatif, yang boleh diakses di platform televisyen, dalam talian dan aplikasi mudah alih, pengalaman visual, interaktif dan menyeluruh yang unik.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216013000 +0000" stop="20261216020000 +0000">
-    <title lang="zh">Buletin Pagi</title>
-    <desc>Berita terbaru yang disiarkan dari bilik berita.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216020000 +0000" stop="20261216030000 +0000">
-    <title lang="zh">Malaysia Hari Ini</title>
-    <desc>Dapatkan bahan-bahan berita terbaru di dalam negara dan juga antarabangsa termasuklah beberapa segmen menarik bersama penyampai MHI.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216030000 +0000" stop="20261216033000 +0000">
-    <title lang="zh">Supa Strikas</title>
-    <desc>Strika Jet terkandas kerana cuaca buruk dan Supa Strikas terpaksa menaiki bas ke Feratuvia, tempat asal Grimm FC.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216033000 +0000" stop="20261216033200 +0000">
-    <title lang="zh">Kampong Gatal (kgg)</title>
-    <desc>Maya, peniaga nasi lemak, yang kerap putus cinta dan kemudiannya putus tunang, menyebabkan dia hilang keyakinan diri. Maya meminati seorang lelaki, Amir, 30-an, seorang posmen yang masih bujang.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216033200 +0000" stop="20261216040000 +0000">
-    <title lang="zh">1,2 Bakar</title>
-    <desc>Cef Anis Nabilah bersama Aprena Manrose menunjukkan cara menyediakan Orange Poppy Seed Bund Cake, Bake Sweet and Sour Lobster dan Roast Pandan Chicken.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216040000 +0000" stop="20261216040500 +0000">
-    <title lang="zh">Wanita Hari Ini Vibe</title>
-    <desc>Program bual bicara memfokuskan isu kewanitaan, kanak-kanak dan keluarga keseluruhannya dengan menyediakan pelbagai topik menarik.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216040500 +0000" stop="20261216050000 +0000">
-    <title lang="zh">Love Destiny</title>
-    <desc>Salad mangga hasil air tangan Ketsurang menerima pujian pembesar diraja yang hadir, manakala Chanwat dan Dech berbalas pantun di majlis tersebut dan Ketsurang turut dijemput menghasilkan sebuah puisi.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216050000 +0000" stop="20261216053000 +0000">
-    <title lang="zh">Wow Shop</title>
-    <desc>Rangkaian membeli-belah dari rumah yang inovatif, yang boleh diakses di platform televisyen, dalam talian dan aplikasi mudah alih, pengalaman visual, interaktif dan menyeluruh yang unik.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216053000 +0000" stop="20261216060000 +0000">
-    <title lang="zh">Buletin 130</title>
-    <desc>Berita terbaru yang disiarkan dari bilik berita.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216060000 +0000" stop="20261216070000 +0000">
-    <title lang="zh">Doa Yang Terlindung 2</title>
-    <desc>Ustaz Irfan makin teguh menjalani hukuman penjara. Walaupun makin ramai dah masuk menyebelahinya, tapi dia terpaksa deal juga dgn kebencian Dhafir padanya.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216070000 +0000" stop="20261216080000 +0000">
-    <title lang="zh">Bisik Asmara</title>
-    <desc>Noreen sanggup berpura-pura untuk mendapat perhatian dan menguji perasaan Farhan terhadapnya. Shila terbeban dengan keadaan Umi yang semakin nyanyuk.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216080000 +0000" stop="20261216090000 +0000">
-    <title lang="zh">Jaadu Teri Nazar - Daayan Ka Mausam</title>
-    <desc>Vihaan gagal memujuk Gauri pulang. Bakal ibu mentua Shandya hilang sabar menunggu untuk melihat wajah Gauri.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216090000 +0000" stop="20261216100000 +0000">
-    <title lang="zh">Setia Itu Mahal</title>
-    <desc>Pertemuan Tengku Farid dengan Dalina mengembalikan nostalgia masa silam. Semenjak itu jiwa mereka berdua tidak tenteram. Dalina cuba memaksa diri untuk melupakan tentang perasaan mereka.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216100000 +0000" stop="20261216110000 +0000">
-    <title lang="zh">Perempuan Tidak Ternikah</title>
-    <desc>Adli dan Keisya akhirnya lari ke Sempadan untuk bernikah dengan direstui oleh neneknya. Orang suruhan Datin mengekori mereka tetapi dapat menghilangkan dari pandangan.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216110000 +0000" stop="20261216120000 +0000">
-    <title lang="zh">Tertulis Kita Sampai Syurga</title>
-    <desc>Arya dan Luthfi cuba bangkit daripada kehilangan, sementara kelahiran bayi mereka membawa sinar baharu dalam kehidupan.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216120000 +0000" stop="20261216130000 +0000">
-    <title lang="zh">Buletin Utama</title>
-    <desc>Berita tempatan dan antarabangsa yang terkini.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216130000 +0000" stop="20261216130200 +0000">
-    <title lang="zh">Mbuzz</title>
-    <desc>MBUZZ is a 2-minute capsule program that features the latest entertainment and gossip news in Malaysia. MBUZZ consists of additional input to support Melodi that airs on Sundays.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216130200 +0000" stop="20261216140000 +0000">
-    <title lang="zh">Fail Mahkamah</title>
-    <desc>Fail Mahkamah akan membawa penonton mengimbas kembali kronologi kes-kes yang tragik, sensasi dan berprofil tinggi yang pernah mendapat perhatian dan liputan meluas media.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216140000 +0000" stop="20261216150000 +0000">
-    <title lang="zh">Fathi Gabrielle</title>
-    <desc>Perkahwinan Fathi dan Clarissa semakin tegang apabila Clarissa disahkan hamil. Fathi meragui kandungan itu, malah mencadangkan ujian DNA, sebelum komplikasi kehamilan menguji sikapnya terhadap isteri.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216150000 +0000" stop="20261216163000 +0000">
-    <title lang="zh">First Lady</title>
-    <desc>Di saat akta tersebut berjaya diluluskan, Hwa Jin muncul di TV dengan niat memfitnah Min Cheol melalui satu pendedahan mengejutkan.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216163000 +0000" stop="20261216173000 +0000">
-    <title lang="zh">Wow Shop</title>
-    <desc>Rangkaian membeli-belah dari rumah yang inovatif, yang boleh diakses di platform televisyen, dalam talian dan aplikasi mudah alih, pengalaman visual, interaktif dan menyeluruh yang unik.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216173000 +0000" stop="20261216183000 +0000">
-    <title lang="zh">Tertulis Kita Sampai Syurga</title>
-    <desc>Luthfi tidak berputus asa terus mengambil hati Arya dan mencadangkan isterinya meneruskan pengajiannya dalam bidang fesyen.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216183000 +0000" stop="20261216193000 +0000">
-    <title lang="zh">Bukan Puteri Lindungan Bulan</title>
-    <desc>Zafir tidak akan menceraikan Lara dan Farah. Akibatnya Farah mengalami tekanan dan sakit jiwa, dia menghalau pembantu rumahnya yang kemudiannya mengadu dengan Zafir.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216193000 +0000" stop="20261216203000 +0000">
-    <title lang="zh">Anugerah Tanpa Cahaya</title>
-    <desc>Tijah berang dengan kelakuan biadab Husna lalu menyalahkan suaminya yang terlalu memanjakannya.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216203000 +0000" stop="20261216210000 +0000">
-    <title lang="zh">Kapsul Surah</title>
-    <desc>Bacaan AYAT KURSI serta terjemahannya.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216210000 +0000" stop="20261216213000 +0000">
-    <title lang="zh">Bacaan Al-Quran</title>
-    <desc>Bacaan ayat suci Al-Quran surah Al-Juma'ah oleh Ustaz Ahmad Tarmizi Abdul Rahman.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216213000 +0000" stop="20261216223000 +0000">
-    <title lang="zh">Wow Shop</title>
-    <desc>Rangkaian membeli-belah dari rumah yang inovatif, yang boleh diakses di platform televisyen, dalam talian dan aplikasi mudah alih, pengalaman visual, interaktif dan menyeluruh yang unik.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216223000 +0000" stop="20261216225000 +0000">
-    <title lang="zh">Bacaan Yasin</title>
-    <desc>Bacaan Surah Yasin.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261216225000 +0000" stop="20261217000000 +0000">
-    <title lang="zh">Tanyalah Ustaz</title>
-    <desc>Rancangan interaktif secara langsung ini bakal membincangkan soal jawab agama berkaitan feqah, akidah, munakahat, tasawuf, sirah, hadis dan tafsir Al-Quran.</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="369690" start="20261217000000 +0000" stop="20261217010000 +0000">
-    <title lang="zh">Bukan Puteri Lindungan Bulan</title>
-    <desc>Zafir kini lebih pentingkan Farah berbanding dirinya yang sedang berbadan dua. Zafir serba salah, apabila Farah asyik membohonginya.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217010000 +0000" stop="20261217013000 +0000">
-    <title lang="zh">Wow Shop</title>
-    <desc>Rangkaian membeli-belah dari rumah yang inovatif, yang boleh diakses di platform televisyen, dalam talian dan aplikasi mudah alih, pengalaman visual, interaktif dan menyeluruh yang unik.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217013000 +0000" stop="20261217020000 +0000">
-    <title lang="zh">Buletin Pagi</title>
-    <desc>Berita terbaru yang disiarkan dari bilik berita.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217020000 +0000" stop="20261217030000 +0000">
-    <title lang="zh">Malaysia Hari Ini</title>
-    <desc>Dapatkan bahan-bahan berita terbaru di dalam negara dan juga antarabangsa termasuklah beberapa segmen menarik bersama penyampai MHI.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217030000 +0000" stop="20261217033000 +0000">
-    <title lang="zh">Beyblade X (gen 4)</title>
-    <desc>Blader X melancarkan gerakan 'Xtreme Dash' buat ulung kalinya. Quinn Manju menangkis serangan lawannya namun kehebatan Xtreme Dash tidak mampu ditandingi.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217033000 +0000" stop="20261217033200 +0000">
-    <title lang="zh">Kampong Gatal (kgg)</title>
-    <desc>Maya, seorang peniaga nasi lemak, yang kerap putus cinta dan kemudiannya putus tunang, menyebabkan dia hilang keyakinan diri. Maya sangat meminati Amir, 30-an, seorang posmen yang masih bujang.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217033200 +0000" stop="20261217040000 +0000">
-    <title lang="zh">Edisi Khas</title>
-    <desc>Menampilkan artis dan pelawak tanahair membawakan isu-isu semasa secara humor dan sinis.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217040000 +0000" stop="20261217040500 +0000">
-    <title lang="zh">Wanita Hari Ini Vibe</title>
-    <desc>Program bual bicara memfokuskan isu kewanitaan, kanak-kanak dan keluarga keseluruhannya dengan menyediakan pelbagai topik menarik.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217040500 +0000" stop="20261217050000 +0000">
-    <title lang="zh">Wow Shop</title>
-    <desc>Rangkaian membeli-belah dari rumah yang inovatif, yang boleh diakses di platform televisyen, dalam talian dan aplikasi mudah alih, pengalaman visual, interaktif dan menyeluruh yang unik.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217050000 +0000" stop="20261217053000 +0000">
-    <title lang="zh">J.k.k (musim 3)</title>
-    <desc>Lela baru saja balik belajar dari luar negara. Rakan sekampungnya, Hamdan akan berkahwin tidak lama lagi. Muncul seorang lelaki, Uncle Sam memperkenalkan dirinya sebagai seorang pereka fesyen.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217053000 +0000" stop="20261217060000 +0000">
-    <title lang="zh">Buletin 130</title>
-    <desc>Berita terbaru yang disiarkan dari bilik berita.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217060000 +0000" stop="20261217070000 +0000">
-    <title lang="zh">Doa Yang Terlindung 2</title>
-    <desc>Kebahagiaan Irfan bila dibebaskan keluar dari penjara akhirnya bertemu hampa bila dia dapati yang Rabiyatul dah nikah dengan Ustaz Raof.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217070000 +0000" stop="20261217080000 +0000">
-    <title lang="zh">Bisik Asmara</title>
-    <desc>Farhan rimas dan pelik dengan kelakuan Fikri yang sering muncul di rumahnya. Noreen berterusan memikat Farhan sambil mencungkil kisah rumah tangganya.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217080000 +0000" stop="20261217090000 +0000">
-    <title lang="zh">Jaadu Teri Nazar - Daayan Ka Mausam</title>
-    <desc>Gauri takut dan tekad melarikan diri setelah dapat tahu Vihaan adalah raja kumpulan wanita sihir. Belum sempat meninggalkan rumah, Gauri diancam wanita sihir.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217090000 +0000" stop="20261217100000 +0000">
-    <title lang="zh">Setia Itu Mahal</title>
-    <desc>Tengku Farid yakin Dalina tak pernah melupakan dia. Kehadiran semula Dalina dalam hidup Tengku Farid meresahkan Tengku Zahim dan Tengku Faizal.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217100000 +0000" stop="20261217110000 +0000">
-    <title lang="zh">Perempuan Tidak Ternikah</title>
-    <desc>Di hospital, Keisya tersedar dari koma dan terus mencari Adli. Ustaz Rayyan membantu Keisya mencari kubur Adli dan selepas itu Keisya balik ke rumah arwah neneknya untuk bermalam.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217110000 +0000" stop="20261217120000 +0000">
-    <title lang="zh">Doa Yang Terlindung 2</title>
-    <desc>Kisah penuh siksa dan sedih yg dijalani oleh Irfan selama berada dalam penjara. Kemunculan plot Dhafir and Umar memberi impak berbeza dalam hidupnya.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217120000 +0000" stop="20261217130000 +0000">
-    <title lang="zh">Buletin Utama</title>
-    <desc>Berita tempatan dan antarabangsa yang terkini.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217130000 +0000" stop="20261217140000 +0000">
-    <title lang="zh">Melodi</title>
-    <desc>MELODI menghidangkan pelbagai berita hiburan, kisah and gosip artis terkini, fesyen, filem dan juga rancangan TV!</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217140000 +0000" stop="20261217150000 +0000">
-    <title lang="zh">Fathi Gabrielle</title>
-    <desc>Clarissa terus bertahan dengan layanan kasar Fathi demi anak mereka. Kemunculan semula Ethan melalui panggilan telefon dan pertemuan Fathi dengan Aisya mengundang konflik baharu.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217150000 +0000" stop="20261217163000 +0000">
-    <title lang="zh">First Lady</title>
-    <desc>Pendedahan mengejutkan dalam temu bual TV MBS apabila Hwa Jin mendakwa dirinya anak luar nikah Min Cheol.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217163000 +0000" stop="20261217173000 +0000">
-    <title lang="zh">Wow Shop</title>
-    <desc>Rangkaian membeli-belah dari rumah yang inovatif, yang boleh diakses di platform televisyen, dalam talian dan aplikasi mudah alih, pengalaman visual, interaktif dan menyeluruh yang unik.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217173000 +0000" stop="20261217183000 +0000">
-    <title lang="zh">Tertulis Kita Sampai Syurga</title>
-    <desc>Luthfi seorang bapa dan suami yang bertanggungjawab tetap bersabar dengan karenah Arya dan membuat pelbagai cara untuk memujuk hati isterinya seterusnya menerima anak-anaknya.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217183000 +0000" stop="20261217193000 +0000">
-    <title lang="zh">Bukan Puteri Lindungan Bulan</title>
-    <desc>Lara yang sedang hamil terpaksa tinggal bersama-sama ibunya. Zafir mulai mengalami tekanan jiwa, dia cemburu melihat perhubungan Lara dengan Zakuan. Zafir membuat laporan kepada Jabatan Agama.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217193000 +0000" stop="20261217203000 +0000">
-    <title lang="zh">Anugerah Tanpa Cahaya</title>
-    <desc>Husna dihina oleh Hamidah atas kelakuannya yang memalukan keluarga. Selepas tamat peperiksaan SPM, rakannya Fida mengambil kesempatan memperkenalkan Husna dengan seorang pemuda bernama Zafran.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217203000 +0000" stop="20261217210000 +0000">
-    <title lang="zh">Kapsul Surah</title>
-    <desc>Bacaan SURAH AL-KAHFI serta terjemahannya.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217210000 +0000" stop="20261217213000 +0000">
-    <title lang="zh">Bacaan Al-Quran</title>
-    <desc>Bacaan ayat suci Al-Quran surah Al-Fatihah oleh Ustaz Ahmad Tirmizi Hj Ali and Ustaz Ahmad Tarmizi Abdul Rahman.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217213000 +0000" stop="20261217223000 +0000">
-    <title lang="zh">Wow Shop</title>
-    <desc>Rangkaian membeli-belah dari rumah yang inovatif, yang boleh diakses di platform televisyen, dalam talian dan aplikasi mudah alih, pengalaman visual, interaktif dan menyeluruh yang unik.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217223000 +0000" stop="20261217225000 +0000">
-    <title lang="zh">Bacaan Yasin</title>
-    <desc>Bacaan Surah Yasin.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261217225000 +0000" stop="20261218000000 +0000">
-    <title lang="zh">Tanyalah Ustaz</title>
-    <desc>Rancangan interaktif secara langsung ini bakal membincangkan soal jawab agama berkaitan feqah, akidah, munakahat, tasawuf, sirah, hadis dan tafsir Al-Quran.</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="369690" start="20261218000000 +0000" stop="20261219000000 +0000">
-    <title lang="zh">Bukan Puteri Lindungan Bulan</title>
-    <desc>Zafir tidak akan menceraikan Lara dan Farah. Akibatnya Farah mengalami tekanan dan sakit jiwa, dia menghalau pembantu rumahnya yang kemudiannya mengadu dengan Zafir.</desc>
     <date>2026-12-18</date>
   </programme>
   <channel id="369635">
@@ -18116,264 +17170,6 @@
     <desc>本片是克里斯多佛李維主演最經典的超人系列電影</desc>
     <date>2026-12-17</date>
   </programme>
-  <channel id="456568">
-    <display-name lang="Taiwan">東森洋片台</display-name>
-    <icon src="https://epg.pw/media/images/epg/2025/09/17/20250917032827405129_96.jpg" />
-  </channel>
-  <programme channel="456568" start="20261216001000 +0000" stop="20261216024000 +0000">
-    <title lang="zh">每天回家老婆都在裝死</title>
-    <desc>編自轟動日本的「日本Yahoo!知識+」提問內容，真人化爆笑又奇特的趣味情節！榮倉奈奈婚後首度復出大銀幕之作，詮釋每天將「裝死」當興趣的古怪老婆，展現黑色幽默演技！一回家就看到我老婆在裝死。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456568" start="20261216024000 +0000" stop="20261216045500 +0000">
-    <title lang="zh">煙囪小鎮的普佩</title>
-    <desc>一段深信「星星」存在的少年．魯必奇與垃圾人．普佩，為了守護希望與夢想的冒險故事。父親總是告訴魯必奇，在與世隔絕、煙霧迷漫的煙囪小鎮上空另一側有著「星星的存在」，為了找出「真相」，魯必奇與普佩展開一場大冒險。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456568" start="20261216045500 +0000" stop="20261216074000 +0000">
-    <title lang="zh">最初的晚餐</title>
-    <desc>麟太郎（染谷將太 飾）和姐姐美也子（戶田惠梨香 飾）?了父親（永瀨正敏 飾）的葬禮返回家鄉，在守靈夜開始之前，母親秋子卻（齊藤由貴 飾）取消了所有的餐點並親自下廚。隨著秋子端出一道道熟悉的料理，全家人回想起20年前，新媽媽秋子帶著大哥哥舜（窪塚洋介 飾）加入後五人一起生活的點滴，無論是曾經一起出遊的快樂回憶、或是為了習慣差異出現的種種摩擦，不僅讓麟太郎他們重新思考家人的定義，更想起15年前，哥哥舜在一夜之間離家後再也沒回家的往事。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456568" start="20261216074000 +0000" stop="20261216104000 +0000">
-    <title lang="zh">緣來大飯店</title>
-    <desc>講述懷著各自的故事來到埃姆羅斯飯店（Hotel Emross）的人們，以各自的方式製造只屬於自己的緣分的故事。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456568" start="20261216104000 +0000" stop="20261216130000 +0000">
-    <title lang="zh">政客誠實中2</title>
-    <desc>朱尚淑（羅美蘭 飾）在首爾市長選戰中落選後，成了一個完全失敗的米蟲，但某天她偶然拯救了一名落海的民眾而上了新聞，進而獲得在故鄉華麗回歸的機會。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456568" start="20261216130000 +0000" stop="20261216152000 +0000">
-    <title lang="zh">猛毒</title>
-    <desc>故事描述，身為外星共生體的「猛毒」因需寄託宿主才能生存，找上記者艾迪布洛克(湯姆哈迪 飾演)成為最新宿主，共生過程不僅賦與宿主超乎想像的強大能力，更將影響宿主的內心意識。誓言調查真相的記者艾迪布洛克該如何才能與毒共存、運用自己正邪交織的能力來以毒攻毒呢？</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456568" start="20261216152000 +0000" stop="20261216173500 +0000">
-    <title lang="zh">惡靈古堡-最終章</title>
-    <desc>人類存亡的最後關鍵艾莉絲，將帶領天譴日的倖存者重回一切的源頭─拉昆市，對抗保護傘公司佈下的強大軍力。在緊迫的時間內她將與昔日盟友和新加入的團員共同對抗成群喪屍、生化物種。失去了超凡能力和保護傘無預警的奇襲，這將會是艾莉絲最……</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456568" start="20261216173500 +0000" stop="20261216195000 +0000">
-    <title lang="zh">靈異詭店</title>
-    <desc>夢魘如影隨形 厄夜永無止盡…住在洛杉磯的夫妻巴貝與娜達帶著襁褓女兒與朋友聚會後返家，卻因車內導航故障而迷了路，又醉又疲累的兩人，臨時找了一間的老舊飯店過夜。然而在入住了414號房後，詭異聲響及靈異怪象卻不斷發生，無法入眠的他們求助飯店櫃台或警方都徒勞無功。害怕無助的兩人也逐漸察覺，這飯店中的種種異象，似乎反映了他們內心深處最恐懼的秘密…究竟在這永無止盡的漫漫長夜中，他們能否順利迎來晨曦？</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456568" start="20261216195000 +0000" stop="20261216215000 +0000">
-    <title lang="zh">養鬼人</title>
-    <desc>在泰國一處偏僻的村落，小普的阿姨阿阮是村莊裡小有名氣的女巫，阿阮姨以嚴厲的教育教導小普，希望能小普成繼任她，成為村莊的神靈代言人。阿阮姨也不時地告誡小普，唯有保有處女之身，才能侍奉神靈，小普便在這充滿壓力的環境下長大。然而，一切就在小普的青梅竹馬小寶從大城市返鄉後，慢慢有了轉變。帥氣的小寶令小普春心蕩漾，也動搖了她成為繼承人的信念。厄運逐漸降臨，他們能否逃離神靈的控制，共同度過這個難關…</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456568" start="20261216215000 +0000" stop="20261217000000 +0000">
-    <title lang="zh">血客聯盟</title>
-    <desc>姍姆（凱倫吉蘭 飾）的母親史嘉蕾（琳娜海蒂 飾）是隸屬於神祕刺客組織「事務所」的頭號殺手，但她卻突然拋下年幼的珊姆從此人間蒸發。15年後，珊姆也成為「事務所」旗下的頂尖殺手，然而一次出錯的任務，讓她必須在對「事務所」保持忠誠、或是保護無辜的8歲女孩之間做出抉擇……。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456568" start="20261217001500 +0000" stop="20261217025500 +0000">
-    <title lang="zh">魔鬼終結者-創世契機</title>
-    <desc>2029年的未來世界，在與超級電腦「天網」的戰爭中，人類反抗者進行了頑強抵抗，領袖約翰康納(傑森克拉克 飾)將他忠實的戰士凱爾雷斯(傑寇特尼 飾)派回1984年，以保護自己的母親莎拉康納(艾蜜莉克拉克 飾)不被機器人殺害。 而莎拉康納?救世主（約翰康納）之母在年僅9歲時就因為成為孤兒而被一個魔鬼終結者收養。從那時起，她就被阿諾史瓦辛格所扮演的T-800撫養長大，這個機器人的程式設計是用來防衛而不是殺戮。也因此，讓莎拉康納成為了一個擅長使用狙擊槍且不喜與人交涉的反社會人格，但是卻無法深刻體會人類細微情感變化。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456568" start="20261217025500 +0000" stop="20261217052000 +0000">
-    <title lang="zh">整形帝王</title>
-    <desc>講述用不斷湧現的創業構想來靠嘴謀生的整形帝王土著大國（馬東石飾）和實力TOP級別的刻薄整形外科醫生智友（鄭敬淏飾）聯手成為K-Beauty始祖鳥的故事。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456568" start="20261217052000 +0000" stop="20261217075500 +0000">
-    <title lang="zh">魔鬼複製人</title>
-    <desc>現今基因複製工程的成功，帶給人類科學上的重大突破，本片設定在不久的未來，基因複製工程即可運用在複製食物上，包括動物和植物，人類也不必擔心糧食不足，而複製人類也將會是一件輕而易舉的事。 在未來的世界裏，為了避免造成世界的混亂，於是訂立了「The 6th Day Law」（第六天法條），以禁止野心人士任意複製人類。亞當吉勃遜（阿諾史瓦辛格，「魔鬼終結者」，「魔鬼毀滅者」，「龍兄鼠弟」）是一個平凡守舊的直昇機飛行員，和心愛的妻子和乖巧的女兒一起過著平凡的日子，有一天亞當發生意外而昏迷不醒，待他清醒痊癒回家時卻發現一個和他一模一樣的亞當已經取代了他，剎那間他失去了自己的家庭、生活和身份，原來有人違法複製人類，亞當不但必須展開逃亡以防被無名的殺手滅口，還必須追查出幕後的真相與陰謀，以爭回自己的生活和家庭。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456568" start="20261217075500 +0000" stop="20261217103000 +0000">
-    <title lang="zh">奇蹟-給總統的一封信</title>
-    <desc>村裡的數學天才高中生俊慶今天向青瓦臺寄出第54封請願信，他的目標只有一個——在村莊內建立車站。但俊慶身為火車駕駛員的父親泰允，卻反對兒子的行為與想法，但為了姊姊寶京與村民們，俊慶仍不放棄這個夢想。自稱「女神」的羅熙，被俊慶不凡的特質所吸引，為了幫助他實現目標而一同努力，究竟兩人是否能完成建立車站的夢想呢？</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456568" start="20261217103000 +0000" stop="20261217130000 +0000">
-    <title lang="zh">世界異戰</title>
-    <desc>1942年，日本偷襲珍珠港過後三個月，洛杉磯市的天空忽然出現不知名的亮點，由於當時仍處於草木皆兵狀態，美國誤為日本又來偷襲，於是對天空發射約1500發砲彈…。詭異的是，隔天除了空彈殼，毫無飛機殘骸跡象，當年美國總統羅斯福對此事展開調查，但官方卻含混帶過調查結果…。這場被視為最高機密的戰役，究竟真相究竟為何…？本片融合歷史事件，並賦以角色嶄新詮釋，意圖揭開歷史的神祕面紗。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456568" start="20261217130000 +0000" stop="20261217154000 +0000">
-    <title lang="zh">會計師</title>
-    <desc>當財政部犯罪稽查局在雷金（JK 西蒙斯 飾）的帶領下展開雷厲風行的調查時，克里斯汀正為一家合法的機器人製造公司查帳，但當該公司的會計帳務員戴娜(安娜坎卓克 飾)發現有幾百萬美元的帳務出現疑問，當他們一步步接近事實的真相，死亡的陰影立刻壟罩在克里斯汀與戴娜身上。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456568" start="20261217154000 +0000" stop="20261217182500 +0000">
-    <title lang="zh">子彈列車</title>
-    <desc>資深殺手「瓢蟲」打算金盆洗手，但他的經紀人瑪麗亞比特卻要他重出江湖，從由東京開往京都的新幹線列車上帶走一個手提箱。在上車後，瓢蟲與其他為了手提箱而與他競爭的殺手們發現他們的任務目標彼此相連。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456568" start="20261217182500 +0000" stop="20261217202500 +0000">
-    <title lang="zh">新暫時停止呼吸</title>
-    <desc>善良的茅山道士林正英（林正英）開壇做法，他正在設法將母親墮胎而死無法投生的嬰兒轉生，嬰兒們因為母親屢次墮胎，導致他們無法出生而懷恨在心，戾氣積聚，九叔做法也是屢次失敗。九叔叫自己的弟子秋生（錢小豪）和文才（許冠英）送到自己的師妹蔗姑（吳君如）那兒去好生供奉。秋生和文才兩人頑劣異常，只顧著貪玩，一不小心就把嬰兒們的魂魄都放走了，一個邪惡的嬰兒附身到米其蓮（關秀媚）身上，準備投胎出生</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456568" start="20261217202500 +0000" stop="20261217225500 +0000">
-    <title lang="zh">踏影而行</title>
-    <desc>總是在深夜潛入民宅盜竊的小偷．真壁修一（山崎將義 飾），因潛入技術巧妙而被警方稱之為「神偷壁」。某日深夜，真壁潛入縣議會議員的宅邸，偶然目擊殺人放火現場，卻也因此喚醒他深藏在心中，20年前某起事件的記憶…。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456568" start="20261217225500 +0000" stop="20261218000000 +0000">
-    <title lang="zh">線-愛在相逢時</title>
-    <desc>在北海道出生的高橋漣（菅田將暉 飾）與園田葵（小松菜奈 飾），兩人生於平成元年（1989年）。13歲時兩人邂逅彼此，談了人生第一場戀愛，但葵後來卻被母親帶走離開北海道。8年後，21歲的漣因為朋友的結婚典禮而來到東京，結果再度見到了葵。然而，漣在北海道已是一名乳酪職人，但葵則不斷在東京、沖繩擴展自己的世界，兩人開始邁向不同的人生。10年後，時間來到平成最後一年（2019年），兩人因命運之線而再度遇見對方……</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <channel id="456564">
-    <display-name lang="Taiwan">東森電影台</display-name>
-    <icon src="https://epg.pw/media/images/epg/2025/09/17/20250917032728478839_83.jpg" />
-  </channel>
-  <programme channel="456564" start="20261216003500 +0000" stop="20261216023500 +0000">
-    <title lang="zh">飛砂風中轉</title>
-    <desc>兩個前黑幫成員被推舉出來角逐黑社會龍頭，但兩人其實都想回歸正常生活，看來一定得智取對方才能穩輸不贏。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456564" start="20261216023500 +0000" stop="20261216052000 +0000">
-    <title lang="zh">盲探</title>
-    <desc>「盲探」莊士敦在幫助女警員何家彤尋找失蹤10多年的學妹小敏的過程中，所呈現的集犯罪、喜劇、驚悚、愛情等多種元素於一體的懸疑故事。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456564" start="20261216052000 +0000" stop="20261216080000 +0000">
-    <title lang="zh">投名狀</title>
-    <desc>十九世紀中葉，舉世都在動盪變革中：歐洲─德意志帝國成立；美國─南北戰爭；日本─明治維新；中國─鴉片戰爭、香港被割讓、太平天國定都南京…；風起雲湧，此起彼落。時代的巨輪不會稍一止息，全世界在戰亂中走向現代，時勢造就了英雄的誕生，亦摧毀了人性的純真…</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456564" start="20261216080000 +0000" stop="20261216110000 +0000">
-    <title lang="zh">痞子英雄首部曲-全面開戰</title>
-    <desc>故事為電視版的「前傳」，設定於電視版的三年前，片尾結局將連接電視版第一集。三年前的吳英雄，血氣方剛，在南區分局重案特勤組執勤，一辦案把整座城市鬧得天下大亂，被組長勒令外勤，卻固執追尋一宗離奇案件。而城市的另一邊，最大黑幫三聯會的西岸堂口，年紀最大的三級幹部---徐達夫，挪用堂主的100萬現金偷偷去做鑽石買賣。漆黑的貨櫃倉儲區，交易到手的達夫，突然遭受一支重裝隊伍亂槍掃射攻擊，混亂之中，循著線索來到現場的英雄就此碰上徐達夫...</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456564" start="20261216110000 +0000" stop="20261216113000 +0000">
-    <title lang="zh">防風少年:2</title>
-    <desc>偏差值最底層、打架最強。風鈴高中作為一間超不良學校遠近馳名。為了爬上那裡的「頂點」，高中一年級生櫻遙從「外面」來到了這個城鎮。然而，現在的風鈴高中有一群守護城鎮，人稱「防風鈴」的集團坐鎮！？ 不良高中生的英雄傳說，將在這裡揭開序幕...</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456564" start="20261216113000 +0000" stop="20261216120000 +0000">
-    <title lang="zh">防風少年:3</title>
-    <desc>偏差值最底層、打架最強。風鈴高中作為一間超不良學校遠近馳名。為了爬上那裡的「頂點」，高中一年級生櫻遙從「外面」來到了這個城鎮。然而，現在的風鈴高中有一群守護城鎮，人稱「防風鈴」的集團坐鎮！？ 不良高中生的英雄傳說，將在這裡揭開序幕...</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456564" start="20261216120000 +0000" stop="20261216123000 +0000">
-    <title lang="zh">防風少年:4</title>
-    <desc>偏差值最底層、打架最強。風鈴高中作為一間超不良學校遠近馳名。為了爬上那裡的「頂點」，高中一年級生櫻遙從「外面」來到了這個城鎮。然而，現在的風鈴高中有一群守護城鎮，人稱「防風鈴」的集團坐鎮！？ 不良高中生的英雄傳說，將在這裡揭開序幕...</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456564" start="20261216123000 +0000" stop="20261216130000 +0000">
-    <title lang="zh">防風少年:5</title>
-    <desc>偏差值最底層、打架最強。風鈴高中作為一間超不良學校遠近馳名。為了爬上那裡的「頂點」，高中一年級生櫻遙從「外面」來到了這個城鎮。然而，現在的風鈴高中有一群守護城鎮，人稱「防風鈴」的集團坐鎮！？ 不良高中生的英雄傳說，將在這裡揭開序幕...</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456564" start="20261216130000 +0000" stop="20261216153500 +0000">
-    <title lang="zh">82年生的金智英</title>
-    <desc>金智英是個30多歲的平凡韓國女性，她常因現實生活中全職家庭主婦和母親的身分而感到苦惱。雖然與所愛的男人結婚，辛苦養育女兒的生活迫使她放棄許多事，但智英仍相信自己很滿足於現狀。然而，智英的丈夫大賢發現她的狀況比想像中還要嚴重。擔心的大賢決定求助心理諮商師，他告訴醫生：「我妻子變成其他人了。」智英說話時，有時就像自己的母親、她最好的朋友、甚至還有她已離開人世的奶奶…</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456564" start="20261216153500 +0000" stop="20261216172000 +0000">
-    <title lang="zh">屍殺軍營</title>
-    <desc>當一種神祕的病毒在一個與世隔絕的軍營中爆發時，一名懶惰的預備役士兵和他堅強的指揮官必須共同努力才能生存，並明白怎樣做才是一名真正的士兵。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456564" start="20261216172000 +0000" stop="20261216194000 +0000">
-    <title lang="zh">夜校</title>
-    <desc>講述講述各懷鬼胎的三幫人，為了不同原因，竟然無獨有偶地聚首於一間廢校，一個晚上爆出多件光怪陸離搞笑事。集合香港多位實力派笑匠葛民光及詹瑞文等人，再加上一眾新生代演員合作的瘋狂喜劇。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456564" start="20261216194000 +0000" stop="20261216204000 +0000">
-    <title lang="zh">小姐不熙娣:343</title>
-    <desc>自帶女王氣勢的IPSS 的女王小S，睽違六年強勢回歸！ 以女性出發點的節目議題，聚焦女性的職場與生活感受。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456564" start="20261216204000 +0000" stop="20261216214000 +0000">
-    <title lang="zh">全民星攻略:343</title>
-    <desc>用智慧掌握機會才能創造獨一無二的命運 · 全民星攻略智慧星幣翻倍賽 · 不變的是廣度與深度的知識含量</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456564" start="20261216214000 +0000" stop="20261216224000 +0000">
-    <title lang="zh">今晚開讚吧:351</title>
-    <desc>結合不同族群社團、粉絲團、民調排行榜合作！ · 利用大數據分析，反應市場趨勢，精準抓出熱門關注話題！</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456564" start="20261216224000 +0000" stop="20261217000000 +0000">
-    <title lang="zh">信用詐欺師JP-英雄篇</title>
-    <desc>故事拉回到本系列由長澤雅美等人飾演的主角身上，她們曾經是三代「槌之子」的徒弟，在《公主篇》的兩年後，雖然達子仍對自己充滿信心，但其他兩個人卻不是如此。不光是理察因為師父過世而意志消沈，連小少爺也因為警察近年來的嚴格執法感到退縮，所以達子便提出一個幫大家找回熱情的競賽提議。就這樣她們來到海島國家「馬爾他」，這裡是世界名流聚集的避稅天堂，在達子的策劃下，她們準備在這裡進行一場為期7天，看誰最後能騙到最多錢的詐欺比賽。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456564" start="20261217012000 +0000" stop="20261217034000 +0000">
-    <title lang="zh">五億探長雷洛傳2之父子情仇</title>
-    <desc>得到嶽父之助東山再起的雷洛，與顏同明爭暗鬥後升上全港總華探長，坐擁大權。香港展開反貪污大行動，雷洛卻在此時遇上了失散的舊情人與廉政專員的兒子，展開一場父子鬥爭。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456564" start="20261217034000 +0000" stop="20261217055500 +0000">
-    <title lang="zh">上海皇帝之雄霸天下</title>
-    <desc>由於陸雲生極好面子，因此興辦銀行以接近上海文化界，彌補自己的文盲自卑感，更渴望當官漂白兼光耀門楣，遂暗中幫助國民政府做事以期謀得一官半職，先是協助打擊共產黨，後來又出錢出力幫政府對抗日本的侵略。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456564" start="20261217055500 +0000" stop="20261217084500 +0000">
-    <title lang="zh">海角七號</title>
-    <desc>1945年第二次世界大戰結束後，臺灣的日治時代終結，進入中華民國時代，日本人被全數遣返回日本本土。12月，一位日本籍教師在高砂丸遣返船上，一字一句寫下給他臺灣籍女學生兼愛人小島友子的七封情書。信封上簡單寫著「台?恒春郡海角七番地」、「小島友子?」，但隨著兩人分離兩地另組家庭，成了寄不出去的七封情書。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456564" start="20261217084500 +0000" stop="20261217110000 +0000">
-    <title lang="zh">賭俠</title>
-    <desc>兩人在失意之後，鼓起勇氣，決定靠真本事上船和海珊以賭術一博，於是一起前往賭神號。縱使海珊有特異功能好手大軍幫助，卻還是敗在阿星與小刀之下，揭穿海珊他的假面目。最後阿星也如願見到賭神高進。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456564" start="20261217110000 +0000" stop="20261217113000 +0000">
-    <title lang="zh">防風少年:4</title>
-    <desc>偏差值最底層、打架最強。風鈴高中作為一間超不良學校遠近馳名。為了爬上那裡的「頂點」，高中一年級生櫻遙從「外面」來到了這個城鎮。然而，現在的風鈴高中有一群守護城鎮，人稱「防風鈴」的集團坐鎮！？ 不良高中生的英雄傳說，將在這裡揭開序幕...</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456564" start="20261217113000 +0000" stop="20261217120000 +0000">
-    <title lang="zh">防風少年:5</title>
-    <desc>偏差值最底層、打架最強。風鈴高中作為一間超不良學校遠近馳名。為了爬上那裡的「頂點」，高中一年級生櫻遙從「外面」來到了這個城鎮。然而，現在的風鈴高中有一群守護城鎮，人稱「防風鈴」的集團坐鎮！？ 不良高中生的英雄傳說，將在這裡揭開序幕...</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456564" start="20261217120000 +0000" stop="20261217123000 +0000">
-    <title lang="zh">防風少年:6</title>
-    <desc>偏差值最底層、打架最強。風鈴高中作為一間超不良學校遠近馳名。為了爬上那裡的「頂點」，高中一年級生櫻遙從「外面」來到了這個城鎮。然而，現在的風鈴高中有一群守護城鎮，人稱「防風鈴」的集團坐鎮！？ 不良高中生的英雄傳說，將在這裡揭開序幕...</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456564" start="20261217123000 +0000" stop="20261217130000 +0000">
-    <title lang="zh">防風少年:7</title>
-    <desc>偏差值最底層、打架最強。風鈴高中作為一間超不良學校遠近馳名。為了爬上那裡的「頂點」，高中一年級生櫻遙從「外面」來到了這個城鎮。然而，現在的風鈴高中有一群守護城鎮，人稱「防風鈴」的集團坐鎮！？ 不良高中生的英雄傳說，將在這裡揭開序幕...</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456564" start="20261217130000 +0000" stop="20261217151000 +0000">
-    <title lang="zh">鬼咬鬼2</title>
-    <desc>肥寶一天做了個夢，夢裡他與父母生前為他指腹為婚的朱家大小姐朱女私奔，誤闖鬼屋，還被惡鬼追殺。後被師父九叔拍醒。一夜肥寶賣粥遇見女鬼小紅，他同情小紅身世淒涼，故收留小紅母女一人一鬼住進家中…</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456564" start="20261217151000 +0000" stop="20261217171500 +0000">
-    <title lang="zh">洪興仔之江湖大風暴</title>
-    <desc>"打仔洪興，四仔東星"是一句江湖上流傳已久的話。洪興的老大洪勝與子洪飛(梁朝偉)父子不和已多年，因當年洪勝為救幫中兄弟舍棄了妻女的性命，飛對此一直耿耿於懷。小春(陳小春)乃阿B手下，向來開殺時聲音大，膽子卻很小，但他是飛的崇拜者，一次小春在與東星的廝鬥中被東星幫少主阿寶和垃圾追殺，幸好飛經過救下小春。小春遇到偶像十分興奮，在一次賽車中把自己的妹妹小彤(李若彤)介紹給飛認識。彤是一家報館的記者，聰明活潑，且對江湖上的事情非常好奇，因此對飛非常感興趣，在交往的過程中逐漸兩人產生了感情。在洪勝金盆洗手的當晚，東星幫眾人到場挑釁，要求洪勝交出曾打傷阿寶的小春，正好飛前來澄清了事實，東星的人灰溜溜離去，但飛父子倆為了當年的事情再度衝突，飛憤憤離去...</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456564" start="20261217171500 +0000" stop="20261217194000 +0000">
-    <title lang="zh">絕命警戒區</title>
-    <desc>劇情描述某夜突然響起槍聲，發生了一名軍官的死亡事件。同一時間，有名逃兵逃到了限制出入區域DMZ（南北韓非軍事區），第三隊的士兵緊急投入搜索行動。然而隊員們卻在那裡看到了神祕的士兵，且開始發生了無法預測的連續死亡事件，所有事件都因為那天而起…</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456564" start="20261217194000 +0000" stop="20261217204000 +0000">
-    <title lang="zh">小姐不熙娣:344</title>
-    <desc>自帶女王氣勢的IPSS 的女王小S，睽違六年強勢回歸！ 以女性出發點的節目議題，聚焦女性的職場與生活感受。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456564" start="20261217204000 +0000" stop="20261217214000 +0000">
-    <title lang="zh">全民星攻略:344</title>
-    <desc>用智慧掌握機會才能創造獨一無二的命運 · 全民星攻略智慧星幣翻倍賽 · 不變的是廣度與深度的知識含量</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456564" start="20261217214000 +0000" stop="20261217224000 +0000">
-    <title lang="zh">今晚開讚吧:352</title>
-    <desc>結合不同族群社團、粉絲團、民調排行榜合作！ · 利用大數據分析，反應市場趨勢，精準抓出熱門關注話題！</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456564" start="20261217224000 +0000" stop="20261218000000 +0000">
-    <title lang="zh">機密行動-我們的辭典</title>
-    <desc>金判秀被戲院開除後，為了兒子的學費而不得去行竊別人的包包，不料卻失風被抓，包包的主人正巧是朝鮮語學會的代表柳正煥。判秀陰錯陽地獲得在朝鮮語學會工作的機會，但面對有前科又是文盲的判秀，正煥在百般不願下提出某個條件，要求判秀要去實行才能成為朝鮮語學會的一員。人生第一次閱讀文字的判秀，開始明白為何學會的人要收集朝鮮語的原因，也深刻了解到母語的重要性；而在判秀的幫助下，收集朝鮮語的過程變得更加順利，正煥也體會到「我們」這一詞的意義。</desc>
-    <date>2026-12-17</date>
-  </programme>
   <channel id="457361">
     <display-name lang="Taiwan">龍華電影HD</display-name>
     <icon src="https://epg.pw/media/images/epg/2025/09/19/20250919173121682426_53.png" />
@@ -19617,150 +18413,6 @@
     <desc>曾是神偷的司徒夫洗手後成為一名私家偵探，在一次偶然的機會認識了賊美人胡若蘭，後來得知兩年前，賊美人的未婚夫趙一之為了奪取她父親的家產，將她父親殺害，在臨死前父親留下了一封遺書和趙一之殺人的…</desc>
     <date>2026-12-17</date>
   </programme>
-  <channel id="456574">
-    <display-name lang="Taiwan">CINEMAX</display-name>
-    <icon src="https://epg.pw/media/images/epg/2025/09/17/20250917032947726943_49.png" />
-  </channel>
-  <programme channel="456574" start="20261216003000 +0000" stop="20261216022500 +0000">
-    <title lang="zh">神鬼剋星</title>
-    <desc>威爾與傑克是對到處行騙的兄弟檔騙徒，卻遇上童話世界裡的魔法咀咒，如今他們需要真實的勇氣，而非平常那套虛假的驅魔騙術以度過險境。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456574" start="20261216022500 +0000" stop="20261216043000 +0000">
-    <title lang="zh">侏儸紀公園</title>
-    <desc>大企業家成功在小島上復育各式恐龍,他找來幾位恐龍專家,要讓世人大開眼界,史帝芬史匹伯當年以此片掀起了全球恐龍潮.觀眾千萬別錯過這部精彩的經典電影!</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456574" start="20261216043000 +0000" stop="20261216061500 +0000">
-    <title lang="zh">山之巔</title>
-    <desc>一群億萬富翁好友在一場持續升溫的國際危機背景下再度聚首。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456574" start="20261216061500 +0000" stop="20261216080000 +0000">
-    <title lang="zh">卡多湖疑雲</title>
-    <desc>一名八歲小女孩的失蹤引發了一連串事件，將小鎮居民的注意力聚焦在一個困擾了數十年的古老謎團上。這個驚悚故事發生在一個關係緊密的鄉村社區卡多湖。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456574" start="20261216080000 +0000" stop="20261216094500 +0000">
-    <title lang="zh">霹靂教頭</title>
-    <desc>一名溫和的學校教師,是否有能力與亡命之徒對抗呢? 這部熱鬧的西部片,劇情瘋狂之餘卻帶有一絲幽默。在德州,有位年輕老師比利雷（安東尼愛德華，「靈異拼圖」、電視影集「急診室的春天」）要從一個亡命之徒手中拯救一名被綁架的小女孩。這名初生之犢不畏虎的年輕人,最後卻和一位老槍手范利克（奧斯卡得主路易葛斯，「軍官與紳士」）成為莫逆之交。且看他們是否能幸運保命,不但救回小女孩,並且為自己帶來數不盡的金銀財寶?</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456574" start="20261216094500 +0000" stop="20261216101000 +0000">
-    <title lang="zh">好萊塢好好看第1季:1199</title>
-    <desc>每個星期，「好萊塢好好看」為觀眾揭露三部強檔電影的幕後，為您捕捉拍攝時的鏡頭，同時訪問演員和製片。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456574" start="20261216101000 +0000" stop="20261216120500 +0000">
-    <title lang="zh">怪物奇兵 全新世代</title>
-    <desc>劇情描述詹皇與兒子被抓狂的人工智慧困在數位空間，他必須帶領兔寶寶與樂一通角色打敗對手，才能救出兒子。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456574" start="20261216120500 +0000" stop="20261216140000 +0000">
-    <title lang="zh">豬頭晚餐</title>
-    <desc>提姆即將升遷，他首度受老闆之邀前往參加每個月一次的「豬頭晚餐」，這個由老闆主辦的晚餐，旨在讓大家盡情吹噓。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456574" start="20261216140000 +0000" stop="20261216155500 +0000">
-    <title lang="zh">紐華克聖人</title>
-    <desc>本片描述東尼索波諾奮鬥過程背後的人性面，東尼所崇拜的叔叔迪奇莫提桑提費盡心力善盡工作與私人的職責，對姪兒產生十分深遠的影響，造就一名敏感的青少年成為日後大家所熟知的權傾一時的黑幫老大。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456574" start="20261216155500 +0000" stop="20261216175000 +0000">
-    <title lang="zh">驚聲尖叫2</title>
-    <desc>在這齣賣座強片《驚聲尖叫》的續集之中，殺戮再次展開，而且駭人程度更甚以往。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456574" start="20261216175000 +0000" stop="20261216194500 +0000">
-    <title lang="zh">驚聲尖叫3</title>
-    <desc>有些秘密不到最後關頭不能揭露。在這齣《驚聲尖叫》系列的第三部中，主角席妮為了活出未來必須先面對過去。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456574" start="20261216194500 +0000" stop="20261216212500 +0000">
-    <title lang="zh">天使營救</title>
-    <desc>2021年美國從阿富汗撤軍後，一群假扮成醫療救濟組織的女兵被派回阿富汗去營救一群被綁架又困在伊斯蘭國和塔利班之間的青少年。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456574" start="20261216212500 +0000" stop="20261216230000 +0000">
-    <title lang="zh">戀愛學分</title>
-    <desc>沒啥家世背景的布萊恩，剛成為布里斯托大學的新鮮人，一頭栽進大學生活的花花世界，他得組織一個校隊參加英國行之有年的電視問答大賽，就在這個過程中，布萊恩煞到兩個完全不同典型的美女同學，一個是超辣的金髮尤物艾麗絲，一個則是體貼又有想法的蕾蓓卡。布萊恩能否找到自己的真愛？</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456574" start="20261216230000 +0000" stop="20261217000000 +0000">
-    <title lang="zh">集結風暴</title>
-    <desc>HBO的「集結風暴」將呈現給您一位英國偉大的戰爭英雄。這部HBO自製電影贏得3項艾美獎帶領我們重回難忘的歷史旅程，見證一個偉人如何扭轉局勢</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456574" start="20261217003500 +0000" stop="20261217010500 +0000">
-    <title lang="zh">好萊塢好好看第1季:1199</title>
-    <desc>每個星期，「好萊塢好好看」為觀眾揭露三部強檔電影的幕後，為您捕捉拍攝時的鏡頭，同時訪問演員和製片。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456574" start="20261217010500 +0000" stop="20261217031500 +0000">
-    <title lang="zh">凡赫辛</title>
-    <desc>凡赫辛已經遺忘過去，卻仍受過往詛咒，也肩負無法推卸的使命。受到秘密組織所託以剷除邪惡，凡赫辛被派至外西凡尼亞，授命了結無人能敵的德古拉公爵。同行的是名叫安娜的獵人，她為了打破古老詛咒必須剷除吸血鬼。凡赫辛面對自己秘密身世的未解謎團，發現意料之外的秘密。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456574" start="20261217031500 +0000" stop="20261217045500 +0000">
-    <title lang="zh">卡多湖疑雲</title>
-    <desc>一名八歲小女孩的失蹤引發了一連串事件，將小鎮居民的注意力聚焦在一個困擾了數十年的古老謎團上。這個驚悚故事發生在一個關係緊密的鄉村社區卡多湖。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456574" start="20261217045500 +0000" stop="20261217065000 +0000">
-    <title lang="zh">豬頭晚餐</title>
-    <desc>提姆即將升遷，他首度受老闆之邀前往參加每個月一次的「豬頭晚餐」，這個由老闆主辦的晚餐，旨在讓大家盡情吹噓。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456574" start="20261217065000 +0000" stop="20261217084000 +0000">
-    <title lang="zh">追求榮耀</title>
-    <desc>唐強生領導的士兵們為了解救騎兵隊最後一批馬兒的性命而奮戰！</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456574" start="20261217084000 +0000" stop="20261217102000 +0000">
-    <title lang="zh">天生贏家</title>
-    <desc>1991年五月，「午夜之王」約翰卡森宣布一年後退休，引起軒然大波。他企圖為史上最紅綜藝節目「今日大秀」找到接班人，才能延續這美國傳播史上的奇蹟。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456574" start="20261217102000 +0000" stop="20261217115500 +0000">
-    <title lang="zh">致命核料</title>
-    <desc>在遭受致命放射線感染後，一名男子偷了鈽239並逃到莫斯科。眼見所剩之日不多，親愛的妻小又必須活命，他因故結識非法買賣核子武器的黑道，賣掉手上的鈽239，但此舉卻為全世界帶來極大的致命危險。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456574" start="20261217115500 +0000" stop="20261217140000 +0000">
-    <title lang="zh">傳奇42號</title>
-    <desc>面對來自各方的種族歧視，羅賓森展現非凡的勇氣，他用他的棒球天賦替自己發言，最終贏得球迷和隊友的心，也為後繼者鋪好路。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456574" start="20261217140000 +0000" stop="20261217154000 +0000">
-    <title lang="zh">天使營救</title>
-    <desc>2021年美國從阿富汗撤軍後，一群假扮成醫療救濟組織的女兵被派回阿富汗去營救一群被綁架又困在伊斯蘭國和塔利班之間的青少年。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456574" start="20261217154000 +0000" stop="20261217173500 +0000">
-    <title lang="zh">驚聲尖叫3</title>
-    <desc>有些秘密不到最後關頭不能揭露。在這齣《驚聲尖叫》系列的第三部中，主角席妮為了活出未來必須先面對過去。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456574" start="20261217173500 +0000" stop="20261217190000 +0000">
-    <title lang="zh">鱷魔</title>
-    <desc>強烈颱風侵襲佛羅里達州，荷莉急著找尋被困在家裡狹小空間內的受傷的父親。風雨愈來愈劇烈，他們卻發現更加駭人的是潛藏在水面下的威脅。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456574" start="20261217190000 +0000" stop="20261217202500 +0000">
-    <title lang="zh">驚聲尖笑</title>
-    <desc>一群青少年意外撞死一名男子後，如今遭到連續殺人犯跟蹤。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456574" start="20261217202500 +0000" stop="20261217220000 +0000">
-    <title lang="zh">十三號星期五</title>
-    <desc>六個營隊輔導員試圖重新開張一個關閉已久的夏令營，卻分別被可怕兇手謀殺。原來當年有個孩子淹死在這裡，而這個可怕的兇手和他究竟有什麼關連呢？</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456574" start="20261217220000 +0000" stop="20261218000000 +0000">
-    <title lang="zh">凡赫辛</title>
-    <desc>凡赫辛已經遺忘過去，卻仍受過往詛咒，也肩負無法推卸的使命。受到秘密組織所託以剷除邪惡，凡赫辛被派至外西凡尼亞，授命了結無人能敵的德古拉公爵。同行的是名叫安娜的獵人，她為了打破古老詛咒必須剷除吸血鬼。凡赫辛面對自己秘密身世的未解謎團，發現意料之外的秘密。</desc>
-    <date>2026-12-17</date>
-  </programme>
   <channel id="456570">
     <display-name lang="Taiwan">好萊塢電影台</display-name>
     <icon src="https://epg.pw/media/images/epg/2025/09/17/20250917032858976728_21.png" />
@@ -19883,230 +18535,6 @@
   <programme channel="456570" start="20261217230000 +0000" stop="20261218000000 +0000">
     <title lang="zh">黑滅之聲</title>
     <desc>突如其來的聲音，從天而降的光束，是幻覺？還是死神悄悄靠近？！組長萊恩臨時接到通知，帶領喬登等四人前往權貴人士所屬的小島，拯救發出求救訊號的科技富翁的遺孀。當他們一上岸，便發現島上空無一人，只有遊客留下的物品，這時，除了喬登之外，其他四人皆聽見刺耳的聲音，他們也發現衛星網路無法正常使用，似乎有人刻意分化他們。不久，一道光束從天而降，這究竟是怎麼一回事呢？！</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <channel id="456569">
-    <display-name lang="Taiwan">AXN</display-name>
-    <icon src="https://epg.pw/media/images/epg/2025/09/17/20250917032844221558_23.jpg" />
-  </channel>
-  <programme channel="456569" start="20261216020000 +0000" stop="20261216030000 +0000">
-    <title lang="zh">驗屍官第3季:7</title>
-    <desc>在COVID-19事件中，珍妮調查了在汽車中發現的護理人員的神秘死亡事件。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456569" start="20261216030000 +0000" stop="20261216040000 +0000">
-    <title lang="zh">聯邦調查局FBI第8季:7</title>
-    <desc>紐約辦公室聯手對抗民兵與生化武器。季末致命病原體遭竊，OA被迫執行秘密任務，竟導致他面臨永久解僱危機！</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456569" start="20261216040000 +0000" stop="20261216050000 +0000">
-    <title lang="zh">CSI犯罪現場-邁阿密第3季:15</title>
-    <desc>有著豔陽、海灘、無數辣妹的邁阿密﹐同時也成為犯罪活動的熱門地點。最受歡迎電視影集CSI犯罪現場所啟發的CSI犯罪現場：邁阿密影集，帶領你進入熱帶魅力四射與文化大熔爐的佛州邁阿密。在何瑞修的率領之下，犯罪小組追根究底調查每個案件﹐透過令人嘆為觀止的案件融合尖端科學鑑識分析與傳統刑警辦法手法，分析每一吋可疑線索：因為只有證據不會說謊…</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456569" start="20261216050000 +0000" stop="20261216060000 +0000">
-    <title lang="zh">反恐特警組第8季:5</title>
-    <desc>《反恐特警組》第八季最終章火力全開！洪都遭神秘仇敵懸賞追殺，隊內風暴再起，迪肯與譚在特警學院因不同理念起衝突。一連串毒梟、搶案、綁架事件接踵而來，危機四伏，最終一戰，誰能全身而退？</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456569" start="20261216060000 +0000" stop="20261216070000 +0000">
-    <title lang="zh">聯邦調查局FBI第8季:7</title>
-    <desc>紐約辦公室聯手對抗民兵與生化武器。季末致命病原體遭竊，OA被迫執行秘密任務，竟導致他面臨永久解僱危機！</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456569" start="20261216070000 +0000" stop="20261216080000 +0000">
-    <title lang="zh">驗屍官第3季:7</title>
-    <desc>在COVID-19事件中，珍妮調查了在汽車中發現的護理人員的神秘死亡事件。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456569" start="20261216080000 +0000" stop="20261216090000 +0000">
-    <title lang="zh">王牌律師-造雨人第1季:9</title>
-    <desc>講述一名初出茅廬的年輕律師，在現實與理想之間奮鬥的故事。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456569" start="20261216090000 +0000" stop="20261216100000 +0000">
-    <title lang="zh">Ozone夏日青春冒險:4</title>
-    <desc>台灣人氣新生男團 Ozone 出道後首檔團體實境綜藝，六位團員佳辰、祖安、文廷、煥鈞、子翔、哲言解鎖青春冒險，展現有別於以往的個人魅力。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456569" start="20261216100000 +0000" stop="20261216110000 +0000">
-    <title lang="zh">王牌律師-造雨人第1季:10</title>
-    <desc>講述一名初出茅廬的年輕律師，在現實與理想之間奮鬥的故事。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456569" start="20261216110000 +0000" stop="20261216120000 +0000">
-    <title lang="zh">CSI犯罪現場-邁阿密第3季:16</title>
-    <desc>有著豔陽、海灘、無數辣妹的邁阿密﹐同時也成為犯罪活動的熱門地點。最受歡迎電視影集CSI犯罪現場所啟發的CSI犯罪現場：邁阿密影集，帶領你進入熱帶魅力四射與文化大熔爐的佛州邁阿密。在何瑞修的率領之下，犯罪小組追根究底調查每個案件﹐透過令人嘆為觀止的案件融合尖端科學鑑識分析與傳統刑警辦法手法，分析每一吋可疑線索：因為只有證據不會說謊…</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456569" start="20261216120000 +0000" stop="20261216130000 +0000">
-    <title lang="zh">反恐特警組第8季:6</title>
-    <desc>《反恐特警組》第八季最終章火力全開！洪都遭神秘仇敵懸賞追殺，隊內風暴再起，迪肯與譚在特警學院因不同理念起衝突。一連串毒梟、搶案、綁架事件接踵而來，危機四伏，最終一戰，誰能全身而退？</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456569" start="20261216130000 +0000" stop="20261216140000 +0000">
-    <title lang="zh">聯邦調查局FBI第8季:8</title>
-    <desc>紐約辦公室聯手對抗民兵與生化武器。季末致命病原體遭竊，OA被迫執行秘密任務，竟導致他面臨永久解僱危機！</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456569" start="20261216140000 +0000" stop="20261216164000 +0000">
-    <title lang="zh">魔球</title>
-    <desc>改編美國著名財經作家路易士著作“魔球”，敘述美國職棒大聯盟MLB的小市場球隊奧克蘭運動家如何以有限預算來對抗財大氣粗的球隊。片中布萊德彼特飾演球隊經理比恩，以統計學的方式分析數字，來評估對球員的投資，聰明分配資源，組合出最能發揮戰力的團隊，成功以小搏大。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456569" start="20261216164000 +0000" stop="20261216173000 +0000">
-    <title lang="zh">反恐特警組第8季:6</title>
-    <desc>《反恐特警組》第八季最終章火力全開！洪都遭神秘仇敵懸賞追殺，隊內風暴再起，迪肯與譚在特警學院因不同理念起衝突。一連串毒梟、搶案、綁架事件接踵而來，危機四伏，最終一戰，誰能全身而退？</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456569" start="20261216173000 +0000" stop="20261216182000 +0000">
-    <title lang="zh">聯邦調查局FBI第8季:8</title>
-    <desc>紐約辦公室聯手對抗民兵與生化武器。季末致命病原體遭竊，OA被迫執行秘密任務，竟導致他面臨永久解僱危機！</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456569" start="20261216182000 +0000" stop="20261216191000 +0000">
-    <title lang="zh">CSI犯罪現場-邁阿密第3季:16</title>
-    <desc>有著豔陽、海灘、無數辣妹的邁阿密﹐同時也成為犯罪活動的熱門地點。最受歡迎電視影集CSI犯罪現場所啟發的CSI犯罪現場：邁阿密影集，帶領你進入熱帶魅力四射與文化大熔爐的佛州邁阿密。在何瑞修的率領之下，犯罪小組追根究底調查每個案件﹐透過令人嘆為觀止的案件融合尖端科學鑑識分析與傳統刑警辦法手法，分析每一吋可疑線索：因為只有證據不會說謊…</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456569" start="20261216191000 +0000" stop="20261216201000 +0000">
-    <title lang="zh">Ozone夏日青春冒險:4</title>
-    <desc>台灣人氣新生男團 Ozone 出道後首檔團體實境綜藝，六位團員佳辰、祖安、文廷、煥鈞、子翔、哲言解鎖青春冒險，展現有別於以往的個人魅力。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456569" start="20261216201000 +0000" stop="20261216210000 +0000">
-    <title lang="zh">驗屍官第3季:8</title>
-    <desc>在COVID-19事件中，珍妮調查了在汽車中發現的護理人員的神秘死亡事件。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456569" start="20261216210000 +0000" stop="20261216220000 +0000">
-    <title lang="zh">王牌律師-造雨人第1季:10</title>
-    <desc>講述一名初出茅廬的年輕律師，在現實與理想之間奮鬥的故事。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456569" start="20261216220000 +0000" stop="20261216230000 +0000">
-    <title lang="zh">CSI犯罪現場-邁阿密第3季:16</title>
-    <desc>有著豔陽、海灘、無數辣妹的邁阿密﹐同時也成為犯罪活動的熱門地點。最受歡迎電視影集CSI犯罪現場所啟發的CSI犯罪現場：邁阿密影集，帶領你進入熱帶魅力四射與文化大熔爐的佛州邁阿密。在何瑞修的率領之下，犯罪小組追根究底調查每個案件﹐透過令人嘆為觀止的案件融合尖端科學鑑識分析與傳統刑警辦法手法，分析每一吋可疑線索：因為只有證據不會說謊…</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456569" start="20261216230000 +0000" stop="20261217000000 +0000">
-    <title lang="zh">Ozone夏日青春冒險:4</title>
-    <desc>台灣人氣新生男團 Ozone 出道後首檔團體實境綜藝，六位團員佳辰、祖安、文廷、煥鈞、子翔、哲言解鎖青春冒險，展現有別於以往的個人魅力。</desc>
-    <date>2026-12-16</date>
-  </programme>
-  <programme channel="456569" start="20261217000000 +0000" stop="20261217020000 +0000">
-    <title lang="zh">幸福入場券</title>
-    <desc>一對夫妻離婚多年後協議暫時停戰，決心一起阻止女兒在峇里島舉行婚禮，過程中卻再度看對眼。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456569" start="20261217020000 +0000" stop="20261217030000 +0000">
-    <title lang="zh">驗屍官第3季:8</title>
-    <desc>在COVID-19事件中，珍妮調查了在汽車中發現的護理人員的神秘死亡事件。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456569" start="20261217030000 +0000" stop="20261217040000 +0000">
-    <title lang="zh">聯邦調查局FBI第8季:8</title>
-    <desc>紐約辦公室聯手對抗民兵與生化武器。季末致命病原體遭竊，OA被迫執行秘密任務，竟導致他面臨永久解僱危機！</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456569" start="20261217040000 +0000" stop="20261217050000 +0000">
-    <title lang="zh">CSI犯罪現場-邁阿密第3季:16</title>
-    <desc>有著豔陽、海灘、無數辣妹的邁阿密﹐同時也成為犯罪活動的熱門地點。最受歡迎電視影集CSI犯罪現場所啟發的CSI犯罪現場：邁阿密影集，帶領你進入熱帶魅力四射與文化大熔爐的佛州邁阿密。在何瑞修的率領之下，犯罪小組追根究底調查每個案件﹐透過令人嘆為觀止的案件融合尖端科學鑑識分析與傳統刑警辦法手法，分析每一吋可疑線索：因為只有證據不會說謊…</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456569" start="20261217050000 +0000" stop="20261217060000 +0000">
-    <title lang="zh">反恐特警組第8季:6</title>
-    <desc>《反恐特警組》第八季最終章火力全開！洪都遭神秘仇敵懸賞追殺，隊內風暴再起，迪肯與譚在特警學院因不同理念起衝突。一連串毒梟、搶案、綁架事件接踵而來，危機四伏，最終一戰，誰能全身而退？</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456569" start="20261217060000 +0000" stop="20261217070000 +0000">
-    <title lang="zh">聯邦調查局FBI第8季:8</title>
-    <desc>紐約辦公室聯手對抗民兵與生化武器。季末致命病原體遭竊，OA被迫執行秘密任務，竟導致他面臨永久解僱危機！</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456569" start="20261217070000 +0000" stop="20261217080000 +0000">
-    <title lang="zh">驗屍官第3季:8</title>
-    <desc>在COVID-19事件中，珍妮調查了在汽車中發現的護理人員的神秘死亡事件。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456569" start="20261217080000 +0000" stop="20261217090000 +0000">
-    <title lang="zh">王牌律師-造雨人第1季:10</title>
-    <desc>講述一名初出茅廬的年輕律師，在現實與理想之間奮鬥的故事。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456569" start="20261217090000 +0000" stop="20261217100000 +0000">
-    <title lang="zh">Ozone夏日青春冒險:5</title>
-    <desc>台灣人氣新生男團 Ozone 出道後首檔團體實境綜藝，六位團員佳辰、祖安、文廷、煥鈞、子翔、哲言解鎖青春冒險，展現有別於以往的個人魅力。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456569" start="20261217100000 +0000" stop="20261217110000 +0000">
-    <title lang="zh">重生女神醫第1季:1</title>
-    <desc>?一場陰謀，一段遺失的人生，她失去了記憶，但沒有失去拯救生命的能力 當過去成謎，救人與找回自我變成她唯一的選擇?...</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456569" start="20261217110000 +0000" stop="20261217120000 +0000">
-    <title lang="zh">CSI犯罪現場-邁阿密第3季:17</title>
-    <desc>有著豔陽、海灘、無數辣妹的邁阿密﹐同時也成為犯罪活動的熱門地點。最受歡迎電視影集CSI犯罪現場所啟發的CSI犯罪現場：邁阿密影集，帶領你進入熱帶魅力四射與文化大熔爐的佛州邁阿密。在何瑞修的率領之下，犯罪小組追根究底調查每個案件﹐透過令人嘆為觀止的案件融合尖端科學鑑識分析與傳統刑警辦法手法，分析每一吋可疑線索：因為只有證據不會說謊…</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456569" start="20261217120000 +0000" stop="20261217130000 +0000">
-    <title lang="zh">反恐特警組第8季:7</title>
-    <desc>《反恐特警組》第八季最終章火力全開！洪都遭神秘仇敵懸賞追殺，隊內風暴再起，迪肯與譚在特警學院因不同理念起衝突。一連串毒梟、搶案、綁架事件接踵而來，危機四伏，最終一戰，誰能全身而退？</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456569" start="20261217130000 +0000" stop="20261217140000 +0000">
-    <title lang="zh">聯邦調查局FBI第8季:9</title>
-    <desc>紐約辦公室聯手對抗民兵與生化武器。季末致命病原體遭竊，OA被迫執行秘密任務，竟導致他面臨永久解僱危機！</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456569" start="20261217140000 +0000" stop="20261217160000 +0000">
-    <title lang="zh">野蠻遊戲</title>
-    <desc>改自克里斯范奧斯柏著名得獎童話故事，「野蠻遊戲」是一種既危險又令人目眩神迷，難以抗拒的魔法棋盤，只要符合它的神奇密碼，它就會帶領遊戲者進入超時空環境中。在這裡能感受到非凡的遊戲魅力，也可能令人致命。遊戲過程中，每個人的際遇都不同，如果真實生活中有難以解決的問題，「野蠻遊戲」會引領你找出解決之道，但若問題沒有解決，就無法從遊戲中回歸現實。而12歲的阿倫就是這個遊戲的「最大玩家」，他被困在這個遊戲中的叢林長達26年之久。直到他38歲這一年，「野蠻遊戲」被兩位小孩茱蒂和彼特無意間尋獲，這對從小失去父母的小孩，生活得很不快樂，冥冥中有一種神秘力量牽引他們進入野蠻遊戲中，才讓阿倫回到現實世界。但若要真正結束這場冒險，他們必須找回當時阿倫的女現伴莎拉，玩完全程才可以。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456569" start="20261217160000 +0000" stop="20261217170000 +0000">
-    <title lang="zh">反恐特警組第8季:7</title>
-    <desc>《反恐特警組》第八季最終章火力全開！洪都遭神秘仇敵懸賞追殺，隊內風暴再起，迪肯與譚在特警學院因不同理念起衝突。一連串毒梟、搶案、綁架事件接踵而來，危機四伏，最終一戰，誰能全身而退？</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456569" start="20261217170000 +0000" stop="20261217180000 +0000">
-    <title lang="zh">聯邦調查局FBI第8季:9</title>
-    <desc>紐約辦公室聯手對抗民兵與生化武器。季末致命病原體遭竊，OA被迫執行秘密任務，竟導致他面臨永久解僱危機！</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456569" start="20261217180000 +0000" stop="20261217190000 +0000">
-    <title lang="zh">CSI犯罪現場-邁阿密第3季:17</title>
-    <desc>有著豔陽、海灘、無數辣妹的邁阿密﹐同時也成為犯罪活動的熱門地點。最受歡迎電視影集CSI犯罪現場所啟發的CSI犯罪現場：邁阿密影集，帶領你進入熱帶魅力四射與文化大熔爐的佛州邁阿密。在何瑞修的率領之下，犯罪小組追根究底調查每個案件﹐透過令人嘆為觀止的案件融合尖端科學鑑識分析與傳統刑警辦法手法，分析每一吋可疑線索：因為只有證據不會說謊…</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456569" start="20261217190000 +0000" stop="20261217200000 +0000">
-    <title lang="zh">Ozone夏日青春冒險:5</title>
-    <desc>台灣人氣新生男團 Ozone 出道後首檔團體實境綜藝，六位團員佳辰、祖安、文廷、煥鈞、子翔、哲言解鎖青春冒險，展現有別於以往的個人魅力。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456569" start="20261217200000 +0000" stop="20261217210000 +0000">
-    <title lang="zh">驗屍官第3季:9</title>
-    <desc>在COVID-19事件中，珍妮調查了在汽車中發現的護理人員的神秘死亡事件。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456569" start="20261217210000 +0000" stop="20261217220000 +0000">
-    <title lang="zh">重生女神醫第1季:1</title>
-    <desc>?一場陰謀，一段遺失的人生，她失去了記憶，但沒有失去拯救生命的能力 當過去成謎，救人與找回自我變成她唯一的選擇?...</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456569" start="20261217220000 +0000" stop="20261217225500 +0000">
-    <title lang="zh">CSI犯罪現場-邁阿密第3季:17</title>
-    <desc>有著豔陽、海灘、無數辣妹的邁阿密﹐同時也成為犯罪活動的熱門地點。最受歡迎電視影集CSI犯罪現場所啟發的CSI犯罪現場：邁阿密影集，帶領你進入熱帶魅力四射與文化大熔爐的佛州邁阿密。在何瑞修的率領之下，犯罪小組追根究底調查每個案件﹐透過令人嘆為觀止的案件融合尖端科學鑑識分析與傳統刑警辦法手法，分析每一吋可疑線索：因為只有證據不會說謊…</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456569" start="20261217225500 +0000" stop="20261217235500 +0000">
-    <title lang="zh">Ozone夏日青春冒險:5</title>
-    <desc>台灣人氣新生男團 Ozone 出道後首檔團體實境綜藝，六位團員佳辰、祖安、文廷、煥鈞、子翔、哲言解鎖青春冒險，展現有別於以往的個人魅力。</desc>
-    <date>2026-12-17</date>
-  </programme>
-  <programme channel="456569" start="20261217235500 +0000" stop="20261218000000 +0000">
-    <title lang="zh">葉問-終極一戰</title>
-    <desc>1949年，患有長期胃病的葉問隻身來港謀生，得一班新收徒弟照顧，在港九飯店職工總會天台開始教授詠春。其中當差的鄧聲因鎮壓工人罷工，被逼與同門師弟妹梁雙、李瓊、陳四妹等為敵。期間，葉妻張永成從佛山來港團聚，可惜香港生活太艱難，來了又還，未料夫妻從此永別。即使生活捉襟見肘，這位一代宗師卻從未折腰，《葉問：終極一戰》還原最真實的葉問，把他在香港的中、晚年生活如實呈現──包括妻死後他不顧徒弟反對，與紅顏知己的一段緣，他與長子葉準之間亦父亦師的父子情，及其對晉身成國際武打巨星的徒弟李小龍的一些看法等。</desc>
     <date>2026-12-17</date>
   </programme>
   </tv>
