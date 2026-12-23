@@ -4,94 +4,6 @@
     <display-name lang="Malaysia">HOY 76</display-name>
     <icon src="https://cdn.jsdelivr.net/gh/SGolden58/svg@main/Logo/HOYTV.svg.png" />
   </channel>
-  <programme channel="76" start="20261208180000 +0000" stop="20261208190000 +0000">
-    <title lang="zh">Bloomberg 時段</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="76" start="20261208190000 +0000" stop="20261208200000 +0000">
-    <title lang="zh">Bloomberg 時段</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="76" start="20261208200000 +0000" stop="20261208210000 +0000">
-    <title lang="zh">Bloomberg 時段</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="76" start="20261208210000 +0000" stop="20261208220000 +0000">
-    <title lang="zh">Bloomberg 時段</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="76" start="20261208220000 +0000" stop="20261208230000 +0000">
-    <title lang="zh">大眾參與 2026</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="76" start="20261208230000 +0000" stop="20261209000000 +0000">
-    <title lang="zh">CGTN 時段</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="76" start="20261209000000 +0000" stop="20261209010000 +0000">
-    <title lang="zh">CGTN 時段</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="76" start="20261209010000 +0000" stop="20261209030000 +0000">
-    <title lang="zh">澳洲女子職業足球聯賽-威靈頓鳳凰 對 FC悉尼</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="76" start="20261209030000 +0000" stop="20261209044500 +0000">
-    <title lang="zh">亞洲盃男子籃球資格賽預賽-中國香港 對 蒙古</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="76" start="20261209044500 +0000" stop="20261209050000 +0000">
-    <title lang="zh">FIBA 女籃定格 - 張子宇(中國)</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="76" start="20261209050000 +0000" stop="20261209070000 +0000">
-    <title lang="zh">亞洲聯賽冠軍盃精英聯賽-尼夫治 對  希拉爾</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="76" start="20261209070000 +0000" stop="20261209080000 +0000">
-    <title lang="zh">亞洲勒芒系列賽</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="76" start="20261209080000 +0000" stop="20261209082500 +0000">
-    <title lang="zh">第46屆黃金海岸馬拉松精華</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="76" start="20261209082500 +0000" stop="20261209100000 +0000">
-    <title lang="zh">HKSSF 中學校際足球比賽 － 元朗區(第一組)決賽</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="76" start="20261209100000 +0000" stop="20261209120000 +0000">
-    <title lang="zh">東亞超級籃球聯賽- 高陽天空槍手 對 東京電擊</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="76" start="20261209120000 +0000" stop="20261209121500 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="76" start="20261209121500 +0000" stop="20261209131500 +0000">
-    <title lang="zh">時間旅行者的銀河指南</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="76" start="20261209131500 +0000" stop="20261209133000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="76" start="20261209133000 +0000" stop="20261209134000 +0000">
-    <title lang="zh">Green Touch</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="76" start="20261209134000 +0000" stop="20261209154500 +0000">
-    <title lang="zh">亞洲聯賽冠軍盃二級聯賽- 阿卡達  對  艾查捷拉</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="76" start="20261209154500 +0000" stop="20261209155500 +0000">
-    <title lang="zh">Green Touch</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="76" start="20261209155500 +0000" stop="20261209180000 +0000">
-    <title lang="zh">亞洲聯賽冠軍盃二級聯賽-哈列迪亞  對 科威特SC</title>
-    <date>2026-12-09</date>
-  </programme>
   <programme channel="76" start="20261209180000 +0000" stop="20261209190000 +0000">
     <title lang="zh">Bloomberg 時段</title>
     <date>2026-12-10</date>
@@ -2052,181 +1964,110 @@
     <title lang="zh">Bloomberg 時段</title>
     <date>2026-12-30</date>
   </programme>
+  <programme channel="76" start="20261230154000 +0000" stop="20261230174500 +0000">
+    <title lang="zh">阿聯酋職業足球聯賽- 艾查捷拉 對  賓尼耶斯</title>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="76" start="20261230174500 +0000" stop="20261230180000 +0000">
+    <title lang="zh">Bloomberg 時段</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="76" start="20261230180000 +0000" stop="20261230190000 +0000">
+    <title lang="zh">Bloomberg 時段</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="76" start="20261230190000 +0000" stop="20261230200000 +0000">
+    <title lang="zh">Bloomberg 時段</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="76" start="20261230200000 +0000" stop="20261230210000 +0000">
+    <title lang="zh">Bloomberg 時段</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="76" start="20261230210000 +0000" stop="20261230220000 +0000">
+    <title lang="zh">Bloomberg 時段</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="76" start="20261230220000 +0000" stop="20261230230000 +0000">
+    <title lang="zh">2026 FIM 世界越野摩托錦標賽</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="76" start="20261230230000 +0000" stop="20261231000000 +0000">
+    <title lang="zh">CGTN 時段</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="76" start="20261231000000 +0000" stop="20261231010000 +0000">
+    <title lang="zh">CGTN 時段</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="76" start="20261231010000 +0000" stop="20261231031500 +0000">
+    <title lang="zh">香港公開跳水錦標賽 2026</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="76" start="20261231031500 +0000" stop="20261231033000 +0000">
+    <title lang="zh">Sports Life</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="76" start="20261231033000 +0000" stop="20261231043000 +0000">
+    <title lang="zh">亞洲勒芒系列賽</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="76" start="20261231043000 +0000" stop="20261231050000 +0000">
+    <title lang="zh">A-League 女足最精彩</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="76" start="20261231050000 +0000" stop="20261231051000 +0000">
+    <title lang="zh">FIBA 女籃定格 - 辛達拉仙妮(意大利)</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="76" start="20261231051000 +0000" stop="20261231071500 +0000">
+    <title lang="zh">澳洲女子職業足球聯賽-中岸水手 對 墨爾本城</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="76" start="20261231071500 +0000" stop="20261231073000 +0000">
+    <title lang="zh">Sports Life</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="76" start="20261231073000 +0000" stop="20261231080000 +0000">
+    <title lang="zh">大眾參與 2026</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="76" start="20261231080000 +0000" stop="20261231100000 +0000">
+    <title lang="zh">世界欖球國家盃-中國香港 對 湯加</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="76" start="20261231100000 +0000" stop="20261231110000 +0000">
+    <title lang="zh">亞洲勒芒系列賽</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="76" start="20261231110000 +0000" stop="20261231120000 +0000">
+    <title lang="zh">Bloomberg 時段</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="76" start="20261231120000 +0000" stop="20261231121500 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="76" start="20261231121500 +0000" stop="20261231130500 +0000">
+    <title lang="zh">Bloomberg 時段</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="76" start="20261231130500 +0000" stop="20261231135500 +0000">
+    <title lang="zh">沙特職業足球聯賽- 伊蒂法克 對  艾費哈</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="76" start="20261231135500 +0000" stop="20261231141000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="76" start="20261231141000 +0000" stop="20261231150500 +0000">
+    <title lang="zh">沙特職業足球聯賽- 伊蒂法克 對  艾費哈</title>
+    <date>2026-12-31</date>
+  </programme>
   <channel id="77">
     <display-name lang="Malaysia">HOY 77</display-name>
     <icon src="https://cdn.jsdelivr.net/gh/SGolden58/svg@main/Logo/HOYTV.svg.png" />
   </channel>
-  <programme channel="77" start="20261208161500 +0000" stop="20261208174500 +0000">
-    <title lang="zh">HOY 枱啦</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261208174500 +0000" stop="20261208181500 +0000">
-    <title lang="zh">東呃西騙</title>
-    <desc lang="zh">潮流興網購，不少人都有創業夢想做網店老闆！而你的一腔熱誠，隨時令你成為騙徒目標！短劇「虛假買賣」由經典個案改編，陳思圻飾演的苦主，一心創業，想憑賣二手手袋殺出一條血路！最終老闆做不成，還成為「老襯」損失慘重！ 而她蝕錢事小，還搞到自己一身蟻，被實體店</desc>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261208181500 +0000" stop="20261208184500 +0000">
-    <title lang="zh">來頓燒烤</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261208184500 +0000" stop="20261208190000 +0000">
-    <title lang="zh">HOY娛樂</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261208190000 +0000" stop="20261208220000 +0000">
-    <title lang="zh">魚樂無限</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261208220000 +0000" stop="20261208230000 +0000">
-    <title lang="zh">長相思 第一季</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261208230000 +0000" stop="20261208233000 +0000">
-    <title lang="zh">HOY始做運動</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261208233000 +0000" stop="20261209000000 +0000">
-    <title lang="zh">Cable早晨 及 周大福人壽特約：天氣全視覺</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209000000 +0000" stop="20261209003000 +0000">
-    <title lang="zh">Cable早晨</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209003000 +0000" stop="20261209010000 +0000">
-    <title lang="zh">Cable早晨</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209010000 +0000" stop="20261209013000 +0000">
-    <title lang="zh">東呃西騙</title>
-    <desc lang="zh">街頭祈福黨出沒，聲稱可以幫你消災解難，保你家宅平安，有求必應，你會否上當呢？ 不少人篤信風水命理，不過並不是位位師傅都有真材實料！短劇「大師駕到」BEN SIR飾演假和尚，於街邊擺檔，不單有造型還有同黨！他如何憑鬼畫符，令有緣人上當？最終七師傅飾演的</desc>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209013000 +0000" stop="20261209015500 +0000">
-    <title lang="zh">非一般婚禮</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209015500 +0000" stop="20261209020000 +0000">
-    <title lang="zh">港鐵公司呈獻 : 建鐵路 見未來</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209020000 +0000" stop="20261209023000 +0000">
-    <title lang="zh">HOY始做運動</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209023000 +0000" stop="20261209030000 +0000">
-    <title lang="zh">犯罪者們</title>
-    <desc lang="zh">高學歷殺人，埋藏著精英光環背後的人性黑暗面。今集將會深入探討兩宗高學歷殺人事件，2018年，港大機械工程系副教授張祺忠，用電線勒死妻子，藏屍辦公室。	2015年，高雄醫學大學，一名醫科生為爭奪學妹，殺害同班同學後自殺身亡。</desc>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209030000 +0000" stop="20261209040000 +0000">
-    <title lang="zh">亞洲劇場 : 鬼怪 - 孤單又燦爛的神</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209040000 +0000" stop="20261209043000 +0000">
-    <title lang="zh">午間新聞 及 周大福人壽特約：天氣全視覺</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209043000 +0000" stop="20261209050000 +0000">
-    <title lang="zh">X Wallet 呈獻 : 你的保安 李寶安</title>
-    <desc lang="zh">臨海峯保安部，麥峰只想飲一碗羅宋湯，卻被剛出獄的兩名綁匪盯上，他們誤以為這名大肚腩保安，就是珍多寶集團太子爺「羅宋湯」，引出一場錯綁、錯救、錯認的荒唐綁架案⋯⋯</desc>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209050000 +0000" stop="20261209053000 +0000">
-    <title lang="zh">一線搜查</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209053000 +0000" stop="20261209055500 +0000">
-    <title lang="zh">銀聯國際呈獻 : 20．40 姊妹遊</title>
-    <desc lang="zh">兩位主持透過互相學習與角色互換，激發全新的創作與拍片靈感。兩人先以素顏上陣，交由化妝師大改造變身歐美辣妹，隨即走進西門町街頭打卡，互相指導擺 Pose 技巧並挑戰拍攝 Reels。最後更深入夜市攤檔自薦擔任行銷（Marketing）賣香腸，在叫賣與宣</desc>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209055500 +0000" stop="20261209060000 +0000">
-    <title lang="zh">香港保險業聯會呈獻 : Action! 人生保障全就位</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209060000 +0000" stop="20261209062200 +0000">
-    <title lang="zh">日本命力呈獻 : 健康關注組</title>
-    <desc lang="zh">經期不準、狂生暗瘡、體毛變多，未必單純是荷爾蒙失調，可能是患上「多內分泌代謝卵巢綜合症」！這锢病不只影響生育，更可能增加糖尿病、心血管病風險，甚至影響下一代健康！</desc>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209062200 +0000" stop="20261209063000 +0000">
-    <title lang="zh">周大福人壽呈獻 : 健康每一步</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209063000 +0000" stop="20261209080000 +0000">
-    <title lang="zh">HOY 枱啦</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209080000 +0000" stop="20261209083000 +0000">
-    <title lang="zh">美斯的奧奇島</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209083000 +0000" stop="20261209090000 +0000">
-    <title lang="zh">神勇小白鼠</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209090000 +0000" stop="20261209093000 +0000">
-    <title lang="zh">友夫日記</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209093000 +0000" stop="20261209100000 +0000">
-    <title lang="zh">嵐美與阿寶</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209100000 +0000" stop="20261209110000 +0000">
-    <title lang="zh">六點1小時新聞 及 周大福人壽特約：天氣全視覺</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209110000 +0000" stop="20261209112000 +0000">
-    <title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209112000 +0000" stop="20261209113000 +0000">
-    <title lang="zh">28Hse 搵樓App 特約 : 每日樓市</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209113000 +0000" stop="20261209120000 +0000">
-    <title lang="zh">X Wallet 呈獻 : 你的保安 李寶安</title>
-    <desc lang="zh">臨海峯保安部，麥峰只想飲一碗羅宋湯，卻被剛出獄的兩名綁匪盯上，他們誤以為這名大肚腩保安，就是珍多寶集團太子爺「羅宋湯」，引出一場錯綁、錯救、錯認的荒唐綁架案⋯⋯</desc>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209120000 +0000" stop="20261209123000 +0000">
-    <title lang="zh">X Wallet 呈獻 : 你的保安 李寶安</title>
-    <desc lang="zh">臨海峯太子爺的羅宋湯低調當保安卻因提著外賣被舊同學 Richard 誤會落魄送外賣及遭嘲諷。保安部眾人得知後決定替他出頭，竟異想天開要將他包裝成「臨海峯太子爺」反擊。究竟這場荒誕的「太子爺」大龍鳳會如何展開，羅宋湯又能否守住秘密呢？</desc>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209123000 +0000" stop="20261209130000 +0000">
-    <title lang="zh">一線搜查</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209130000 +0000" stop="20261209133000 +0000">
-    <title lang="zh">銀聯國際呈獻 : 20．40 姊妹遊</title>
-    <desc lang="zh">旅程由月老廟祈福出發，展開一場自我成長與戀愛練習之旅。兩人先透過占卜師的珠子排列探索內心與感情迷思，再到擁有無邊際海景的水灣餐廳感受浪漫氛圍兼拍攝 MV。其後兩人一同前往超市採購食材、親手搭建帳篷露營及下廚煮食。在分工合作的過程中，兩人互相磨合、學習</desc>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209133000 +0000" stop="20261209140000 +0000">
-    <title lang="zh">日本命力呈獻 : 健康關注組</title>
-    <desc lang="zh">鼻敏感病徵包括打乞嚏，流鼻水，鼻塞，喉嚨痕，咳嗽，甚至連味覺都消失。一到轉季，鼻敏感令人辛苦到懷疑人生。究竟係環境問題造成鼻敏感？還是自己身體有問題？鼻敏感是否不治之症？最新嘅冷凍治療，直接在鼻敏感的根源部位進行手術，據說可以有希望根治鼻敏感，詳情是</desc>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209140000 +0000" stop="20261209143000 +0000">
-    <title lang="zh">犯罪者們</title>
-    <desc lang="zh">今集犯罪者們，花家姐與嘉年會分析對比兩宗，震驚中多的殺害親人兇案，2013年，周凱亮肢解父母、過程駭人聽聞，轟動全港！2018年，美國Chris Watts殺妻再殺女，完全泯滅人性！震驚全美，中外的弒親狂魔，周凱亮與Chris Watts的成魔之路、</desc>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209143000 +0000" stop="20261209153000 +0000">
-    <title lang="zh">亞洲劇場 : 鬼怪 - 孤單又燦爛的神</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209153000 +0000" stop="20261209154500 +0000">
-    <title lang="zh">HOY娛樂</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="77" start="20261209154500 +0000" stop="20261209164500 +0000">
-    <title lang="zh">惠英紅的快樂傳說</title>
-    <date>2026-12-09</date>
-  </programme>
   <programme channel="77" start="20261209164500 +0000" stop="20261209181500 +0000">
     <title lang="zh">HOY 枱啦</title>
     <date>2026-12-10</date>
@@ -5853,206 +5694,192 @@
     <title lang="zh">HOY娛樂</title>
     <date>2026-12-30</date>
   </programme>
+  <programme channel="77" start="20261230154500 +0000" stop="20261230161500 +0000">
+    <title lang="zh">拾回感動</title>
+    <desc lang="zh">鄭嬋琦(Grace)深信藝術不止於展覽館中給欣賞，多年來在醫院繪畫多幅大型壁畫，見證生命由黑白化為彩色，原來她本人也曾經歷換腎手術，最終成為與病友感同身受的正能量。主持人劉玉翠與精神健康復元人士合作繪畫，體會藝術帶來的安慰力量。</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="77" start="20261230161500 +0000" stop="20261230174500 +0000">
+    <title lang="zh">HOY 枱啦</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261230174500 +0000" stop="20261230181500 +0000">
+    <title lang="zh">酒勻全亞洲</title>
+    <desc lang="zh">香港分子雞尾酒傳奇	眼球味蕾雙重衝擊Omi同馬志威拜訪香港調酒界傳奇人物Antonio，探索分子雞尾酒的驚人魅力，熱賣十餘年的「伯爵茶魚子醬雞尾酒」實力依然，新推出的「屯門」和「黃大仙」視覺效果驚人，連威哥都飲到有少少醉。Antonio帶二人認識調酒</desc>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261230181500 +0000" stop="20261230184500 +0000">
+    <title lang="zh">女神同行</title>
+    <desc lang="zh">沒有什麼比晨間瑜伽更能開始慢城生活的第二天，但今天的行程是到鳳林旁邊的壽豐去玩。有別於第一天，這天完全不是悠閒路線，先是去樹層走吊橋冒險，苡萱笑說康師傅慢到像是隻樹瀨。接著三人去體驗輕航機，有教練在旁邊，即使是懼高的John和康師傅跟著教練飛行在高空</desc>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261230184500 +0000" stop="20261230190000 +0000">
+    <title lang="zh">HOY娛樂</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261230190000 +0000" stop="20261230220000 +0000">
+    <title lang="zh">魚樂無限</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261230220000 +0000" stop="20261230230000 +0000">
+    <title lang="zh">長相思 第一季</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261230230000 +0000" stop="20261230233000 +0000">
+    <title lang="zh">HOY始做運動</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261230233000 +0000" stop="20261231000000 +0000">
+    <title lang="zh">Cable早晨 及 周大福人壽特約：天氣全視覺</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231000000 +0000" stop="20261231002500 +0000">
+    <title lang="zh">Cable早晨</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231002500 +0000" stop="20261231003000 +0000">
+    <title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231003000 +0000" stop="20261231005500 +0000">
+    <title lang="zh">Cable早晨</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231005500 +0000" stop="20261231010000 +0000">
+    <title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231010000 +0000" stop="20261231013000 +0000">
+    <title lang="zh">神勇小白鼠</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231013000 +0000" stop="20261231020000 +0000">
+    <title lang="zh">非一般婚禮</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231020000 +0000" stop="20261231023000 +0000">
+    <title lang="zh">HOY始做運動</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231023000 +0000" stop="20261231030000 +0000">
+    <title lang="zh">電視大翻生</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231030000 +0000" stop="20261231040000 +0000">
+    <title lang="zh">UA亞洲聯合財務呈獻: 亞洲劇場 : 殺手媽咪</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231040000 +0000" stop="20261231042500 +0000">
+    <title lang="zh">午間新聞 及 周大福人壽特約：天氣全視覺</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231042500 +0000" stop="20261231043000 +0000">
+    <title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231043000 +0000" stop="20261231050000 +0000">
+    <title lang="zh">X Wallet 呈獻 : 你的保安 李寶安</title>
+    <desc lang="zh">方小龍在會所偶遇唱歌的靜言，二人一拍即合，更約定再次合唱，令他首次嚐到心動滋味！為了在女神面前一展歌喉，他先後拜麥峰和占士邦邦為師：一個講求情感投入，一個主張舞台魅力。兩大師傅各有各教，方小龍更偷偷兩邊拜師，結果訓練變成災難！今次他能否唱出真心，成功</desc>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231050000 +0000" stop="20261231053000 +0000">
+    <title lang="zh">一線搜查</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231053000 +0000" stop="20261231060000 +0000">
+    <title lang="zh">foodpanda 呈獻 : 煮題COOK之香港滋味</title>
+    <desc lang="zh">本集張錦祥與Jacky師傅直擊荔枝角「大公館」，展開頂尖廚藝交流！挑戰行政總廚陳偉庭的創意中菜，試食顛覆味蕾的「脆皮花膠扒拌發酵有機番茄醬」與「野香煎焗白鱔」！偷師歸來，兩位名廚立即回廠獻技，張錦祥以西式手法炮製「煎脆鱔伴香蔥薯茸」，Jacky師傅則</desc>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231060000 +0000" stop="20261231062500 +0000">
+    <title lang="zh">港怡醫療呈獻 : 健康關注組</title>
+    <desc lang="zh">通常發生喺腋下，會令人誤以為是臭狐的一種皮膚病，名為「化膿性汗腺炎」。發病的部位常見於腋下，大腿內側等等「不見天」的部位。這種病原來跟肥胖很有關係，而且會反覆發作，令人非常困擾。化膿性汗腺炎的症狀，有時甚不起眼，看來只是普通暗瘡，後來卻會紅腫流膿。患</desc>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231062500 +0000" stop="20261231063000 +0000">
+    <title lang="zh">香港保險業聯會呈獻 : Action! 人生保障全就位</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231063000 +0000" stop="20261231080000 +0000">
+    <title lang="zh">HOY 枱啦</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231080000 +0000" stop="20261231083000 +0000">
+    <title lang="zh">恐龍大牧場</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231083000 +0000" stop="20261231090000 +0000">
+    <title lang="zh">神勇小白鼠</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231090000 +0000" stop="20261231093000 +0000">
+    <title lang="zh">友夫日記</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231093000 +0000" stop="20261231100000 +0000">
+    <title lang="zh">小怪獸阿蒙</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231100000 +0000" stop="20261231105500 +0000">
+    <title lang="zh">六點1小時新聞 及 周大福人壽特約：天氣全視覺</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231105500 +0000" stop="20261231110000 +0000">
+    <title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231110000 +0000" stop="20261231112000 +0000">
+    <title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231112000 +0000" stop="20261231113000 +0000">
+    <title lang="zh">28Hse 搵樓App 特約 : 每日樓市</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231113000 +0000" stop="20261231120000 +0000">
+    <title lang="zh">X Wallet 呈獻 : 你的保安 李寶安</title>
+    <desc lang="zh">方小龍在會所偶遇唱歌的靜言，二人一拍即合，更約定再次合唱，令他首次嚐到心動滋味！為了在女神面前一展歌喉，他先後拜麥峰和占士邦邦為師：一個講求情感投入，一個主張舞台魅力。兩大師傅各有各教，方小龍更偷偷兩邊拜師，結果訓練變成災難！今次他能否唱出真心，成功</desc>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231120000 +0000" stop="20261231123000 +0000">
+    <title lang="zh">X Wallet 呈獻 : 你的保安 李寶安</title>
+    <desc lang="zh">麥峰擔心真崎在酒吧打碟遇上麻煩，自薦當她的貼身保鑣，誰知大頭森早已捷足先登，成為真崎的十蚊雞保鏢！麥峰心有不甘，跑到酒吧跟大頭森鬥殷勤。誰知龍蛇雲集的酒吧爆發衝突，兩個臨時拉夫的烏龍保鑣捲入江湖恩怨，真崎更慘遭下毒……究竟這對冤家能否聯手救出真崎？</desc>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231123000 +0000" stop="20261231130000 +0000">
+    <title lang="zh">一線搜查</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231130000 +0000" stop="20261231133000 +0000">
+    <title lang="zh">foodpanda 呈獻 : 煮題COOK之香港滋味</title>
+    <desc lang="zh">除夕夜想在家中炮製豐盛佳餚倒數迎新年？今集名廚張錦祥與Jacky師傅先帶大家走進北角「尚萃軒」，細味總廚陳偉傑的匠心代表作「紅蟳米香」，偷師鎖住蟹膏滑嫩的秘訣！二人隨即回廠迎接親手示範香氣四溢的「荷香奄仔糯米飯」及香脆「中泰蟹肉魚餅」。三人邊煮邊聊，</desc>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231133000 +0000" stop="20261231135200 +0000">
+    <title lang="zh">港怡醫療呈獻 : 健康關注組</title>
+    <desc lang="zh">口腔生痱滋超過一個月不痊癒、聲沙持續超過兩個禮拜、吞口水覺得卡住痛？無端端流鼻血，或者頸部摸到無痛硬塊？千祈不要以為只是普通『熱氣』或者上火！如果情況持續嚴重，好可能是『頭頸癌』早期警號！</desc>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231135200 +0000" stop="20261231140000 +0000">
+    <title lang="zh">周大福人壽呈獻 : 健康每一步</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231140000 +0000" stop="20261231143000 +0000">
+    <title lang="zh">電視大翻生</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231143000 +0000" stop="20261231153000 +0000">
+    <title lang="zh">UA亞洲聯合財務呈獻: 亞洲劇場 : 殺手媽咪</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="77" start="20261231153000 +0000" stop="20261231154000 +0000">
+    <title lang="zh">HOY娛樂</title>
+    <date>2026-12-31</date>
+  </programme>
   <channel id="78">
     <display-name lang="Malaysia">HOY 78</display-name>
     <icon src="https://cdn.jsdelivr.net/gh/SGolden58/svg@main/Logo/HOYTV.svg.png" />
   </channel>
-  <programme channel="78" start="20261208160000 +0000" stop="20261208163000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261208163000 +0000" stop="20261208170000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261208170000 +0000" stop="20261208173000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261208173000 +0000" stop="20261208180000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261208180000 +0000" stop="20261208183000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261208183000 +0000" stop="20261208190000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261208190000 +0000" stop="20261208193000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261208193000 +0000" stop="20261208200000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261208200000 +0000" stop="20261208203000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261208203000 +0000" stop="20261208210000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261208210000 +0000" stop="20261208213000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261208213000 +0000" stop="20261208220000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261208220000 +0000" stop="20261208223000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261208223000 +0000" stop="20261208230000 +0000">
-    <title lang="zh">一線搜查</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261208230000 +0000" stop="20261208233000 +0000">
-    <title lang="zh">Cable早晨 及 周大福人壽特約：天氣全視覺</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261208233000 +0000" stop="20261209000000 +0000">
-    <title lang="zh">Cable早晨 及 周大福人壽特約：天氣全視覺</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209000000 +0000" stop="20261209003000 +0000">
-    <title lang="zh">Cable 早晨</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209003000 +0000" stop="20261209010000 +0000">
-    <title lang="zh">Cable 早晨</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209010000 +0000" stop="20261209020000 +0000">
-    <title lang="zh">股市直播室</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209020000 +0000" stop="20261209024000 +0000">
-    <title lang="zh">時事HOY角度</title>
-    <desc lang="zh">綜合時事資訊節目，以時事及焦點新聞為主軸，延伸至健康、週末消閒、本地故事及實用生活資訊。邀請專家、學者為觀眾帶來客觀、深度與廣度兼備的觀點，讓觀眾在短時間內掌握新聞重點，對複雜議題建立清晰、全面及理性的理解。</desc>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209024000 +0000" stop="20261209024500 +0000">
-    <title lang="zh">港鐵公司呈獻 : 建鐵路  見未來</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209024500 +0000" stop="20261209032000 +0000">
-    <title lang="zh">時事HOY角度</title>
-    <desc lang="zh">綜合時事資訊節目，以時事及焦點新聞為主軸，延伸至健康、週末消閒、本地故事及實用生活資訊。邀請專家、學者為觀眾帶來客觀、深度與廣度兼備的觀點，讓觀眾在短時間內掌握新聞重點，對複雜議題建立清晰、全面及理性的理解。</desc>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209032000 +0000" stop="20261209033000 +0000">
-    <title lang="zh">周大福人壽特約 : 世代．解碼</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209033000 +0000" stop="20261209040000 +0000">
-    <title lang="zh">智‧創未來</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209040000 +0000" stop="20261209043000 +0000">
-    <title lang="zh">午間新聞 及 周大福人壽特約：天氣全視覺</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209043000 +0000" stop="20261209050000 +0000">
-    <title lang="zh">家國天下</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209050000 +0000" stop="20261209053000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209053000 +0000" stop="20261209060000 +0000">
-    <title lang="zh">一線搜查</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209060000 +0000" stop="20261209072500 +0000">
-    <title lang="zh">財經HOY視野</title>
-    <desc lang="zh">結合「企業宏觀、科技微觀、個人理財、環球實戰」的現代財經節目。於港股交易時段，加強與觀眾互動，加插「多渠道即時問股價」環節，嘉賓主持即時分析回應，亦會總結亞洲市況、前瞻歐美股市重點，超前部署投資分析。</desc>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209072500 +0000" stop="20261209073000 +0000">
-    <title lang="zh">周大福人壽特約 : 世代．解碼</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209073000 +0000" stop="20261209080000 +0000">
-    <title lang="zh">財經HOY視野</title>
-    <desc lang="zh">結合「企業宏觀、科技微觀、個人理財、環球實戰」的現代財經節目。於港股交易時段，加強與觀眾互動，加插「多渠道即時問股價」環節，嘉賓主持即時分析回應，亦會總結亞洲市況、前瞻歐美股市重點，超前部署投資分析。</desc>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209080000 +0000" stop="20261209083000 +0000">
-    <title lang="zh">股市直播室</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209083000 +0000" stop="20261209090000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209090000 +0000" stop="20261209093000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209093000 +0000" stop="20261209100000 +0000">
-    <title lang="zh">股市直播室</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209100000 +0000" stop="20261209110000 +0000">
-    <title lang="zh">六點1小時新聞 及 周大福人壽特約：天氣全視覺</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209110000 +0000" stop="20261209112000 +0000">
-    <title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209112000 +0000" stop="20261209113000 +0000">
-    <title lang="zh">28Hse搵樓App特約 : 每日樓市</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209113000 +0000" stop="20261209115000 +0000">
-    <title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209115000 +0000" stop="20261209120000 +0000">
-    <title lang="zh">28Hse搵樓App特約 : 每日樓市</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209120000 +0000" stop="20261209123000 +0000">
-    <title lang="zh">一線搜查</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209123000 +0000" stop="20261209130000 +0000">
-    <title lang="zh">手語新聞報道</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209130000 +0000" stop="20261209135500 +0000">
-    <title lang="zh">九點1小時新聞</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209135500 +0000" stop="20261209140000 +0000">
-    <title lang="zh">香港保險業聯會呈獻 : Action! 人生保障全就位</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209140000 +0000" stop="20261209143000 +0000">
-    <title lang="zh">國際最前線</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209143000 +0000" stop="20261209150000 +0000">
-    <title lang="zh">國際最前線</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209150000 +0000" stop="20261209153000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-09</date>
-  </programme>
-  <programme channel="78" start="20261209153000 +0000" stop="20261209160000 +0000">
-    <title lang="zh">有線新聞</title>
-    <date>2026-12-09</date>
-  </programme>
   <programme channel="78" start="20261209160000 +0000" stop="20261209163000 +0000">
     <title lang="zh">有線新聞</title>
     <date>2026-12-10</date>
@@ -10448,22 +10275,851 @@
     <title lang="zh">有線新聞</title>
     <date>2026-12-30</date>
   </programme>
+  <programme channel="78" start="20261230153000 +0000" stop="20261230160000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="78" start="20261230160000 +0000" stop="20261230163000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261230163000 +0000" stop="20261230170000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261230170000 +0000" stop="20261230173000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261230173000 +0000" stop="20261230180000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261230180000 +0000" stop="20261230183000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261230183000 +0000" stop="20261230190000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261230190000 +0000" stop="20261230193000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261230193000 +0000" stop="20261230200000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261230200000 +0000" stop="20261230203000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261230203000 +0000" stop="20261230210000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261230210000 +0000" stop="20261230213000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261230213000 +0000" stop="20261230220000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261230220000 +0000" stop="20261230223000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261230223000 +0000" stop="20261230230000 +0000">
+    <title lang="zh">一線搜查</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261230230000 +0000" stop="20261230233000 +0000">
+    <title lang="zh">Cable早晨 及 周大福人壽特約：天氣全視覺</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261230233000 +0000" stop="20261231000000 +0000">
+    <title lang="zh">Cable早晨 及 周大福人壽特約：天氣全視覺</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231000000 +0000" stop="20261231002500 +0000">
+    <title lang="zh">Cable 早晨</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231002500 +0000" stop="20261231003000 +0000">
+    <title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231003000 +0000" stop="20261231005500 +0000">
+    <title lang="zh">Cable 早晨</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231005500 +0000" stop="20261231010000 +0000">
+    <title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231010000 +0000" stop="20261231020000 +0000">
+    <title lang="zh">股市直播室</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231020000 +0000" stop="20261231032500 +0000">
+    <title lang="zh">時事HOY角度</title>
+    <desc lang="zh">綜合時事資訊節目，以時事及焦點新聞為主軸，延伸至健康、週末消閒、本地故事及實用生活資訊。邀請專家、學者為觀眾帶來客觀、深度與廣度兼備的觀點，讓觀眾在短時間內掌握新聞重點，對複雜議題建立清晰、全面及理性的理解。</desc>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231032500 +0000" stop="20261231033000 +0000">
+    <title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231033000 +0000" stop="20261231040000 +0000">
+    <title lang="zh">家國天下</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231040000 +0000" stop="20261231042500 +0000">
+    <title lang="zh">午間新聞 及 周大福人壽特約：天氣全視覺</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231042500 +0000" stop="20261231043000 +0000">
+    <title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231043000 +0000" stop="20261231050000 +0000">
+    <title lang="zh">智‧創未來</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231050000 +0000" stop="20261231052500 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231052500 +0000" stop="20261231053000 +0000">
+    <title lang="zh">香港保險業聯會呈獻 : Action! 人生保障全就位</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231053000 +0000" stop="20261231060000 +0000">
+    <title lang="zh">一線搜查</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231060000 +0000" stop="20261231063000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231063000 +0000" stop="20261231070000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231070000 +0000" stop="20261231072500 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231072500 +0000" stop="20261231073000 +0000">
+    <title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231073000 +0000" stop="20261231080000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231080000 +0000" stop="20261231083000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231083000 +0000" stop="20261231090000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231090000 +0000" stop="20261231093000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231093000 +0000" stop="20261231100000 +0000">
+    <title lang="zh">家國天下</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231100000 +0000" stop="20261231105500 +0000">
+    <title lang="zh">六點1小時新聞 及 周大福人壽特約：天氣全視覺</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231105500 +0000" stop="20261231110000 +0000">
+    <title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231110000 +0000" stop="20261231112000 +0000">
+    <title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231112000 +0000" stop="20261231113000 +0000">
+    <title lang="zh">28Hse搵樓App特約 : 每日樓市</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231113000 +0000" stop="20261231115000 +0000">
+    <title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231115000 +0000" stop="20261231120000 +0000">
+    <title lang="zh">28Hse搵樓App特約 : 每日樓市</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231120000 +0000" stop="20261231123000 +0000">
+    <title lang="zh">一線搜查</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231123000 +0000" stop="20261231130000 +0000">
+    <title lang="zh">手語新聞報道</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231130000 +0000" stop="20261231140000 +0000">
+    <title lang="zh">九點1小時新聞</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231140000 +0000" stop="20261231143000 +0000">
+    <title lang="zh">國際最前線</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231143000 +0000" stop="20261231150000 +0000">
+    <title lang="zh">國際最前線</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231150000 +0000" stop="20261231153000 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-31</date>
+  </programme>
+  <programme channel="78" start="20261231153000 +0000" stop="20261231155800 +0000">
+    <title lang="zh">有線新聞</title>
+    <date>2026-12-31</date>
+  </programme>
   <channel id="99">
     <display-name lang="Malaysia">ViuTV</display-name>
     <icon src="https://cdn.jsdelivr.net/gh/SGolden58/svg@main/Logo/ViuTV.png" />
   </channel>
-  <programme channel="99" start="20261222210903 +0000" stop="20261223030903 +0000">
+  <programme channel="99" start="20261223205747 +0000" stop="20261224025747 +0000">
     <title lang="zh">ViuTV Schedule</title>
     <desc lang="zh">Data Syncing...</desc>
-    <date>2026-12-23</date>
+    <date>2026-12-24</date>
   </programme>
   <channel id="96">
     <display-name lang="Malaysia">ViuTVsix</display-name>
     <icon src="https://cdn.jsdelivr.net/gh/SGolden58/svg@main/Logo//ViuTVsix.png" />
   </channel>
-  <programme channel="96" start="20261222210903 +0000" stop="20261223030903 +0000">
+  <programme channel="96" start="20261223205747 +0000" stop="20261224025747 +0000">
     <title lang="zh">ViuTV Schedule</title>
     <desc lang="zh">Data Syncing...</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <channel id="456566">
+    <display-name lang="Taiwan">LS Time電影台</display-name>
+    <icon src="https://epg.pw/media/images/epg/2025/09/17/20250917032757847192_64.png" />
+  </channel>
+  <programme channel="456566" start="20261223014500 +0000" stop="20261223042000 +0000">
+    <title lang="zh">緊急迫降</title>
+    <desc>金秋的機場，一片繁忙。各航空公司的客機正在這裡有條不繁地降落、起飛…一架B2174大型客機載著137名中外乘客呼嘯起飛，飛向北京。然而，誰也不曾料到，一場突如其來的危險正向他們衝過來……</desc>
     <date>2026-12-23</date>
+  </programme>
+  <programme channel="456566" start="20261223042000 +0000" stop="20261223063000 +0000">
+    <title lang="zh">橫掃天下</title>
+    <desc>徐克導演，元奎、張學友、梁家輝、秦沛、石天主演。30年代的中國退伍軍人財叔，晚年懸壺濟世，眼見日本人在中國東北建義偽滿洲國，遂重出江湖，混入皇宮，與特務、日本軍官、間諜等展開連番惡戰，最後…</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456566" start="20261223063000 +0000" stop="20261223084500 +0000">
+    <title lang="zh">開心鬼放暑假</title>
+    <desc>開心鬼朱錦春（黃百鳴）轉世，化身為教師康森貴，常被班中頑皮學生戴卓儀（袁潔瑩），May（羅美薇），及姚瑋（陳加玲）作弄，害他啼笑皆非。一天，森貴邂逅某男校女教師（珍嘉麗），惹來閒話，但三位…</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456566" start="20261223084500 +0000" stop="20261223110000 +0000">
+    <title lang="zh">最佳拍檔大顯神通</title>
+    <desc>為報白手襪被捕之仇，義大利黑手黨教父派來機械人黑霸王壹號去偷擊King Kong。 幾經辛苦，King Kong才擺脫黑霸王壹號的追捕。後King Kong與光頭神探做臥底去進行一項交易，…</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456566" start="20261223110000 +0000" stop="20261223120000 +0000">
+    <title lang="zh">鬼語者第1季</title>
+    <desc>新婚的梅琳達搬到格蘭德維小鎮並經營古董店，除了協助普通亡靈放下執念外，也開始察覺有股神祕的「暗黑勢力」正刻意阻撓靈魂走向光明。</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456566" start="20261223120000 +0000" stop="20261223130000 +0000">
+    <title lang="zh">鬼語者第1季</title>
+    <desc>新婚的梅琳達搬到格蘭德維小鎮並經營古董店，除了協助普通亡靈放下執念外，也開始察覺有股神祕的「暗黑勢力」正刻意阻撓靈魂走向光明。</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456566" start="20261223130000 +0000" stop="20261223153000 +0000">
+    <title lang="zh">汪洋中的一條船</title>
+    <desc>故事背景是台灣雲林沿海小鄉，天生肢殘的鄭豐喜，家境清寒，從小得幫人家養鴨補貼家用，可是他仍盡可能的把學校裡的功課讀好。性好讀書的鄭豐喜，有次帶了鴨子出去，沈浸在書中世界的他，忘了天色，等他發 不對的時候，傾盆大雨，加上急流，他好不容易把鴨子趕回，卻遺失了幾隻。他家裡窮，需要分收入，更賠不起主人鴨子……。</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456566" start="20261223153000 +0000" stop="20261223173000 +0000">
+    <title lang="zh">驚魂記</title>
+    <desc>林律師（林青霞）準備移民，助手May（王小鳳）利用林財務方面的案底進行敲詐，慫恿好友群（王祖賢）到林律師家盜竊，卻在爭鬥中被誤殺。尾隨而至的妹妹阿CAT（王祖賢）在悲憤之下，剪短長髮扮演姐…</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456566" start="20261223173000 +0000" stop="20261223191500 +0000">
+    <title lang="zh">廣州殺人王之人皮日記</title>
+    <desc>劉與妻女三口，生活不俗，他嫌妻子阿梅不能滿足他的性慾，便四處嫖妓。另一方面，他又覺得娼妓們十分污穢和可怕，他想 "幫助"她們脫離苦海，每次嫖妓後便把那名妓女殺掉，好待她們快點找戶好人家，投胎轉世，他在短短的兩年間，殺了十四名妓女，手段兇殘。後來，他與姪女阿玉互生愛慕之情，不久，還發生了性關係。阿玉不欲拆散嬸嬸阿梅的家便離開劉，劉受不了刺擊，便以利刀指嚇阿玉。剛巧公安經過把劉拘捕，劉便將連環殺人事件向公安和盤托出，最後劉被槍決。</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456566" start="20261223191500 +0000" stop="20261223212000 +0000">
+    <title lang="zh">拖錯車2</title>
+    <desc>延續前作的幽默與溫情風格，故事圍繞在交通警察與拖車部底層小人物的日常生活。續集加入了喜劇泰斗馮淬帆，與鄭則仕再度攜手搭檔，講述他們在執行拖車任務與日常生活中，因為種種誤會、神經質的舉動以及命運的捉弄，再度引發一連串荒誕且令人啼笑皆非的鬧劇與溫馨故事。</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456566" start="20261223212000 +0000" stop="20261223232500 +0000">
+    <title lang="zh">廟街十二少</title>
+    <desc>劉德華、葉德嫻、吳孟達、王祖賢主演。風雨飄搖的深夜，在廟街街頭上，傳來棄嬰的哭泣聲，這個棄嬰人稱「十二少」。因為他有一位叱吒黑白兩道的乾爹與乾媽，他是眾人的天之驕子，但他卻是異常寂寞，他渴…</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456566" start="20261223232500 +0000" stop="20261224000000 +0000">
+    <title lang="zh">光頭神探賊狀元</title>
+    <desc>神偷黑貓盜寶時無意間留下一隻白手套，警方懷疑是國際犯罪集團的所為，於是驚動國際刑警，派光頭神探前來查案；而黑手黨因為有人冒充其「白手套」四處犯罪，也派殺手前來調查。這讓黑貓感到危機重重，為…</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456566" start="20261224013000 +0000" stop="20261224034500 +0000">
+    <title lang="zh">絕代雙驕</title>
+    <desc>小魚兒自小在惡人谷長大，18歲成年後參加每18年進行一次的武林至尊爭霸大會，以求成為武林至尊獲得賞善罰惡令，以此來保護撫養他長大的諸位惡人不被武林剿滅。後來他認識了自幼在移花宮長大並代表移花宮參賽的花無缺。他靠聰明獲得了花無缺的芳心並與之結為夫婦。最終練成郎情妾意劍的兩人聯手打敗了通過卑鄙無恥手段成為武林至尊的江玉郎（其絕技為寒冰烈火掌），拯救了武林…</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456566" start="20261224034500 +0000" stop="20261224060000 +0000">
+    <title lang="zh">天下浪子</title>
+    <desc>劉偉強導演，王晶編劇。王廟（鄭伊健）在廟街長大，與母親相依維命。偶然與好友螃蟹（葛民輝）在海邊拯救女學生小（吳倩蓮），蟹誤殺歹徒，廟代罪坐牢四年。四年後小在電台任DJ，仍不忘救命恩人，與廟…</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456566" start="20261224060000 +0000" stop="20261224080500 +0000">
+    <title lang="zh">工人皇帝</title>
+    <desc>阿忍、阿甚與阿慶3人為莫逆之交，一起投身於工廠打工，因該廠制度不健全，管理階層與工人之間引發抗爭。廠長女兒阿美對阿忍一見鐘情，事事幫著三人對抗上司，鬧出不少笑話。工廠因投資失敗又遇火災，但…</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456566" start="20261224080500 +0000" stop="20261224110000 +0000">
+    <title lang="zh">花水木依然想著你</title>
+    <desc>住在北海道釧路的明星高中女生紗枝，和水產學校的康平（生田斗真飾演）邂逅相戀，但畢業後，紗枝為完成理想而考入東京的大學，康平卻為承擔家計出海當漁夫，兩人在承受遠距戀愛的相思之苦後，為對方著想…</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456566" start="20261224110000 +0000" stop="20261224120000 +0000">
+    <title lang="zh">鬼語者第1季</title>
+    <desc>新婚的梅琳達搬到格蘭德維小鎮並經營古董店，除了協助普通亡靈放下執念外，也開始察覺有股神祕的「暗黑勢力」正刻意阻撓靈魂走向光明。</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456566" start="20261224120000 +0000" stop="20261224130000 +0000">
+    <title lang="zh">鬼語者第1季</title>
+    <desc>新婚的梅琳達搬到格蘭德維小鎮並經營古董店，除了協助普通亡靈放下執念外，也開始察覺有股神祕的「暗黑勢力」正刻意阻撓靈魂走向光明。</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456566" start="20261224130000 +0000" stop="20261224155500 +0000">
+    <title lang="zh">盲探</title>
+    <desc>重案組「破案之神」莊士敦四年前意外失明，離職後以偵查懸賞舊案拿獎金維生。他耗時九個月鎖定「旺角腐蝕性液體傷害案」嫌疑犯，豈料行動中身陷險境，幸得身手了得的女警何家彤及時相救，成功脫險。彤對莊出神入化的查案手法一見難忘，二人開始合作查案，彤更拜託莊為她尋找已失蹤十多年的學妹小敏。莊運用奇特的「瞎想」，找出兩名嫌疑犯，其中一人是當年彤的鄰居阿祖，懷疑他為情殺害了小敏；另一人是懷疑與十多年前多宗女性失蹤案有關的連環殺手。線索一一浮現，然而就在莊與彤全力追查之際，案情急轉直下，使兩人身陷絕境，真相更是出乎意料…</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456566" start="20261224155500 +0000" stop="20261224175000 +0000">
+    <title lang="zh">神偷次世代</title>
+    <desc>Mac與蘇圖同屬於一行三人的神偷組織內，在一次行動之中不小心失敗讓Mac因而瑯璫入獄。在監獄中Mac遇到了Bird、Sam、Michelle等新一代的賊盜精英，遂組成了一個神偷組織，成了所像披靡的團隊。一樁轟動馬來西亞的醫藥官司，藥廠老闆李萬全指控世界級藥廠老闆金元正剽竊他研究了二十年的百分之百成功的治癌藥…</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456566" start="20261224175000 +0000" stop="20261224195000 +0000">
+    <title lang="zh">新夜半驚魂</title>
+    <desc>王敏德、周嘉玲、鄭浩南、方中信、陳國邦主演。兩起兇殺案，死者都是專業的單身女子，兇殺組督察李明生負責此案，他要在短時間內盡速破案，避免有人再受害。Mary是個雙目失明的心理醫生，長得美麗動…</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456566" start="20261224195000 +0000" stop="20261224200500 +0000">
+    <title lang="zh">我愛光頭</title>
+    <desc>中年報館主任麥尚，在生辰當天只有兩歲兒子光頭仔陪伴在側，使他倍加思念逝去的妻子，大兒子及女兒因而鼓勵他追求隔鄰的女歌手小鳳，麥尚在遊說下展開追求，剛好小鳳之表哥從美國返港，兩情敵於一次相遇…</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456566" start="20261224200500 +0000" stop="20261224220000 +0000">
+    <title lang="zh">你OK我OK</title>
+    <desc>發生在辦公室裏的羅曼蒂克故事...</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456566" start="20261224220000 +0000" stop="20261225000000 +0000">
+    <title lang="zh">水滸傳之英雄本色</title>
+    <desc>禁軍教頭林沖深受朝廷器重，有"武痴"之稱。一日，林巧遇花和尚魯智深，二人惺惺相識，結為兄弟。魯屢勸林齊上梁山，惜林為忠義拒絕。林遇仇五，又成莫逆之交。奸臣之子垂涎林妻美色，其手下陸謙一心奪…</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <channel id="456574">
+    <display-name lang="Taiwan">CINEMAX</display-name>
+    <icon src="https://epg.pw/media/images/epg/2025/09/17/20250917032947726943_49.png" />
+  </channel>
+  <programme channel="456574" start="20261223014500 +0000" stop="20261223021500 +0000">
+    <title lang="zh">好萊塢好好看第1季:1200</title>
+    <desc>每個星期，「好萊塢好好看」為觀眾揭露三部強檔電影的幕後，為您捕捉拍攝時的鏡頭，同時訪問演員和製片。</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456574" start="20261223021500 +0000" stop="20261223034500 +0000">
+    <title lang="zh">老爸老媽離婚時</title>
+    <desc>因弟弟訂婚，卡特被迫要和離婚的爸媽及他們的現任伴侶在弟弟婚禮上重聚，並再次經歷童年時的混亂狀況。</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456574" start="20261223034500 +0000" stop="20261223054500 +0000">
+    <title lang="zh">神鬼剋星</title>
+    <desc>威爾與傑克是對到處行騙的兄弟檔騙徒，卻遇上童話世界裡的魔法咀咒，如今他們需要真實的勇氣，而非平常那套虛假的驅魔騙術以度過險境。</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456574" start="20261223054500 +0000" stop="20261223080000 +0000">
+    <title lang="zh">縮小人生</title>
+    <desc>電影講述了一對夫婦決定利用新科技的發明來把身體縮小，以便在實驗社區開始新的生活。</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456574" start="20261223080000 +0000" stop="20261223095000 +0000">
+    <title lang="zh">追求榮耀</title>
+    <desc>唐強生領導的士兵們為了解救騎兵隊最後一批馬兒的性命而奮戰！</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456574" start="20261223095000 +0000" stop="20261223114500 +0000">
+    <title lang="zh">鹿死誰手</title>
+    <desc>本片重現了2000年高爾與小布希的總統之爭，在為期五個星期的審判間，以詹姆斯巴克為首的共和黨在審判過程主動出擊，為獲取輿論認同，而一緊追的民主黨則在朗恩克萊恩出馬指揮後，力抗巴克的獨大優勢，在競爭過程中，也讓兩黨領袖建立起惺惺相惜的情誼。</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456574" start="20261223114500 +0000" stop="20261223140000 +0000">
+    <title lang="zh">駭客任務</title>
+    <desc>基努李維的成名代表作之一,邀請觀眾一起進入虛擬的母體世界遨遊浩瀚宇宙之流,發掘人生真義.</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456574" start="20261223140000 +0000" stop="20261223161500 +0000">
+    <title lang="zh">駭客任務-重裝上陣</title>
+    <desc>尼歐終於接受了自己救世主的身分，他將拯救人類免受機械大軍的奴役。</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456574" start="20261223161500 +0000" stop="20261223175000 +0000">
+    <title lang="zh">家有兩個爸</title>
+    <desc>本片描述一名個性溫和的電台高層人士，努力成為最佳繼父，但當兩個孩子放盪不羈的生父出現後，情況變得複雜許多，迫使他必須想辦法爭取孩子的認同。</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456574" start="20261223175000 +0000" stop="20261223200000 +0000">
+    <title lang="zh">牠</title>
+    <desc>緬因州德瑞鎮陸續發生兒童失蹤的案件，一群年輕的孩子必須克服內心最深的恐怖，對抗已有數世紀暴力及濫殺紀錄的邪惡小丑潘尼懷斯。</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456574" start="20261223200000 +0000" stop="20261223220000 +0000">
+    <title lang="zh">驚聲尖叫2</title>
+    <desc>在這齣賣座強片《驚聲尖叫》的續集之中，殺戮再次展開，而且駭人程度更甚以往。</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456574" start="20261223220000 +0000" stop="20261223235500 +0000">
+    <title lang="zh">捍衛公理</title>
+    <desc>這部榮獲奧斯卡肯定的HBO自製電影，是根據發生在阿拉巴馬州蒙哥馬利市的真實事件拍攝而成。此事件是發生在一個有色種族社區，其對公車服務進行長達13個月的聯合抵制</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456574" start="20261223235500 +0000" stop="20261224000000 +0000">
+    <title lang="zh">山之巔</title>
+    <desc>一群億萬富翁好友在一場持續升溫的國際危機背景下再度聚首。</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456574" start="20261224014000 +0000" stop="20261224033500 +0000">
+    <title lang="zh">神鬼剋星</title>
+    <desc>威爾與傑克是對到處行騙的兄弟檔騙徒，卻遇上童話世界裡的魔法咀咒，如今他們需要真實的勇氣，而非平常那套虛假的驅魔騙術以度過險境。</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456574" start="20261224033500 +0000" stop="20261224061500 +0000">
+    <title lang="zh">戰爭之路</title>
+    <desc>重現詹森政府時期暗潮洶湧的政治會議和情勢，飾演詹森的是邁可坎邦，他急欲找出能迅速贏得並非由他挑起的越戰…</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456574" start="20261224061500 +0000" stop="20261224080000 +0000">
+    <title lang="zh">怪獸卡車</title>
+    <desc>高中生崔普發現一個以石油為生的生物曲奇，並為這個新朋友展開一段尋親之旅。</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456574" start="20261224080000 +0000" stop="20261224095500 +0000">
+    <title lang="zh">鹿死誰手</title>
+    <desc>本片重現了2000年高爾與小布希的總統之爭，在為期五個星期的審判間，以詹姆斯巴克為首的共和黨在審判過程主動出擊，為獲取輿論認同，而一緊追的民主黨則在朗恩克萊恩出馬指揮後，力抗巴克的獨大優勢，在競爭過程中，也讓兩黨領袖建立起惺惺相惜的情誼。</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456574" start="20261224095500 +0000" stop="20261224114500 +0000">
+    <title lang="zh">霹靂教頭</title>
+    <desc>一名溫和的學校教師,是否有能力與亡命之徒對抗呢? 這部熱鬧的西部片,劇情瘋狂之餘卻帶有一絲幽默。在德州,有位年輕老師比利雷（安東尼愛德華，「靈異拼圖」、電視影集「急診室的春天」）要從一個亡命之徒手中拯救一名被綁架的小女孩。這名初生之犢不畏虎的年輕人,最後卻和一位老槍手范利克（奧斯卡得主路易葛斯，「軍官與紳士」）成為莫逆之交。且看他們是否能幸運保命,不但救回小女孩,並且為自己帶來數不盡的金銀財寶?</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456574" start="20261224114500 +0000" stop="20261224140000 +0000">
+    <title lang="zh">駭客任務-重裝上陣</title>
+    <desc>尼歐終於接受了自己救世主的身分，他將拯救人類免受機械大軍的奴役。</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456574" start="20261224140000 +0000" stop="20261224162500 +0000">
+    <title lang="zh">駭客任務-復活</title>
+    <desc>尼歐在奇蹟般復活後，發現自己被困在一個由機器重塑的新版「母體」中。他失去了過去的記憶，成為一名事業有成的知名電玩遊戲設計師，甚至設計出了名為「駭客任務」的暢銷遊戲。</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456574" start="20261224162500 +0000" stop="20261224180500 +0000">
+    <title lang="zh">家有兩個爸X2</title>
+    <desc>達斯帝和布雷德合力要讓孩子們擁有一個完美的聖誕節，事情卻在他們各自的老爸來到這裡後變了調，美好的假期竟變成一場災難。</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456574" start="20261224180500 +0000" stop="20261224200500 +0000">
+    <title lang="zh">驚聲尖叫2</title>
+    <desc>在這齣賣座強片《驚聲尖叫》的續集之中，殺戮再次展開，而且駭人程度更甚以往。</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456574" start="20261224200500 +0000" stop="20261224220000 +0000">
+    <title lang="zh">驚聲尖叫3</title>
+    <desc>有些秘密不到最後關頭不能揭露。在這齣《驚聲尖叫》系列的第三部中，主角席妮為了活出未來必須先面對過去。</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456574" start="20261224220000 +0000" stop="20261224232500 +0000">
+    <title lang="zh">救命援手</title>
+    <desc>本片根據真實故事拍攝而成，並由演員與實際人物共同參與拍攝。當女兒凱麗的愛滋同志好友阿麥爾失蹤時，安娜不但得重拾和女兒的破碎關係，也得同時協尋阿麥爾。在這過程中，安娜終於學會拯救、療癒、愛與放手的真諦。</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456574" start="20261224232500 +0000" stop="20261225000000 +0000">
+    <title lang="zh">真實電影</title>
+    <desc>在實境節目還沒大行其道以前的70年代早期，勞德一家人因電視而崛起成為家喻戶曉的明星。</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <channel id="456570">
+    <display-name lang="Taiwan">好萊塢電影台</display-name>
+    <icon src="https://epg.pw/media/images/epg/2025/09/17/20250917032858976728_21.png" />
+  </channel>
+  <programme channel="456570" start="20261223010000 +0000" stop="20261223020000 +0000">
+    <title lang="zh">樂活新觀點</title>
+    <desc>10位當代設計名人，解析未來生活新觀點 樂活是ㄧ種追求時尚的生活態度 談樂活與生活時尚的流行設計風潮，當然不可錯過工業設計專家的觀點。</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456570" start="20261223020000 +0000" stop="20261223034500 +0000">
+    <title lang="zh">奇門異人</title>
+    <desc>天生具有「身體金屬化」特異功能的冷鋼，在某次的刺殺行動中，被同門殺手重傷，幸得酒館老闆紅籮及其妹妹麥子所救。為了報恩，冷鋼短暫留在酒館，這裡的親情和溫暖，讓一直過著刀尖舔血生活的冷鋼決心要回歸平凡。豈料，極樂幫卻在此時大肆拘捕異能者，而具有「心靈探查」能力的麥子，成了最大的目標…</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456570" start="20261223034500 +0000" stop="20261223060000 +0000">
+    <title lang="zh">鍋蓋頭4-火線回歸</title>
+    <desc>他們出生入死，冒險拯救未曾謀面的盟友！美國參議員理查傑克森的兒子羅南是移民至以色列的戰鬥機飛行員，某日，他至敘利亞上空執行任務時，被地對空飛彈擊落，雖然幸運存活，卻被恐怖分子所俘虜。如今，他們必須在黃金36小時內將人救出，否則羅南將有生命危險。為此，他們找上曾有特殊救援經驗的大衛，帶隊進行救援。面對既是參議員之子，也是以色列少校身分的傑森，他將如何營救呢？！</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456570" start="20261223060000 +0000" stop="20261223070000 +0000">
+    <title lang="zh">樂活新觀點</title>
+    <desc>10位當代設計名人，解析未來生活新觀點 樂活是ㄧ種追求時尚的生活態度 談樂活與生活時尚的流行設計風潮，當然不可錯過工業設計專家的觀點。</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456570" start="20261223070000 +0000" stop="20261223090000 +0000">
+    <title lang="zh">喋海救援-列寧格勒</title>
+    <desc>二戰期間，德軍包圍列寧格勒，企圖將二百萬名人口困死城中，為了阻止飢荒，柯斯亞的父親提議利用運輸船將1500名軍民從拉多加湖撤離，很多將領反對這個方案，但柯斯亞的父親堅持這麼做，為了信守承諾，他讓柯斯亞也登上這艘船。這時，柯斯亞利用父親是上尉的特權，讓女友娜西亞提前上船，卻被情報人員所盯上，並認出娜西亞是被審查的醫生沙夏的女兒…。啟航不久，德軍空襲運輸船，在沒有任何武器裝備下，他們將如何躲避德軍攻擊呢？！</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456570" start="20261223090000 +0000" stop="20261223114500 +0000">
+    <title lang="zh">空軍一號</title>
+    <desc>美俄特種部隊聯手入侵，成功逮捕哈薩克共和國獨裁者伊凡拉迪克將軍，不久，美國總統在俄羅斯總統的國宴上，針對恐怖分子與獨裁政權，發表強硬演說，正式向恐怖主義宣戰。這時，一群偽裝電視新聞小組的恐怖分子，在內應協助下，挾持了總統專機，並要求釋放拉迪克將軍，否則將每半小時槍殺人質。</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456570" start="20261223114500 +0000" stop="20261223134500 +0000">
+    <title lang="zh">營救夜鶯</title>
+    <desc>昔日戰場死神單槍匹馬，挺進烏克蘭淪陷區，他不為國家，只為摯愛！烏克蘭戰火爆發的黃金數小時內，前海豹部隊隊員麥可得知在當地擔任援助人員的養女遭殘暴傭兵綁架。沒有援軍、沒有退路，身經百戰的他，潛入槍林彈雨的混亂戰區。憑藉精湛的近身格鬥與戰術火力，他設法在廢墟與硝煙中為至親殺出一條生路！</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456570" start="20261223134500 +0000" stop="20261223160000 +0000">
+    <title lang="zh">浴血任務2</title>
+    <desc>看似簡單的任務，竟出現致命錯誤…。在教堂先生的委託下，巴尼帶領老戰友們以及兩名新隊員-比利與瑪姬，尋找飛機殘骸裡的保險箱。一件看似尋常的任務，不料他們不僅任務失敗，保險箱內機密文件被奪，就連比利也因此死在維蘭手中。為了替比利復仇，瑪姬與當地幫派打交道，得知這一切與維蘭帶領的非法組織有關，這次，他們不只要破壞維蘭竊取武器原料鈽礦的陰謀，還要以自己的方式捍衛正義！</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456570" start="20261223160000 +0000" stop="20261223184500 +0000">
+    <title lang="zh">喋血雙雄</title>
+    <desc>為了守護盲眼歌女，她背叛組織，孤身迎戰！頂級女殺手在一次血洗夜總會的任務中，無意間害一名無辜歌女雙眼失明，內疚的她，拒絕組織的滅口指令，選擇守護女孩。就在這時，調查巨額毒品案的法籍警探盯上了她，隨著背叛的陰謀浮出水面，無辜盲女成了巨額毒品案的關鍵核心。原本勢不兩立的警匪雙雄，被迫打破黑白界線，攜手對抗全城黑幫！</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456570" start="20261223184500 +0000" stop="20261223210000 +0000">
+    <title lang="zh">鐵猴子傳奇之江南義事</title>
+    <desc>煙雨江南暗藏殺機，鐵猴子單拳赴會，橫掃亂世邪惡！俠醫「鐵猴子」楊天淳與醫女辛若蘭前往山東賀喜，卻意外撞見本該被問斬的惡官包智令。為查明真相，一群人深入提籃幫匪窩，揭開了提籃幫威脅朝廷命官，並劫走皇家的陰謀。楊天淳為此化身偵探，帶領眾人上山查案，試圖在重重危機中除惡務盡…。</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456570" start="20261223210000 +0000" stop="20261223214500 +0000">
+    <title lang="zh">SISU-黃金硬漢幕後花絮</title>
+    <desc>當二戰老兵遇上納粹軍團，為了守護黃金，他無視地雷與子彈。二戰末期，隱居的芬蘭退役傳奇老兵阿塔米，在荒野挖掘到大量黃金，卻在運送途中遭遇殘暴的納粹部隊。當納粹企圖強奪財物時，這位不死硬漢展現出芬蘭精神「SISU」，以各種超乎常理的血腥手段隻身殲滅整支軍隊，發誓要奪回屬於自己的寶藏。</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456570" start="20261223214500 +0000" stop="20261223221500 +0000">
+    <title lang="zh">絕命塔羅牌幕後花絮</title>
+    <desc>絕命塔羅牌幕後花絮</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456570" start="20261223221500 +0000" stop="20261224000000 +0000">
+    <title lang="zh">喋血雙雄</title>
+    <desc>為了守護盲眼歌女，她背叛組織，孤身迎戰！頂級女殺手在一次血洗夜總會的任務中，無意間害一名無辜歌女雙眼失明，內疚的她，拒絕組織的滅口指令，選擇守護女孩。就在這時，調查巨額毒品案的法籍警探盯上了她，隨著背叛的陰謀浮出水面，無辜盲女成了巨額毒品案的關鍵核心。原本勢不兩立的警匪雙雄，被迫打破黑白界線，攜手對抗全城黑幫！</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456570" start="20261224010000 +0000" stop="20261224020000 +0000">
+    <title lang="zh">樂活新觀點</title>
+    <desc>10位當代設計名人，解析未來生活新觀點 樂活是ㄧ種追求時尚的生活態度 談樂活與生活時尚的流行設計風潮，當然不可錯過工業設計專家的觀點。</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456570" start="20261224020000 +0000" stop="20261224031500 +0000">
+    <title lang="zh">強片推薦</title>
+    <desc>強片推薦</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456570" start="20261224031500 +0000" stop="20261224060000 +0000">
+    <title lang="zh">刺殺小說家</title>
+    <desc>一場跨越兩個世界的弒神大戰，即將爆發！落魄小說家路空文筆下的奇幻世界，竟詭異地操控著現實中科技巨頭的性命。為了尋找失蹤女兒，絕望父親關寧接下刺殺小說家的祕密任務。當現實的子彈對上小說異世界中凡人弒神的血淚復仇，兩界戰火一觸即發，一場赤髮鬼與紅甲武士的大戰，即將震撼登場！</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456570" start="20261224060000 +0000" stop="20261224070000 +0000">
+    <title lang="zh">樂活新觀點</title>
+    <desc>10位當代設計名人，解析未來生活新觀點 樂活是ㄧ種追求時尚的生活態度 談樂活與生活時尚的流行設計風潮，當然不可錯過工業設計專家的觀點。</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456570" start="20261224070000 +0000" stop="20261224090000 +0000">
+    <title lang="zh">狙擊手-特種部隊</title>
+    <desc>在狙擊手傑克掩護下，維克等特種隊員深入阿富汗，營救被塔利班挾持的美國議員。當他們找到議員準備撤退之際，被埋伏的塔利班所包圍攻擊。面對拯救議員是第一要務情況下，維克與隊員先行帶議員撤離，傑克則留守照顧受傷的隊員。面對層出不窮的塔利班部隊，孤軍奮戰的傑克將如何脫困？而維克又該如何協助傑克脫離險境呢？！</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456570" start="20261224090000 +0000" stop="20261224113000 +0000">
+    <title lang="zh">瞞天過海-八面玲瓏</title>
+    <desc>誰說神偷家族只能是男人的天下？歐遜家族的女人這次自立門戶！剛出獄的黛比歐遜精心策劃了一場世紀騙局，她集結了各領域的頂尖女性專家，目標鎖定紐約大都會博物館慈善晚宴。她們要在全球鎂光燈與嚴密保安下，從巨星達芙妮脖子上，神不知鬼不覺地偷走價值高達1.5億美元的卡地亞鑽石項鍊，上演一場最優雅奢華的時尚大劫案！</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456570" start="20261224113000 +0000" stop="20261224133000 +0000">
+    <title lang="zh">第一滴血4</title>
+    <desc>在泰緬交界的叢林裡，以射魚、捕抓毒蛇維生的藍波，對一切都不再抱持熱情而過著離群索居、不問世事的日子，然而一群美國傳教士的出現，卻改變了這一切…近60年的內戰，泰緬邊境的克倫族人面對緬甸士兵的拷打、暴力、屠殺等兇殘、毫不人道的對待。而難民營的曝光讓緬甸軍事政權變本加厲，在通往難民營的沿路上鋪設地雷，使外界對克倫族人的援助難上加難。 儘管如此，一群滿懷熱情的美國傳教士(Sarah 及 Michael)仍試圖改變這樣的情況，他們希望熟悉環境的藍波能帶他們進入難民營，藍波對他們的企圖不以為然，認為這樣的作法改變不了任何事，但是在Sarah 及 Michael的堅持之下，他還是帶領傳教士們進入戰區，並在約定的地方放下他們…</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456570" start="20261224133000 +0000" stop="20261224163000 +0000">
+    <title lang="zh">神鬼認證4</title>
+    <desc>賣座間諜電影【神鬼認證】系列編劇湯尼吉洛伊自編自導之作，內容描述為了揭發傑森包恩的內幕，記者全天候跟監，為了防止其他計畫接連暴露，瑞克上校決定剷除參與成果計畫名單的人，而情報員亞倫便是其中之一。當亞倫前往後援站補充藥物與資訊時，差點被無人飛機所殺。為了調查前因後果，他勇闖醫學實驗室，意外解救差點遭到殺害的女博士瑪塔，隨後並在瑪塔的解說下，兩人用假身份進入馬尼拉藥廠，進行所謂的脫藥控制治療…。</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456570" start="20261224163000 +0000" stop="20261224183000 +0000">
+    <title lang="zh">荒野煉獄</title>
+    <desc>身陷險境的他們，將要如何活下去呢？！伊席拉與艾文連同其他三車的人被帶往山上，為了活命，艾文趁機奪槍卻慘遭毆打，這時，對方居然給他們逃跑的機會，正當大夥賣力向前跑時，對方突然開槍掃射，伊席拉不慎被樹根絆倒跌落深坑中，為協助受傷的伊席拉脫困，艾文為此進入坑中。當他們趁追殺者離去，設法爬出坑洞之際，大雨突然降臨，躲過滅頂之災的他們，卻發現死去的同伴突然復活了？！</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456570" start="20261224183000 +0000" stop="20261224210000 +0000">
+    <title lang="zh">瞞天過海-八面玲瓏</title>
+    <desc>誰說神偷家族只能是男人的天下？歐遜家族的女人這次自立門戶！剛出獄的黛比歐遜精心策劃了一場世紀騙局，她集結了各領域的頂尖女性專家，目標鎖定紐約大都會博物館慈善晚宴。她們要在全球鎂光燈與嚴密保安下，從巨星達芙妮脖子上，神不知鬼不覺地偷走價值高達1.5億美元的卡地亞鑽石項鍊，上演一場最優雅奢華的時尚大劫案！</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456570" start="20261224210000 +0000" stop="20261224230000 +0000">
+    <title lang="zh">廣東十虎蘇燦之神龍擺尾</title>
+    <desc>深陷權力迷宮的他，如何在龍爭虎鬥中，反制敵人的黑暗野心？！野心勃勃的王爺欲剷除忠良，設計將謀逆重罪嫁禍給老臣賈承疇父子。蘇燦與賈詡言因此身陷通緝危機，蘇燦機智地將計就計，暗中聯絡丐幫兄弟裡應外合，成功搬空王爺的小金庫。為了設法向皇帝揭發真相，他將如何在驚險的智鬥與武打中，將躲在暗處的惡人一網打盡呢？！</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456570" start="20261224230000 +0000" stop="20261225000000 +0000">
+    <title lang="zh">蛇影特務</title>
+    <desc>它圍繞著一名中央情報局特工展開，她是由她自己的機構設立的。</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <channel id="456569">
+    <display-name lang="Taiwan">AXN</display-name>
+    <icon src="https://epg.pw/media/images/epg/2025/09/17/20250917032844221558_23.jpg" />
+  </channel>
+  <programme channel="456569" start="20261223000000 +0000" stop="20261223020000 +0000">
+    <title lang="zh">王牌對決</title>
+    <desc>南北戰爭結束五年後，白雪覆蓋的新墨西哥深山中，前陸軍上校卡弗（連恩尼遜 飾）率領民團，窮追一名昔日敵營名將基登（皮爾斯布洛斯南 飾）。他們表面為賞金而來，實則卡弗胸中怨火難平。嚴冬夜裡，一顆子彈劃破寂靜，基登肩中彈血灑雪地，被迫逃入林中。雪上的血跡成了死亡的引路線，而卡弗的腳步，正一步步逼近……</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456569" start="20261223020000 +0000" stop="20261223030000 +0000">
+    <title lang="zh">驗屍官第4季:2</title>
+    <desc>痛失心愛之人利亞姆後，珍妮決定外出旅行，讓自己走出悲痛的陰影，可誰知命案仍會在她身邊發生。渴望真相的她，又會探尋到凶案背後的故事嗎？</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456569" start="20261223030000 +0000" stop="20261223040000 +0000">
+    <title lang="zh">聯邦調查局FBI第8季:12</title>
+    <desc>紐約辦公室聯手對抗民兵與生化武器。季末致命病原體遭竊，OA被迫執行秘密任務，竟導致他面臨永久解僱危機！</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456569" start="20261223040000 +0000" stop="20261223050000 +0000">
+    <title lang="zh">CSI犯罪現場-邁阿密第3季:20</title>
+    <desc>有著豔陽、海灘、無數辣妹的邁阿密﹐同時也成為犯罪活動的熱門地點。最受歡迎電視影集CSI犯罪現場所啟發的CSI犯罪現場：邁阿密影集，帶領你進入熱帶魅力四射與文化大熔爐的佛州邁阿密。在何瑞修的率領之下，犯罪小組追根究底調查每個案件﹐透過令人嘆為觀止的案件融合尖端科學鑑識分析與傳統刑警辦法手法，分析每一吋可疑線索：因為只有證據不會說謊…</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456569" start="20261223050000 +0000" stop="20261223060000 +0000">
+    <title lang="zh">反恐特警組第8季:10</title>
+    <desc>《反恐特警組》第八季最終章火力全開！洪都遭神秘仇敵懸賞追殺，隊內風暴再起，迪肯與譚在特警學院因不同理念起衝突。一連串毒梟、搶案、綁架事件接踵而來，危機四伏，最終一戰，誰能全身而退？</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456569" start="20261223060000 +0000" stop="20261223070000 +0000">
+    <title lang="zh">聯邦調查局FBI第8季:12</title>
+    <desc>紐約辦公室聯手對抗民兵與生化武器。季末致命病原體遭竊，OA被迫執行秘密任務，竟導致他面臨永久解僱危機！</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456569" start="20261223070000 +0000" stop="20261223080000 +0000">
+    <title lang="zh">驗屍官第4季:2</title>
+    <desc>痛失心愛之人利亞姆後，珍妮決定外出旅行，讓自己走出悲痛的陰影，可誰知命案仍會在她身邊發生。渴望真相的她，又會探尋到凶案背後的故事嗎？</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456569" start="20261223080000 +0000" stop="20261223090000 +0000">
+    <title lang="zh">重生女神醫第1季:4</title>
+    <desc>?一場陰謀，一段遺失的人生，她失去了記憶，但沒有失去拯救生命的能力 當過去成謎，救人與找回自我變成她唯一的選擇?...</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456569" start="20261223090000 +0000" stop="20261223100000 +0000">
+    <title lang="zh">Ozone夏日青春冒險:9</title>
+    <desc>台灣人氣新生男團 Ozone 出道後首檔團體實境綜藝，六位團員佳辰、祖安、文廷、煥鈞、子翔、哲言解鎖青春冒險，展現有別於以往的個人魅力。</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456569" start="20261223100000 +0000" stop="20261223110000 +0000">
+    <title lang="zh">重生女神醫第1季:5</title>
+    <desc>?一場陰謀，一段遺失的人生，她失去了記憶，但沒有失去拯救生命的能力 當過去成謎，救人與找回自我變成她唯一的選擇?...</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456569" start="20261223110000 +0000" stop="20261223120000 +0000">
+    <title lang="zh">CSI犯罪現場-邁阿密第3季:21</title>
+    <desc>有著豔陽、海灘、無數辣妹的邁阿密﹐同時也成為犯罪活動的熱門地點。最受歡迎電視影集CSI犯罪現場所啟發的CSI犯罪現場：邁阿密影集，帶領你進入熱帶魅力四射與文化大熔爐的佛州邁阿密。在何瑞修的率領之下，犯罪小組追根究底調查每個案件﹐透過令人嘆為觀止的案件融合尖端科學鑑識分析與傳統刑警辦法手法，分析每一吋可疑線索：因為只有證據不會說謊…</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456569" start="20261223120000 +0000" stop="20261223130000 +0000">
+    <title lang="zh">反恐特警組第8季:11</title>
+    <desc>《反恐特警組》第八季最終章火力全開！洪都遭神秘仇敵懸賞追殺，隊內風暴再起，迪肯與譚在特警學院因不同理念起衝突。一連串毒梟、搶案、綁架事件接踵而來，危機四伏，最終一戰，誰能全身而退？</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456569" start="20261223130000 +0000" stop="20261223140000 +0000">
+    <title lang="zh">聯邦調查局FBI第8季:13</title>
+    <desc>紐約辦公室聯手對抗民兵與生化武器。季末致命病原體遭竊，OA被迫執行秘密任務，竟導致他面臨永久解僱危機！</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456569" start="20261223140000 +0000" stop="20261223160000 +0000">
+    <title lang="zh">霹靂嬌娃2-全速進攻</title>
+    <desc>影片講述了三個美麗的性感寶貝-黛倫 (茱兒巴麗摩)、娜妲麗 (卡麥蓉迪雅)、艾麗絲 (劉玉玲)，憑著輕快的身手，巧妙的計謀懲奸除惡的故事。而這次將遭遇更強更凶悍的可怕對手-梅蒂森李 (黛咪摩爾) ，三位天不怕地步怕的霹靂嬌娃將要如何施展身手，同心協力打敗這個強勁的敵人？</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456569" start="20261223160000 +0000" stop="20261223170000 +0000">
+    <title lang="zh">反恐特警組第8季:11</title>
+    <desc>《反恐特警組》第八季最終章火力全開！洪都遭神秘仇敵懸賞追殺，隊內風暴再起，迪肯與譚在特警學院因不同理念起衝突。一連串毒梟、搶案、綁架事件接踵而來，危機四伏，最終一戰，誰能全身而退？</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456569" start="20261223170000 +0000" stop="20261223180000 +0000">
+    <title lang="zh">聯邦調查局FBI第8季:13</title>
+    <desc>紐約辦公室聯手對抗民兵與生化武器。季末致命病原體遭竊，OA被迫執行秘密任務，竟導致他面臨永久解僱危機！</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456569" start="20261223180000 +0000" stop="20261223190000 +0000">
+    <title lang="zh">CSI犯罪現場-邁阿密第3季:21</title>
+    <desc>有著豔陽、海灘、無數辣妹的邁阿密﹐同時也成為犯罪活動的熱門地點。最受歡迎電視影集CSI犯罪現場所啟發的CSI犯罪現場：邁阿密影集，帶領你進入熱帶魅力四射與文化大熔爐的佛州邁阿密。在何瑞修的率領之下，犯罪小組追根究底調查每個案件﹐透過令人嘆為觀止的案件融合尖端科學鑑識分析與傳統刑警辦法手法，分析每一吋可疑線索：因為只有證據不會說謊…</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456569" start="20261223190000 +0000" stop="20261223200000 +0000">
+    <title lang="zh">Ozone夏日青春冒險:9</title>
+    <desc>台灣人氣新生男團 Ozone 出道後首檔團體實境綜藝，六位團員佳辰、祖安、文廷、煥鈞、子翔、哲言解鎖青春冒險，展現有別於以往的個人魅力。</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456569" start="20261223200000 +0000" stop="20261223210000 +0000">
+    <title lang="zh">驗屍官第4季:3</title>
+    <desc>痛失心愛之人利亞姆後，珍妮決定外出旅行，讓自己走出悲痛的陰影，可誰知命案仍會在她身邊發生。渴望真相的她，又會探尋到凶案背後的故事嗎？</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456569" start="20261223210000 +0000" stop="20261223220000 +0000">
+    <title lang="zh">重生女神醫第1季:5</title>
+    <desc>?一場陰謀，一段遺失的人生，她失去了記憶，但沒有失去拯救生命的能力 當過去成謎，救人與找回自我變成她唯一的選擇?...</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456569" start="20261223220000 +0000" stop="20261223225500 +0000">
+    <title lang="zh">CSI犯罪現場-邁阿密第3季:21</title>
+    <desc>有著豔陽、海灘、無數辣妹的邁阿密﹐同時也成為犯罪活動的熱門地點。最受歡迎電視影集CSI犯罪現場所啟發的CSI犯罪現場：邁阿密影集，帶領你進入熱帶魅力四射與文化大熔爐的佛州邁阿密。在何瑞修的率領之下，犯罪小組追根究底調查每個案件﹐透過令人嘆為觀止的案件融合尖端科學鑑識分析與傳統刑警辦法手法，分析每一吋可疑線索：因為只有證據不會說謊…</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456569" start="20261223225500 +0000" stop="20261223235000 +0000">
+    <title lang="zh">Ozone夏日青春冒險:9</title>
+    <desc>台灣人氣新生男團 Ozone 出道後首檔團體實境綜藝，六位團員佳辰、祖安、文廷、煥鈞、子翔、哲言解鎖青春冒險，展現有別於以往的個人魅力。</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456569" start="20261223235000 +0000" stop="20261224000000 +0000">
+    <title lang="zh">玩命再劫</title>
+    <desc>一名犯罪集團的年輕車手憑藉過人的天賦搭配獨一無二的飆車歌單，躍身成業內的傳奇人物。直到有天他遇見了生命中的真命天女，為愛竟萌生要退出江湖、享受幸福生活的念頭，然而在犯罪集團首領的威脅下，他該如何面對生活、自由與愛情的抉擇呢？</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="456569" start="20261224020000 +0000" stop="20261224030000 +0000">
+    <title lang="zh">驗屍官第4季:3</title>
+    <desc>痛失心愛之人利亞姆後，珍妮決定外出旅行，讓自己走出悲痛的陰影，可誰知命案仍會在她身邊發生。渴望真相的她，又會探尋到凶案背後的故事嗎？</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456569" start="20261224030000 +0000" stop="20261224040000 +0000">
+    <title lang="zh">聯邦調查局FBI第8季:13</title>
+    <desc>紐約辦公室聯手對抗民兵與生化武器。季末致命病原體遭竊，OA被迫執行秘密任務，竟導致他面臨永久解僱危機！</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456569" start="20261224040000 +0000" stop="20261224050000 +0000">
+    <title lang="zh">CSI犯罪現場-邁阿密第3季:21</title>
+    <desc>有著豔陽、海灘、無數辣妹的邁阿密﹐同時也成為犯罪活動的熱門地點。最受歡迎電視影集CSI犯罪現場所啟發的CSI犯罪現場：邁阿密影集，帶領你進入熱帶魅力四射與文化大熔爐的佛州邁阿密。在何瑞修的率領之下，犯罪小組追根究底調查每個案件﹐透過令人嘆為觀止的案件融合尖端科學鑑識分析與傳統刑警辦法手法，分析每一吋可疑線索：因為只有證據不會說謊…</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456569" start="20261224050000 +0000" stop="20261224060000 +0000">
+    <title lang="zh">反恐特警組第8季:11</title>
+    <desc>《反恐特警組》第八季最終章火力全開！洪都遭神秘仇敵懸賞追殺，隊內風暴再起，迪肯與譚在特警學院因不同理念起衝突。一連串毒梟、搶案、綁架事件接踵而來，危機四伏，最終一戰，誰能全身而退？</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456569" start="20261224060000 +0000" stop="20261224070000 +0000">
+    <title lang="zh">聯邦調查局FBI第8季:13</title>
+    <desc>紐約辦公室聯手對抗民兵與生化武器。季末致命病原體遭竊，OA被迫執行秘密任務，竟導致他面臨永久解僱危機！</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456569" start="20261224070000 +0000" stop="20261224080000 +0000">
+    <title lang="zh">驗屍官第4季:3</title>
+    <desc>痛失心愛之人利亞姆後，珍妮決定外出旅行，讓自己走出悲痛的陰影，可誰知命案仍會在她身邊發生。渴望真相的她，又會探尋到凶案背後的故事嗎？</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456569" start="20261224080000 +0000" stop="20261224090000 +0000">
+    <title lang="zh">重生女神醫第1季:5</title>
+    <desc>?一場陰謀，一段遺失的人生，她失去了記憶，但沒有失去拯救生命的能力 當過去成謎，救人與找回自我變成她唯一的選擇?...</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456569" start="20261224090000 +0000" stop="20261224100000 +0000">
+    <title lang="zh">Ozone夏日青春冒險:10</title>
+    <desc>台灣人氣新生男團 Ozone 出道後首檔團體實境綜藝，六位團員佳辰、祖安、文廷、煥鈞、子翔、哲言解鎖青春冒險，展現有別於以往的個人魅力。</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456569" start="20261224100000 +0000" stop="20261224110000 +0000">
+    <title lang="zh">重生女神醫第1季:6</title>
+    <desc>?一場陰謀，一段遺失的人生，她失去了記憶，但沒有失去拯救生命的能力 當過去成謎，救人與找回自我變成她唯一的選擇?...</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456569" start="20261224110000 +0000" stop="20261224120000 +0000">
+    <title lang="zh">CSI犯罪現場-邁阿密第3季:22</title>
+    <desc>有著豔陽、海灘、無數辣妹的邁阿密﹐同時也成為犯罪活動的熱門地點。最受歡迎電視影集CSI犯罪現場所啟發的CSI犯罪現場：邁阿密影集，帶領你進入熱帶魅力四射與文化大熔爐的佛州邁阿密。在何瑞修的率領之下，犯罪小組追根究底調查每個案件﹐透過令人嘆為觀止的案件融合尖端科學鑑識分析與傳統刑警辦法手法，分析每一吋可疑線索：因為只有證據不會說謊…</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456569" start="20261224120000 +0000" stop="20261224130000 +0000">
+    <title lang="zh">反恐特警組第8季:12</title>
+    <desc>《反恐特警組》第八季最終章火力全開！洪都遭神秘仇敵懸賞追殺，隊內風暴再起，迪肯與譚在特警學院因不同理念起衝突。一連串毒梟、搶案、綁架事件接踵而來，危機四伏，最終一戰，誰能全身而退？</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456569" start="20261224130000 +0000" stop="20261224140000 +0000">
+    <title lang="zh">聯邦調查局FBI第8季:14</title>
+    <desc>紐約辦公室聯手對抗民兵與生化武器。季末致命病原體遭竊，OA被迫執行秘密任務，竟導致他面臨永久解僱危機！</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456569" start="20261224140000 +0000" stop="20261224154500 +0000">
+    <title lang="zh">反恐特警組-火速救援</title>
+    <desc>來自洛城特警隊的保羅克特勒是一名反恐怖主義戰術的一位專家，他被指派到底特律警局訓練反恐特警隊最新的人質搶救技術。然而這場單純的訓練，卻因為一位瘋狂的綁匪華特海契，讓一切都變了調，保羅甚至成為他綁架的對象…。</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456569" start="20261224154500 +0000" stop="20261224163500 +0000">
+    <title lang="zh">反恐特警組第8季:12</title>
+    <desc>《反恐特警組》第八季最終章火力全開！洪都遭神秘仇敵懸賞追殺，隊內風暴再起，迪肯與譚在特警學院因不同理念起衝突。一連串毒梟、搶案、綁架事件接踵而來，危機四伏，最終一戰，誰能全身而退？</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456569" start="20261224163500 +0000" stop="20261224173000 +0000">
+    <title lang="zh">聯邦調查局FBI第8季:14</title>
+    <desc>紐約辦公室聯手對抗民兵與生化武器。季末致命病原體遭竊，OA被迫執行秘密任務，竟導致他面臨永久解僱危機！</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456569" start="20261224173000 +0000" stop="20261224180000 +0000">
+    <title lang="zh">樟之細路的秘密:2</title>
+    <desc>旅遊美食生活達人溫士凱和足跡踏遍全球的英國資深攝影師史道華一起尋覓「樟之細路」的古往今來, 品嘗客家美食, 體驗在地文化和美景。</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456569" start="20261224180000 +0000" stop="20261224190000 +0000">
+    <title lang="zh">CSI犯罪現場-邁阿密第3季:22</title>
+    <desc>有著豔陽、海灘、無數辣妹的邁阿密﹐同時也成為犯罪活動的熱門地點。最受歡迎電視影集CSI犯罪現場所啟發的CSI犯罪現場：邁阿密影集，帶領你進入熱帶魅力四射與文化大熔爐的佛州邁阿密。在何瑞修的率領之下，犯罪小組追根究底調查每個案件﹐透過令人嘆為觀止的案件融合尖端科學鑑識分析與傳統刑警辦法手法，分析每一吋可疑線索：因為只有證據不會說謊…</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456569" start="20261224190000 +0000" stop="20261224200000 +0000">
+    <title lang="zh">Ozone夏日青春冒險:10</title>
+    <desc>台灣人氣新生男團 Ozone 出道後首檔團體實境綜藝，六位團員佳辰、祖安、文廷、煥鈞、子翔、哲言解鎖青春冒險，展現有別於以往的個人魅力。</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456569" start="20261224200000 +0000" stop="20261224210000 +0000">
+    <title lang="zh">驗屍官第4季:4</title>
+    <desc>痛失心愛之人利亞姆後，珍妮決定外出旅行，讓自己走出悲痛的陰影，可誰知命案仍會在她身邊發生。渴望真相的她，又會探尋到凶案背後的故事嗎？</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456569" start="20261224210000 +0000" stop="20261224220000 +0000">
+    <title lang="zh">重生女神醫第1季:6</title>
+    <desc>?一場陰謀，一段遺失的人生，她失去了記憶，但沒有失去拯救生命的能力 當過去成謎，救人與找回自我變成她唯一的選擇?...</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456569" start="20261224220000 +0000" stop="20261224230000 +0000">
+    <title lang="zh">CSI犯罪現場-邁阿密第3季:22</title>
+    <desc>有著豔陽、海灘、無數辣妹的邁阿密﹐同時也成為犯罪活動的熱門地點。最受歡迎電視影集CSI犯罪現場所啟發的CSI犯罪現場：邁阿密影集，帶領你進入熱帶魅力四射與文化大熔爐的佛州邁阿密。在何瑞修的率領之下，犯罪小組追根究底調查每個案件﹐透過令人嘆為觀止的案件融合尖端科學鑑識分析與傳統刑警辦法手法，分析每一吋可疑線索：因為只有證據不會說謊…</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456569" start="20261224230000 +0000" stop="20261225000000 +0000">
+    <title lang="zh">Ozone夏日青春冒險:10</title>
+    <desc>台灣人氣新生男團 Ozone 出道後首檔團體實境綜藝，六位團員佳辰、祖安、文廷、煥鈞、子翔、哲言解鎖青春冒險，展現有別於以往的個人魅力。</desc>
+    <date>2026-12-24</date>
+  </programme>
+  <programme channel="456569" start="20261225000000 +0000" stop="20261226000000 +0000">
+    <title lang="zh">玩命對戰</title>
+    <desc>敘述美國聯邦探員傑克克勞佛（傑森史塔森 飾）的搭檔遭到殺手羅格（李連杰 飾）冷血屠殺，傑克因此誓言要找出兇手，為好朋友復仇。然而羅格來無影去無蹤，直到三年後才因為中國幫派老大（尊龍 飾）、日本黑幫領袖志郎（石橋凌Ryo Ishibashi 飾）搶地盤而重新露面。傑克一心想逮住羅格，便率領手下闖入黑幫火拼。然而傑克因為復仇心切，已經矇蔽了他的專業判斷。隨著兩幫衝突越演越烈，傑克終於與仇人羅格面對面，結果卻發現自己的認知似乎不如表面所見。 李連杰在《玩命對戰》中飾演一位名叫羅格的冷血殺手，他說：「我不知道這角色是正派還是反派，只知道這個非常暴力的人其實不是沒來由地殺人，但看到劇本的最後才知道他的目的，非常的令人震撼。」李連杰是虔誠佛教徒，因此往往希望腳本也能反映他對暴力的看法。他承認，羅格殘忍的復仇心理有時也讓他感到相當為難。</desc>
+    <date>2026-12-25</date>
   </programme>
   </tv>
